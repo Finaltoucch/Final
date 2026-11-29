@@ -1,6 +1,6 @@
 # THE STOLEN KINGDOM: The Benin Bronzes
 **Channel style:** Vintage archive collage (torn paper, aged cream paper, halftone photos, typewriter type, red stamps, red string maps, film grain)
-**Length:** ~20 minutes (~2,650 words of narration at a documentary pace of ~130–135 words per minute, plus title cards and music-only moments)
+**Length:** ~20 minutes (~2,600 words of narration at a documentary pace of ~130–135 words per minute, plus title cards and music-only moments)
 **Format:** 1920×1080, documentary narration + kinetic text + generated archive-style images
 
 > Notes on facts: numbers historians only estimate are said as estimates ("thousands", "around"). Debated points are named as debated. Sources to cite in the description: British Museum; Smithsonian National Museum of African Art; German Foreign Office (2022 agreement); Horniman Museum; Dan Hicks, *The Brutish Museums* (2020); Barbara Plankensteiner (ed.), *Benin: Kings and Rituals* (2007); Kate Ezra, *Royal Art of Benin* (1992).
