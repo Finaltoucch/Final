@@ -4,7 +4,22 @@ Builds out/NoWalls_16x9.mp4 (1920x1080) and out/NoWalls_9x16.mp4 (1080x1920, cap
 from clips/, audio/vo_full_onyx.mp3, audio/score.mp3.  Run from this folder."""
 import os, subprocess, textwrap
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
-exec(open('layout.py').read().replace("if __name__=='__main__'", "if 0"))
+import numpy as _np
+_g={}; exec(open('layout_old.py').read().replace("__name__=='__main__'","0"), _g)
+exec(open('layout.py').read().replace("__name__=='__main__'","0"))
+# map times from the old (sped-up) layout to the natural-pace layout, anchored on phrase starts/ends
+_ot={q[4]:(q[3],q[3]+(q[2]-q[1])/_g['TEMPO']) for q in _g['place']}
+_nt={q[4]:(q[3],q[3]+(q[2]-q[1])) for q in place}
+_nt['With your body. Your community.']=(_nt['With your body.'][0],_nt['Your community.'][1])
+_nt['where elders, music and recipes gather the village.']=(_nt['where elders,'][0],_nt['music and recipes gather the village.'][1])
+_old=[0.0]; _new=[0.0]
+for k,(o0,o1) in _ot.items():
+    n0,n1=_nt[k]; _old+=[o0,o1]; _new+=[n0,n1]
+_old+=list(_g['kw']); _new+=list(kw)
+_o=_np.array(_old); _n=_np.array(_new); _i=_np.argsort(_o); _o,_n=_o[_i],_n[_i]
+def M(t):
+    if t>=_o[-1]: return float(_n[-1]+(t-_o[-1]))
+    return round(float(_np.interp(t,_o,_n)),3)
 
 FPS = 24
 FONT_B = '/usr/share/fonts/opentype/inter/Inter-Bold.otf'
@@ -13,7 +28,7 @@ FONT_M = '/usr/share/fonts/opentype/inter/Inter-Medium.otf'
 FONT_I = '/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf'
 CREAM = '0xF4EEE3'; OCHRE = '0xD9A35A'
 TMP = 'build'; os.makedirs(TMP, exist_ok=True); os.makedirs('out', exist_ok=True)
-FILM_END = 90.0
+FILM_END = round(M(88.4)+1.6,2)
 
 def run(cmd):
     r = subprocess.run(cmd, capture_output=True, text=True)
@@ -53,6 +68,8 @@ EDL = [
  ('s22',      78.6, 88.4, 1.0, 0.30, .42),
  ('logo',     88.4, FILM_END, 0, 0.0, .50),
 ]
+
+EDL=[(n,M(a) if n!='logo' else M(a),(M(b) if n!='logo' else FILM_END),d,v,c) for n,a,b,d,v,c in EDL]
 
 def segment(i):
     """Render one shot to exact timeline length (incl. half-transitions) for both formats."""
@@ -132,7 +149,9 @@ LABELS = [(50.45,52.3,"KANNA  ·  BITTER MELON"),(52.45,54.15,"KORA  ·  MBIRA")
           (60.3,63.15,"THE COOKOUT"),(63.25,64.95,"AGBADZA  ·  EWE, GHANA")]
 QUOTE = (67.3, 73.4, "“There are no walls…\nwe are each his brother’s keeper.”")
 LOWER = (66.0, 72.8, "KWAKU PASSAH", "Ewe elder, Ghana")
-BOLD_WIN = [(BOLD1[0]-0.2, BOLD1[1]+0.2), (40.2, 47.5)]
+BOLD1=(M(BOLD1[0]),M(BOLD1[1]),BOLD1[2]); BOLD2=[(M(a),M(b),t) for a,b,t in BOLD2]
+LABELS=[(M(a),M(b),t) for a,b,t in LABELS]; QUOTE=(M(QUOTE[0]),M(QUOTE[1]),QUOTE[2]); LOWER=(M(LOWER[0]),M(LOWER[1]),LOWER[2],LOWER[3])
+BOLD_WIN = [(BOLD1[0]-0.2, BOLD1[1]+0.2), (BOLD2[0][0]-0.2, BOLD2[-1][1]+0.1)]
 
 def overlays(fmt):
     W, H = (1920, 1080) if fmt == '169' else (1080, 1920)
@@ -149,7 +168,7 @@ def overlays(fmt):
     lx2 = "w*0.06" if fmt == '169' else "w*0.08"
     f.append(txt(LOWER[2], LOWER[0], LOWER[1], FONT_B, 34, CREAM, lx2, "h*0.80" if fmt=='169' else "h*0.70", 0.4))
     f.append(txt(LOWER[3], LOWER[0]+0.2, LOWER[1], FONT_M, 26, OCHRE, lx2, "h*0.80+46" if fmt=='169' else "h*0.70+46", 0.4))
-    f.append(txt("STORIED", 88.9, FILM_END, FONT_B, 64 if fmt=='169' else 72, CREAM, "(w-text_w)/2", "(h-text_h)/2", 0.6))
+    f.append(txt("STORIED", FILM_END-1.1, FILM_END, FONT_B, 64 if fmt=='169' else 72, CREAM, "(w-text_w)/2", "(h-text_h)/2", 0.6))
     if fmt == '916':                                         # burned-in captions
         for s, a, b, t, t_ in place:
             e = t + (b-a)/TEMPO
@@ -164,9 +183,9 @@ def final(fmt, chain_file, vo):
     vf = (f"[0:v]scale={W}:{H}:flags=lanczos,unsharp=5:5:{0.45 if fmt=='169' else 0.6},{grade},"
           f"noise=alls=5:allf=t,fade=t=in:st=0:d=1.2,{overlays(fmt)}[v]")
     # audio: ambience + score (ducked under narration) + narration
-    af = (f"[2:a]volume=0.55,afade=t=in:d=2,afade=t=out:st={FILM_END-2.5}:d=2.5[mus];"
+    af = (f"[2:a]atempo={90.04/FILM_END:.4f},volume=0.22,afade=t=in:d=2,afade=t=out:st={FILM_END-2.5}:d=2.5[mus];"
           f"[1:a]volume=1.35,asplit=2[vo][vok];"
-          f"[mus][vok]sidechaincompress=threshold=0.03:ratio=6:attack=40:release=500[musd];"
+          f"[mus][vok]sidechaincompress=threshold=0.02:ratio=8:attack=40:release=500[musd];"
           f"[0:a]volume=1.0[amb];"
           f"[amb][musd][vo]amix=inputs=3:normalize=0,atrim=0:{FILM_END},loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     out = f'out/NoWalls_{"16x9" if fmt=="169" else "9x16"}.mp4'
