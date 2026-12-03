@@ -47,7 +47,7 @@ EDL = [
  ('s01_ocean', 0.0,  4.6, D,   0.30, .55),
  ('s02_seeds', 4.6,  9.1, D,   0.22, .62),
  ('s03',       9.1, 14.4, 0.35,0.22, .62),
- ('s04',      14.4, 19.4, C,   0.30, .50),
+ ('s04',      14.4, 19.4, 0.9,   0.30, .50),
  ('s05',      19.4, 29.0, D,   0.25, .50),
  ('s07',      29.0, 33.7, 0.3, 0.18, .52),
  ('s06',      33.7, 36.0, C,   0.20, .50),
@@ -88,13 +88,14 @@ def segment(i):
     hold = 0
     if name == 's20':                                       # Kwaku: slow push, then hold & drift
         speed = 0.78; hold = max(0, L - cd/speed)
-    v = f"setpts=PTS/{speed},fps={FPS},scale=1280:720:flags=lanczos,format=yuv420p"
+    rev = 'reverse,' if name == 's04' else ''      # s04 plays as a pull-back so it lands on s05's wide frame
+    v = f"{rev}setpts=PTS/{speed},fps={FPS},scale=1280:720:flags=lanczos,format=yuv420p"
     if hold: v += f",tpad=stop_mode=clone:stop_duration={hold+0.1}"
     if name == 's20':
         v += ",scale=w='1280*(1+0.05*t/9)':h='720*(1+0.05*t/9)':eval=frame:flags=bicubic,crop=1280:720"
     v += f",trim=0:{L},setpts=PTS-STARTPTS"
     crop_x = int(max(0, min(1280-406, 1280*cx-203)))
-    au = f"[0:a]volume={vol},apad,atrim=0:{L},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st={max(0,L-0.2)}:d=0.2[a]"
+    au = f"[0:a]{'areverse,' if rev else ''}volume={vol},apad,atrim=0:{L},asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st={max(0,L-0.2)}:d=0.2[a]"
     for o, vf in ((out169, v), (out916, v + f",crop=406:720:{crop_x}:0")):
         run(['ffmpeg','-y','-v','error','-i',src,'-filter_complex',f"[0:v]{vf}[v];{au}",
              '-map','[v]','-map','[a]','-c:v','libx264','-crf','14','-preset','fast','-c:a','aac','-b:a','192k',o])
