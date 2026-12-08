@@ -1,0 +1,28 @@
+<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
+<script src="gsap.min.js"></script><style>@font-face{font-family:ID;src:url(f/InterDisplay-Medium.otf);font-weight:500}
+@font-face{font-family:ID;src:url(f/InterDisplay-Bold.otf);font-weight:700}
+@font-face{font-family:ID;src:url(f/InterDisplay-ExtraBold.otf);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#root{position:relative;width:1920px;height:1080px;font-family:ID,sans-serif;color:#141414}
+.abs{position:absolute} .dot{width:26px;height:26px;border-radius:50%}
+.h{font-weight:800;font-size:60px;letter-spacing:-0.02em;line-height:1.05;color:#141414}
+.s{font-weight:500;font-size:32px;color:#55565a;margin-top:6px}
+.big{font-weight:800;font-size:96px;letter-spacing:-0.035em;line-height:1.0;color:#141414}
+.mid{font-weight:700;font-size:48px;letter-spacing:-0.02em;color:#55565a;margin-bottom:4px}
+.acc{width:120px;height:8px;background:#3FA34D;margin-top:22px;transform-origin:left}
+.row{display:flex;align-items:baseline;gap:22px} .n{font-weight:700;font-size:36px;color:#3FA34D;width:52px}
+.rt{font-weight:800;font-size:64px;letter-spacing:-0.025em;color:#141414}
+.cap{font-weight:500;font-size:46px;color:#9a9ba0;letter-spacing:0.01em}
+.col{top:170px;width:380px;height:700px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bar{width:260px;height:0;border-radius:6px 6px 0 0}
+.amt{width:380px;text-align:center;margin-bottom:18px;font-weight:800;font-size:96px;letter-spacing:-0.03em;color:#F3F2EE}
+.mon{width:380px;text-align:center;font-weight:500;font-size:44px;color:#9a9ba0}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="3.7" data-width="1920" data-height="1080">
+<div id="stage" class="clip" data-start="0" data-duration="3.7" style="position:absolute;inset:0"><div class="abs" style="left:1320px;top:330px"><div class="big" id="l0">$1,000 →</div><div class="big" id="l1">$10,000</div><div class="acc" id="ab"></div></div></div></div>
+<script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
+tl.fromTo("#l0",{opacity:0,y:18},{opacity:1,y:0,duration:0.5,ease:"power2.out"},0.55);
+tl.fromTo("#l1",{opacity:0,y:18},{opacity:1,y:0,duration:0.5,ease:"power2.out"},2.2);
+tl.fromTo("#ab",{scaleX:0},{scaleX:1,duration:0.5,ease:"power2.inOut"},2.45);
+tl.to(".abs",{opacity:0,duration:0.35,ease:"power2.in"},3.35);
+tl.set({},{},3.7);window.__timelines["main"]=tl;tl.seek(0);</script></body></html>

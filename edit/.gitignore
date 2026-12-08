@@ -1,0 +1,6 @@
+work/
+visuals/node_modules/
+visuals/package*.json
+visuals/tpl/
+visuals/*/f/
+visuals/*/gsap.min.js

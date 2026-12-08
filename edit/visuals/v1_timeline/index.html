@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=1920, height=1080">
+<script src="gsap.min.js"></script><style>@font-face{font-family:ID;src:url(f/InterDisplay-Medium.otf);font-weight:500}
+@font-face{font-family:ID;src:url(f/InterDisplay-Bold.otf);font-weight:700}
+@font-face{font-family:ID;src:url(f/InterDisplay-ExtraBold.otf);font-weight:800}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1920px;height:1080px;overflow:hidden;background:transparent}
+#root{position:relative;width:1920px;height:1080px;font-family:ID,sans-serif;color:#141414}
+.abs{position:absolute} .dot{width:26px;height:26px;border-radius:50%}
+.h{font-weight:800;font-size:60px;letter-spacing:-0.02em;line-height:1.05;color:#141414}
+.s{font-weight:700;font-size:40px;color:#2b2c2f;margin-top:6px;letter-spacing:-0.01em}
+.big{font-weight:800;font-size:96px;letter-spacing:-0.035em;line-height:1.0;color:#141414}
+.mid{font-weight:700;font-size:48px;letter-spacing:-0.02em;color:#55565a;margin-bottom:4px}
+.acc{width:120px;height:8px;background:#3FA34D;margin-top:22px;transform-origin:left}
+.row{display:flex;align-items:baseline;gap:22px} .n{font-weight:800;font-size:42px;color:#3FA34D;width:60px}
+.rt{font-weight:800;font-size:64px;letter-spacing:-0.025em;color:#141414}
+.cap{font-weight:500;font-size:46px;color:#9a9ba0;letter-spacing:0.01em}
+.col{top:170px;width:380px;height:700px;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bar{width:260px;height:0;border-radius:6px 6px 0 0}
+.amt{width:380px;text-align:center;margin-bottom:18px;font-weight:800;font-size:96px;letter-spacing:-0.03em;color:#F3F2EE}
+.mon{width:380px;text-align:center;font-weight:500;font-size:44px;color:#9a9ba0}</style></head><body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="5.9" data-width="1920" data-height="1080">
+<div id="stage" class="clip" data-start="0" data-duration="5.9" style="position:absolute;inset:0">
+<div class="abs" id="ln" style="left:1331px;top:372px;width:3px;height:202px;background:#141414;transform-origin:top"></div>
+<div class="abs dot" id="d1" style="left:1320px;top:350px;border:5px solid #141414;background:transparent"></div>
+<div class="abs" id="t1" style="left:1372px;top:326px"><div class="h">Upwork</div><div class="s">3 years · top freelancer</div></div>
+<div class="abs dot" id="d2" style="left:1320px;top:564px;background:#3FA34D"></div>
+<div class="abs" id="t2" style="left:1372px;top:540px"><div class="h">Contra</div><div class="s" id="y25">2025</div></div>
+</div></div>
+<script>window.__timelines=window.__timelines||{};const tl=gsap.timeline({paused:true});
+tl.fromTo("#d1",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power2.out"},0.05);
+tl.fromTo("#t1",{opacity:0,y:18},{opacity:1,y:0,duration:0.5,ease:"power2.out"},0.15);
+tl.fromTo("#ln",{scaleY:0},{scaleY:1,duration:1.4,ease:"power1.inOut"},0.75);
+tl.fromTo("#d2",{opacity:0,y:8},{opacity:1,y:0,duration:0.5,ease:"power2.out"},2.05);
+tl.fromTo("#t2 .h",{opacity:0,y:18},{opacity:1,y:0,duration:0.5,ease:"power2.out"},2.15);
+tl.fromTo("#y25",{opacity:0,y:10},{opacity:1,y:0,duration:0.5,ease:"power2.out"},3.45);
+tl.to(".abs",{opacity:0,duration:0.4,ease:"power2.in"},5.5);
+tl.set({},{},5.9);window.__timelines["main"]=tl;tl.seek(0);</script></body></html>
