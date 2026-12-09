@@ -22,6 +22,22 @@ Made from the finished movie v4 (media `6c509490…`).
 | 12 | 12:47–13:48 | SHE CHOSE… | Someone waits outside |
 | 13 | 13:48–14:42 | HE WAITED 4 YEARS | THE END |
 
+## Download links (post in this order)
+
+- **Part 1** (0:42): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1b532c9a-9941-417a-bc4f-d876b7e65fb6.mp4 · cover `covers/cover_part01.jpg`
+- **Part 2** (1:21): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d4b9c837-93d7-48d3-ac5d-459e09f56e66.mp4 · cover `covers/cover_part02.jpg`
+- **Part 3** (1:09): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/7fb91da4-13cc-4c16-a3ef-759abd1e28a6.mp4 · cover `covers/cover_part03.jpg`
+- **Part 4** (0:53): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c99d8852-c605-4439-b64a-ce7d42cf5e10.mp4 · cover `covers/cover_part04.jpg`
+- **Part 5** (1:00): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/2df728fb-2b46-4fb3-a365-96b772e4f824.mp4 · cover `covers/cover_part05.jpg`
+- **Part 6** (1:38): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d0e4aaab-5aa3-4eaa-800d-3ab03b6f56fc.mp4 · cover `covers/cover_part06.jpg`
+- **Part 7** (1:19): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/348232eb-c33c-4792-b20f-9bb9a97b728c.mp4 · cover `covers/cover_part07.jpg`
+- **Part 8** (1:18): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/04254663-98d3-4093-9c01-c7b13d3544f8.mp4 · cover `covers/cover_part08.jpg`
+- **Part 9** (1:06): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c478aaac-95f3-4ea3-8f91-b6543131f65b.mp4 · cover `covers/cover_part09.jpg`
+- **Part 10** (1:31): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/966fa8fb-2150-4074-9cc8-5fc509683805.mp4 · cover `covers/cover_part10.jpg`
+- **Part 11** (1:09): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/6fc67bac-ba97-4907-a301-3ac4c01827eb.mp4 · cover `covers/cover_part11.jpg`
+- **Part 12** (1:05): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8b6e09ea-bbbc-43fb-bcbd-74aca73c3931.mp4 · cover `covers/cover_part12.jpg`
+- **Part 13** (0:58): https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/bf021a06-520d-4e65-bd92-b1751562f04e.mp4 · cover `covers/cover_part13.jpg`
+
 ## Captions (copy and paste)
 
 **Part 1**
