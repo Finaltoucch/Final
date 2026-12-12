@@ -86,3 +86,7 @@ A running log of how the first 5 one-minute AI dramas were made. Turn this into 
 - 15 portraits: about 1 minute.
 - Each 15 s clip at 720p: about 3–6 minutes to render. Running 8 at once, 20 clips took about 20 minutes.
 - Joining each video and adding the hook text: under 1 minute.
+
+## Final cost of the first 5 videos
+- **Credits used: 2,115** (6,064 → 3,949): 20 clips × 105, plus 15 portraits at about 1 each. The 2 clips the filter blocked were refunded.
+- **Per finished 1-minute video: about 423 credits.**
