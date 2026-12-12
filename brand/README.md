@@ -1,5 +1,5 @@
 # Brand
-- **Logo:** `logo.jpg`, a bold black jagged "K" on a neon background (2000×2000).
+- **Logo:** `logo.jpg` is the original K mark. `logo_kharune_studios.png` adds "KHARUNE STUDIOS" underneath in Inter Display Black (2000×2000).
 - **Colours:**
   - Neon yellow-green **#E0FB23**
   - Black **#000000**
