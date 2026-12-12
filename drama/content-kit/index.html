@@ -158,7 +158,18 @@ x:"\"Merry Christmas. Get out. Tiffany lives here now.\"\n\nHe threw his wife ou
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const block=(name,text,n)=>`<div class="block"><h4><span>${name}${n?` <span class="count">· ${[...text].length}/${n}</span>`:""}</span><button class="copy" type="button" data-copy="${esc(text)}">Copy</button></h4><p class="text">${esc(text)}</p></div>`;
-const plat={yt:p=>block("Title",p.yt,100)+block("Description",p.ytd),tt:p=>block("Caption",p.tt),ig:p=>block("Caption",p.ig),fb:p=>block("Caption",p.fb),x:p=>block("Post",p.x,280)};
+const TAGS={
+"01_the_waitress":"short drama, mini drama, waitress karma, undercover ceo, job interview, instant karma, plot twist, karma story, ai drama, kharune studios",
+"06_the_coal_box":"christmas drama, short drama, mother in law, christmas karma, coal gift, fiancee, plot twist, family drama, ai drama, kharune studios",
+"02_the_vows":"wedding drama, short drama, cheating groom, bride revenge, wedding vows, prenup, plot twist, cheating exposed, ai drama, kharune studios",
+"09_the_homeless_man":"christmas drama, homeless billionaire, short drama, kindness rewarded, karma, christmas eve, plot twist, hidden billionaire, ai drama, kharune studios",
+"04_the_parking_spot":"instant karma, short drama, parking lot karma, surgeon, hospital drama, plot twist, be kind, karma story, ai drama, kharune studios",
+"08_the_staff_table":"christmas drama, mother in law, daughter in law, family drama, christmas eve dinner, karma, short drama, plot twist, ai drama, kharune studios",
+"03_grandmas_will":"inheritance drama, grandma will, family drama, karma, short drama, plot twist, greedy family, will reading, ai drama, kharune studios",
+"10_the_mistletoe":"christmas drama, cheating wife, mistletoe, office christmas party, divorce papers, karma, short drama, plot twist, ai drama, kharune studios",
+"05_thanksgiving":"family drama, pregnancy announcement, cheating husband, family dinner, plot twist, short drama, part 2, karma, ai drama, kharune studios",
+"07_christmas_eve":"christmas drama, cheating husband, kicked out on christmas eve, house deed, karma, short drama, plot twist, mistress, ai drama, kharune studios"};
+const plat={yt:p=>block("Title",p.yt,100)+block("Description",p.ytd)+block("Tags (paste in the Tags box under Show more)",TAGS[p.f],500),tt:p=>block("Caption",p.tt),ig:p=>block("Caption",p.ig),fb:p=>block("Caption",p.fb),x:p=>block("Post",p.x,280)};
 const names={yt:"YouTube Shorts",tt:"TikTok",ig:"Instagram",fb:"Facebook",x:"X (Twitter)"};
 const post=(p,i)=>`<article class="post" id="day-${i+1}">
  <div class="side"><div class="prev"><video src="videos/${p.f}.mp4" poster="thumbs/${p.f}.jpg" controls playsinline preload="none" aria-label="${esc(p.title)} video"></video></div>
