@@ -1,0 +1,23 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.5,1,2,60,60,370,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:05.72,0:00:07.72,Sub,,0,0,0,,Merry Christmas, Natalie.
+Dialogue: 0,0:00:08.42,0:00:09.52,Sub,,0,0,0,,Get out.
+Dialogue: 0,0:00:10.50,0:00:11.98,Sub,,0,0,0,,Tiffany lives here now.
+Dialogue: 0,0:00:15.39,0:00:17.06,Sub,,0,0,0,,You're throwing me out?
+Dialogue: 0,0:00:17.12,0:00:20.04,Sub,,0,0,0,,On Christmas Eve? My house.
+Dialogue: 0,0:00:20.16,0:00:21.22,Sub,,0,0,0,,My rules.
+Dialogue: 0,0:00:27.34,0:00:30.46,Sub,,0,0,0,,Hi, yes, it's time.
+Dialogue: 0,0:00:39.80,0:00:42.66,Sub,,0,0,0,,This was my grandmother's house.
+Dialogue: 0,0:00:42.66,0:00:43.72,Sub,,0,0,0,,The deed is in my name.
+Dialogue: 0,0:00:43.72,0:00:45.64,Sub,,0,0,0,,It always was.
+Dialogue: 0,0:00:53.44,0:00:54.80,Sub,,0,0,0,,You have one hour.
+Dialogue: 0,0:00:55.06,0:00:56.24,Sub,,0,0,0,,Take your girlfriend.

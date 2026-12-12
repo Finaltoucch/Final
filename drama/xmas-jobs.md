@@ -30,3 +30,15 @@
 | 702 | b6403ba5-1f98-4f64-95f0-5eff849dce1c |
 | 703 | 6160db1e-9b93-4e2a-96f3-c24d7d5cf646 |
 | 704 | 2e69cafe-e75a-4c08-8c3d-af108eecd963 |
+| 801 | f64016a8-1e5a-4262-9c80-cd9d9586efef |
+| 802 | 2254bc61-13a0-441a-8c06-089c2cf0ab5b |
+| 803 | daee2d20-27d2-44bf-9a7c-401c6d597fae |
+| 804 | f9422e4d-7557-4c01-a46b-3189efdab000 |
+| 804 (redo; first one broken) | 23a7bbef-67bf-49ad-8292-d5101705d80d |
+| 901 (first nsfw-refunded; retry) | a24620b4-4274-4345-a90a-7019ae4dd60c |
+| 902 | 2aa5fe86-5fb0-446b-89f4-d7c6b1feaf68 |
+| 903 | beae0ae8-8b66-4f69-a8d9-0d76f72a4049 |
+| 904 | c68b6fa7-10e0-40ad-a9ab-299bf980d564 |
+| 1001 | e3b957c5-8b33-4c94-88c7-021b0b2cff46 |
+| 1002 | d6e12944-7e3e-4416-8d00-218775fcdd4c |
+| 1003 | 6de9f3e4-a6aa-4f97-90e2-2da51b236f3d |

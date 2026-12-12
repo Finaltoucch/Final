@@ -9,7 +9,7 @@ MAX_WORDS, MAX_CHARS = 5, 26
 model = WhisperModel("small.en", device="cpu", compute_type="int8")
 raw = subprocess.run(["ffmpeg","-loglevel","error","-i",video,"-ac","1","-ar","16000","-f","f32le","-"],capture_output=True,check=True).stdout
 audio = np.frombuffer(raw, np.float32)
-segs, _ = model.transcribe(audio, word_timestamps=True, vad_filter=True)
+segs, _ = model.transcribe(audio, word_timestamps=True, vad_filter=False, condition_on_previous_text=False)
 
 chunks = []
 for s in segs:
@@ -22,6 +22,18 @@ for s in segs:
             cur = []
     if cur:
         chunks.append((cur[0].start, cur[-1].end, "".join(x.word for x in cur).strip()))
+
+# merge tiny leftover chunks ("it.", "Diane.") into the previous line when it stays short
+merged = []
+for a, b, t in chunks:
+    if merged and len(t.split()) <= 2 and len(merged[-1][2]) + len(t) < 34 and a - merged[-1][1] < 0.8:
+        pa, pb, pt = merged[-1]
+        merged[-1] = (pa, b, pt + " " + t)
+    else:
+        merged.append((a, b, t))
+chunks = merged
+FIX = {"Cole.": "Coal.", "Cole,": "Coal,"}
+chunks = [(a, b, " ".join(FIX.get(w, w) for w in t.split())) for a, b, t in chunks]
 
 def ts(t):
     h, m = int(t // 3600), int(t % 3600 // 60)

@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.5,1,2,60,60,370,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.64,0:00:04.42,Sub,,0,0,0,,This one's special.
+Dialogue: 0,0:00:04.80,0:00:06.48,Sub,,0,0,0,,Just for you, sweetheart.
+Dialogue: 0,0:00:15.87,0:00:16.97,Sub,,0,0,0,,Coal.
+Dialogue: 0,0:00:17.81,0:00:18.77,Sub,,0,0,0,,For the girl who's only
+Dialogue: 0,0:00:18.77,0:00:20.69,Sub,,0,0,0,,here for my son's money.
+Dialogue: 0,0:00:23.34,0:00:24.44,Sub,,0,0,0,,Mom!
+Dialogue: 0,0:00:26.69,0:00:27.87,Sub,,0,0,0,,It's okay.
+Dialogue: 0,0:00:28.33,0:00:30.23,Sub,,0,0,0,,I got you something too.
+Dialogue: 0,0:00:41.16,0:00:42.28,Sub,,0,0,0,,Your company was weeks from
+Dialogue: 0,0:00:42.28,0:00:43.32,Sub,,0,0,0,,closing.
+Dialogue: 0,0:00:43.56,0:00:45.62,Sub,,0,0,0,,I'm the investor who saved it.
+Dialogue: 0,0:00:52.48,0:00:53.24,Sub,,0,0,0,,Mom.
+Dialogue: 0,0:00:54.08,0:00:55.72,Sub,,0,0,0,,You owe her an apology.
+Dialogue: 0,0:00:57.32,0:00:58.50,Sub,,0,0,0,,Keep it.
+Dialogue: 0,0:00:58.86,0:01:00.18,Sub,,0,0,0,,Merry Christmas, Diane.
