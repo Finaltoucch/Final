@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box}
+body{margin:0;font:11.5pt/1.55 "Inter","DejaVu Sans",sans-serif;color:#111}
+.page{width:210mm;height:297mm;padding:20mm 18mm;page-break-after:always;position:relative;overflow:hidden}
+.cover{background:#0b0b0a;color:#f1f1ea;display:flex;flex-direction:column;justify-content:space-between}
+.cover img{width:46mm;border-radius:6mm}
+.cover h1{font:900 40pt/1.02 "Inter Display","Inter",sans-serif;margin:0;letter-spacing:-.01em}
+.cover h1 span{color:#E0FB23}
+.cover p{font-size:14pt;color:#c9c9c0;max-width:150mm}
+.tag{display:inline-block;background:#E0FB23;color:#0b0b0a;font-weight:800;padding:2mm 4mm;border-radius:2mm;font-size:10pt}
+h2{font:900 22pt/1.1 "Inter Display","Inter",sans-serif;margin:0 0 5mm}
+h2 span{background:#E0FB23;padding:0 2mm}
+h3{font-size:13pt;margin:6mm 0 2mm}
+ol,ul{padding-left:6mm;margin:2mm 0}
+li{margin:1.5mm 0}
+.box{border:0.5mm solid #111;border-radius:3mm;padding:4mm 5mm;margin:4mm 0}
+.box.lime{background:#E0FB23;border-color:#E0FB23}
+code,.code{font-family:"DejaVu Sans Mono",monospace;font-size:10pt;background:#f0f0ea;padding:.5mm 1.5mm;border-radius:1mm}
+.code{display:block;padding:3mm 4mm;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-size:10.5pt;margin:3mm 0}
+td,th{border-bottom:0.3mm solid #ccc;padding:2mm 1.5mm;text-align:left;vertical-align:top}
+th{background:#0b0b0a;color:#E0FB23}
+.foot{position:absolute;bottom:10mm;left:18mm;right:18mm;font-size:9pt;color:#888;display:flex;justify-content:space-between}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+</style></head><body>
+
+<section class="page cover">
+  <div><img src="logo.png"></div>
+  <div>
+    <span class="tag">START HERE</span>
+    <h1>The 60-Second<br><span>Drama System</span></h1>
+    <p>Paste one idea into Claude. Get a finished 1-minute AI drama: the script, the characters, every video prompt, the edit and the captions for 5 platforms.</p>
+  </div>
+  <p style="font-size:10pt;color:#8a8a80">Kharune Studios · Made with Claude, Higgsfield (Seedance 2.5) and CapCut</p>
+</section>
+
+<section class="page">
+  <h2><span>What's inside</span></h2>
+  <table>
+    <tr><th>File</th><th>What it is</th></tr>
+    <tr><td><b>kharune-drama-system.zip</b></td><td>The Claude skill. Upload it once and Claude runs the whole system with you.</td></tr>
+    <tr><td><b>Project-Instructions.md</b></td><td>The same system as one file, for a Claude Project (use this if you can't add skills).</td></tr>
+    <tr><td><b>Start Here (this PDF)</b></td><td>Setup, your first video, and the rules that matter most.</td></tr>
+  </table>
+  <h3>What the system does for every video</h3>
+  <ol>
+    <li><b>Scores your idea</b> on hook, rage factor, payoff, relatability and length, then gives you a stronger version, a title and the hook text.</li>
+    <li><b>Writes the 60-second script</b>: 4 clips × 15 seconds, shot by shot, with dialogue that sounds like real people.</li>
+    <li><b>Writes the character photo prompts</b> that keep every face the same in all 4 clips.</li>
+    <li><b>Writes the 4 clip prompts</b>: camera angles, dialogue, sound, already safety-checked so the video tool doesn't block them.</li>
+    <li><b>Plans the edit</b>: hook text, subtitles (already split into lines), watermark, cover frame.</li>
+    <li><b>Writes the captions</b> for YouTube Shorts (title, description, tags), TikTok, Instagram, Facebook and X, plus the pinned comment and your posting time.</li>
+    <li><b>Fixes broken clips</b>: blocked, black screen, wrong face, garbled text. It rewrites only the clip that failed.</li>
+  </ol>
+  <div class="box lime"><b>Built on real research.</b> The story formats come from YouTube Shorts with millions of views (instant karma, cheating exposed, hidden identity, in-law wars, wedding drama, kindness rewarded), plus seasonal angles like Christmas.</div>
+  <div class="foot"><span>Kharune Studios</span><span>2</span></div>
+</section>
+
+<section class="page">
+  <h2><span>Set it up (5 minutes)</span></h2>
+  <div class="grid">
+    <div class="box"><b>Option A: Claude skill</b> (best)
+      <ol>
+        <li>Go to <b>claude.ai</b> and sign in.</li>
+        <li>Open <b>Settings → Capabilities</b> and turn on <b>Skills</b> if it's off.</li>
+        <li>Under Skills, choose <b>Upload skill</b> and pick <code>kharune-drama-system.zip</code>.</li>
+        <li>Start a new chat and type: <code>Let's make a drama</code></li>
+      </ol>
+      <small>Menu names can move a little as Claude updates. Look for "Skills".</small>
+    </div>
+    <div class="box"><b>Option B: Claude Project</b> (any plan)
+      <ol>
+        <li>In Claude, open <b>Projects → New project</b>. Name it "Drama System".</li>
+        <li>Open <b>Project instructions</b> and paste everything in <code>Project-Instructions.md</code>. Or add the file to the project's files.</li>
+        <li>Start a chat inside the project and type: <code>Let's make a drama</code></li>
+      </ol>
+    </div>
+  </div>
+  <h3>Tools you need</h3>
+  <table>
+    <tr><th>Tool</th><th>For</th><th>Cost</th></tr>
+    <tr><td>Claude</td><td>Running the system</td><td>Free plan works (Pro for skills)</td></tr>
+    <tr><td>Higgsfield</td><td>Character photos + video clips with voices (Seedance 2.5)</td><td>About 423 credits per 1-minute video at 720p</td></tr>
+    <tr><td>CapCut</td><td>Joining clips, hook text, subtitles, watermark</td><td>Free</td></tr>
+  </table>
+  <div class="foot"><span>Kharune Studios</span><span>3</span></div>
+</section>
+
+<section class="page">
+  <h2><span>Your first video</span></h2>
+  <ol>
+    <li>Type <code>Let's make a drama</code>. Say whether you've made an AI video before. If not, the system teaches you the tools first.</li>
+    <li>Paste your idea, or type <code>give me ideas</code>. Example: <span class="code">a rich woman is rude to a waitress, the waitress turns out to be the CEO</span></li>
+    <li>Approve the upgraded idea and the script. Ask for changes any time ("make the villain meaner", "set it at Christmas").</li>
+    <li>Paste each <b>character prompt</b> into Higgsfield (Image, 9:16). Save every photo.</li>
+    <li>Paste each <b>clip prompt</b> into Higgsfield (Video, Seedance 2.5, 15 s, 9:16, 720p, audio on), attaching the photos it lists.</li>
+    <li>Check each clip. Problem? Tell Claude exactly what went wrong. It rewrites only that clip.</li>
+    <li>Edit in CapCut with the hook text, subtitles and watermark the system gives you.</li>
+    <li>Post with the ready captions. Schedule for <b>7 PM US Eastern</b> (the system converts it to your time). Turn on the AI label.</li>
+  </ol>
+  <h3>The 5 rules that matter most</h3>
+  <ul>
+    <li><b>Same face every clip:</b> always attach the character photos.</li>
+    <li><b>Soft words:</b> "elegant suit", not "power suit"; water, not red wine. The system checks this for you.</li>
+    <li><b>No text from the AI:</b> add all text in CapCut.</li>
+    <li><b>One video a day, same time.</b></li>
+    <li><b>Redo one clip, never four.</b></li>
+  </ul>
+  <div class="box">Results depend on your ideas, consistency and platform. This system gives you a professional process. It doesn't promise views or income.</div>
+  <div class="foot"><span>Kharune Studios</span><span>4</span></div>
+</section>
+</body></html>
