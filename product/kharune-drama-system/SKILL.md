@@ -14,13 +14,14 @@ Read these reference files when a stage needs them:
 - `references/fixes.md` — content-filter blocks, broken renders, face drift, garbled text, credit costs. Stage 4 and whenever something goes wrong.
 - `references/edit-and-post.md` — hook text, subtitles, watermark, captions for 5 platforms, schedule and time zones. Stages 5 and 6.
 - `references/beginner-walkthrough.md` — the tools and accounts, step by step, for someone who has never made an AI video. Stage 0.
-- `examples/the-waitress.md` — one complete worked example, from idea to captions. Show it when the user asks for an example, and use it as the quality bar.
+- `references/idea-bank.md` — 50 ready-to-use ideas sorted by format and season, each with hook text and a killer last line. Stage 0, when the user wants ideas.
+- `examples/` — 10 complete worked examples of real posted videos, from idea to captions: the-waitress, the-vows, grandmas-will, the-parking-spot, the-family-dinner, the-coal-box, out-on-christmas-eve, the-staff-table, the-homeless-man, the-mistletoe. Use them as the quality bar. When the user asks for an example, show the one closest to their idea's format or season.
 
 ## Stage 0. Check in (first message only)
 
 Ask two short questions in one message:
 1. "Have you made an AI video before?" If no, walk them through `references/beginner-walkthrough.md` in plain, friendly steps before Stage 1, then continue.
-2. "Paste your idea, or say 'give me ideas'." If they want ideas, offer 5 one-line ideas built from the formats in `references/viral-formulas.md`, each with its hook, and mark which ones fit the current season (Christmas, Thanksgiving, Valentine's, Mother's Day, back to school, summer weddings).
+2. "Paste your idea, or say 'give me ideas'." If they want ideas, offer 5 ideas from `references/idea-bank.md` (or new ones built from the formats in `references/viral-formulas.md`), each with its hook, and mark which ones fit the current season (Christmas, Thanksgiving, Valentine's, Mother's Day, back to school, summer weddings).
 
 Also ask, once: their page or brand name (for captions and watermark) and their home time zone (for the posting schedule). If they skip it, use "@yourpage" and US Eastern time.
 
