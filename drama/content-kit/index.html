@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kharune Studios Content Kit</title>
+<meta name="claude:search" content="A 10-day posting kit for ten one-minute AI drama videos. Each day has a video preview, download links and copy-ready captions for YouTube Shorts, TikTok, Instagram, Facebook and X, plus a pinned comment. Dark black and neon-lime branded layout with a sticky week switcher, like a social media content calendar.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#0b0b0a;--panel:#151513;--line:#2b2b27;--fg:#f1f1ea;--muted:#a3a39a;--lime:#E0FB23;--ink:#0b0b0a;
+--display:"Archivo Black","Arial Black",Impact,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 var(--body);overflow-x:clip}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1100px;margin:0 auto;padding-block:max(22px,env(safe-area-inset-top,0px)) 64px;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+header{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+header img{width:72px;height:72px;border-radius:14px;flex:none}
+h1{font:clamp(26px,4.4vw,40px)/1.05 var(--display);margin:0}
+h1 span{color:var(--lime)}
+.sub{color:var(--muted);margin:4px 0 0}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);display:flex;gap:8px;flex-wrap:wrap;padding-block:10px;border-bottom:1px solid var(--line);margin-bottom:18px}
+nav a{font:800 13px var(--body);color:var(--fg);text-decoration:none;padding:9px 14px;border:1px solid var(--line);border-radius:999px}
+nav a:hover,nav a:focus-visible{border-color:var(--lime);color:var(--lime);outline:none}
+.how{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;color:var(--muted);font-size:14px;margin-bottom:26px}
+.how b{color:var(--fg)}
+.how ul{margin:6px 0 0;padding-left:18px}
+.sched{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:30px}
+.sched a{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;text-decoration:none;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px}
+.sched a:hover{border-color:var(--lime)}
+.sched img{width:44px;height:78px;object-fit:cover;border-radius:8px}
+.sched b{display:block;font:13px var(--display);color:var(--lime)}
+.sched small{font-size:12px;color:var(--muted);line-height:1.3;display:block}
+.week{display:grid;gap:16px;margin-bottom:34px;scroll-margin-top:70px}
+.week>h2{font:24px var(--display);margin:0}
+.week>h2 small{font:600 13px var(--body);color:var(--muted);margin-left:8px}
+.post{display:grid;grid-template-columns:230px minmax(0,1fr);gap:22px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;scroll-margin-top:70px}
+@media(max-width:740px){.post{grid-template-columns:1fr}.side{max-width:280px}}
+.prev{aspect-ratio:9/16;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#000}
+.prev video{width:100%;height:100%;object-fit:cover;display:block}
+.dl{display:grid;gap:8px;margin-top:12px}
+.btn{display:flex;align-items:center;justify-content:center;font:800 13px var(--body);padding:11px 12px;border-radius:10px;text-decoration:none;border:1px solid var(--line);color:var(--fg);min-height:44px}
+.btn.primary{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.btn:hover{border-color:var(--lime)}
+.btn:focus-visible,.copy:focus-visible,.tab:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.day{font:800 13px var(--body);color:var(--lime)}
+.post h3{font:22px/1.15 var(--display);margin:4px 0 2px}
+.hook{color:var(--muted);margin:0}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 4px}
+.tab{font:800 12px var(--body);padding:8px 12px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--fg);cursor:pointer;min-height:36px}
+.tab[aria-selected=true]{background:var(--lime);color:var(--ink);border-color:var(--lime)}
+.block{border-top:1px solid var(--line);padding-top:12px;margin-top:12px}
+.block h4{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 0 6px;font:800 12px var(--body);color:var(--muted)}
+.copy{font:800 12px var(--body);color:var(--lime);background:transparent;border:1px solid color-mix(in srgb,var(--lime) 45%,transparent);border-radius:8px;padding:7px 12px;cursor:pointer;min-height:34px}
+.text{white-space:pre-wrap;margin:0;max-width:68ch;overflow-wrap:anywhere}
+.count{font-weight:600;color:var(--muted)}
+@media(prefers-reduced-motion:no-preference){.btn,.copy,.tab{transition:transform .12s}.btn:active,.copy:active{transform:scale(.97)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="logo.png" alt="Kharune Studios logo">
+    <div>
+      <h1>Kharune Studios <span>content kit</span></h1>
+      <p class="sub">10 days, 10 dramas · Dec 13–22 · one post a day at 7:00 PM ET (1:00 AM WAT) on YouTube Shorts, TikTok, Instagram, Facebook and X</p>
+    </div>
+  </header>
+  <nav aria-label="Weeks"><a href="#week-1">Week 1 · Dec 13–17</a><a href="#week-2">Week 2 · Dec 18–22</a></nav>
+  <div class="how">
+    <b>How to use this kit</b>
+    <ul>
+      <li><b>Download:</b> each Download button opens the file in a new tab. On a phone, press and hold the video and choose Save. On a computer, right-click it and choose Save as.</li>
+      <li><b>Post the same video on all 5 platforms on the same day</b>, then pin the pinned comment on each one.</li>
+      <li><b>Turn on the AI label everywhere:</b> TikTok "AI-generated content", Instagram and Facebook "AI info", YouTube "Altered or synthetic content". Unlabeled AI videos get their reach cut.</li>
+      <li><b>Order:</b> regular dramas and Christmas dramas alternate, and the Christmas ones get closer together as December 25 gets closer.</li>
+      <li><b>Cover frame:</b> on TikTok and Instagram, pick the frame shown under "Download thumbnail", or upload that image as the cover.</li>
+    </ul>
+  </div>
+  <div class="sched" id="sched"></div>
+  <div id="kit"></div>
+</div>
+<script>
+{
+const RAW="https://raw.githubusercontent.com/finaltoucch/final/claude/awesome-bardeen-5a8ju2/drama/content-kit/";
+const PIN="Follow Kharune Studios 🔥 A new drama drops every day at 7PM ET. Which one should get a Part 2? 👀";
+const SUBYT="New drama every day at 7PM ET. Subscribe to Kharune Studios 🔥";
+const P=[
+{f:"01_the_waitress",date:"Sat, Dec 13",title:"The Waitress",hook:"She humiliated a waitress... then went to her job interview",
+yt:"She Humiliated a Waitress… Then Walked Into Her Job Interview 😳",
+ytd:`She poured wine on the waitress and laughed. The next morning, the CEO walked in… 👀\nWould you have hired her? Comment below 👇\n${SUBYT}\n#shorts #shortdrama #plottwist #karma`,
+tt:"She poured wine on the waitress… then walked into HER interview 😳 Would you hire her? 👀 #shortdrama #plottwist #karma #minidrama #fyp",
+ig:"She poured wine on the waitress and laughed… 🍷\nThe next morning, the CEO walked in. 😳\n\nWould YOU have hired her? 👇\nFollow @kharunestudios for a new drama every day 🔥\n\n#shortdrama #plottwist #karma #minidrama #reels",
+fb:"She thought the waitress was \"nobody\"… 🍷😳\n\nShe poured wine on her head, laughed, and bragged about her big job interview the next day. Then the door opened… and the CEO walked in.\n\nBe honest. Would you have hired her? 👇\n\nFollow Kharune Studios for a new drama every day at 7PM 🔥\n#shortdrama #karma #plottwist",
+x:"She poured wine on a waitress and laughed.\n\nThe next morning she walked into her dream job interview… and the waitress was the CEO. 😳\n\nWould you have hired her? #shortdrama #karma"},
+{f:"06_the_coal_box",date:"Sun, Dec 14",title:"The Coal Box",xmas:1,hook:"She gave his fiancée COAL... then she opened her gift",
+yt:"She Gave Her Son's Fiancée COAL for Christmas… Then She Opened Her Gift 🎁",
+ytd:`"Coal. For the girl who's only here for my son's money." 😳\nOne gold envelope changed everything. 🎄\nDid she deserve it? 👇\n${SUBYT}\n#shorts #christmasdrama #karma #plottwist`,
+tt:"She gave his fiancée COAL for Christmas… then opened HER gift 🎁😳 Did she deserve it? #christmasdrama #karma #plottwist #shortdrama #fyp",
+ig:"She gave her son's fiancée a ring box… with COAL inside. 🎁\n\"For the girl who's only here for my son's money.\" 😳\n\nThen the fiancée handed HER an envelope… 🎄\n\nDid she deserve it? 👇\nFollow @kharunestudios for a new drama every day 🔥\n\n#christmasdrama #karma #plottwist #shortdrama #reels",
+fb:"Christmas morning. The whole family around the tree… 🎄\n\nThen the mother-in-law handed her son's fiancée a little red ring box. Inside? A lump of coal. \"For the girl who's only here for my son's money.\" 😳\n\nShe had no idea the fiancée was the investor who secretly saved her company. 😌\n\nWould you have kept the coal? 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#christmas #karma #familydrama",
+x:"She gave her son's fiancée a lump of COAL for Christmas. \"For the girl who's only here for my son's money.\"\n\nThe fiancée had secretly saved her company. 🎁😳\n\n#christmasdrama #karma"},
+{f:"02_the_vows",date:"Mon, Dec 15",title:"The Vows",hook:"The bride didn't read her vows... she read HIS texts",
+yt:"The Bride Didn't Read Her Vows… She Read HIS Texts 💍",
+ytd:`He thought she'd never find out. She put it on the big screen. In front of everyone. 😶\nWas she too harsh? 👇\n${SUBYT}\n#shorts #weddingdrama #cheating #plottwist`,
+tt:"She didn't read her vows… she read HIS texts 💍😶 Too harsh or he deserved it? #weddingdrama #cheating #plottwist #shortdrama #fyp",
+ig:"She didn't read her vows… 💍\nShe read HIS texts. On the big screen. In front of everyone. 😶\n\nToo harsh, or did he deserve it? 👇\nFollow @kharunestudios for daily drama 🔥\n\n#weddingdrama #cheating #plottwist #shortdrama #reels",
+fb:"Imagine finding out at your OWN wedding… 💍😶\n\nInstead of reading her vows, the bride put her groom's secret texts with the maid of honor up on the big screen. And then his father stood up and reminded him about the prenup… 😌\n\nWas she too harsh, or did he get exactly what he deserved? 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#weddingdrama #cheating #karma",
+x:"Instead of reading her vows, the bride put the groom's texts to her maid of honor on the big screen. 💍\n\nThen his dad brought up the prenup. 😶\n\nToo harsh? #weddingdrama #cheating"},
+{f:"09_the_homeless_man",date:"Tue, Dec 16",title:"The Homeless Man",xmas:1,hook:"She mocked a homeless man... then walked into her meeting",
+yt:"She Mocked a Homeless Man on Christmas Eve… Then Walked Into Her Meeting ❄️",
+ytd:`"Get a job. It's Christmas, not charity day." 😤\nAn hour later, the "homeless man" walked into her billionaire meeting… in a suit. 😳\nThe barista's ending got me 🥹👇\n${SUBYT}\n#shorts #christmasdrama #karma #kindness`,
+tt:"She mocked a homeless man on Christmas Eve… he was the billionaire she was meeting 😳❄️ #christmasdrama #karma #kindness #shortdrama #fyp",
+ig:"\"Get a job. It's Christmas, not charity day.\" ❄️\nAn hour later, the \"homeless man\" walked into her meeting… in a suit. 😳\n\nAnd the barista who gave him free coffee? Watch till the end 🥹\n\nWould you have helped him? 👇\nFollow @kharunestudios 🔥\n\n#christmasdrama #karma #kindness #shortdrama #reels",
+fb:"Be kind to everyone at Christmas. You never know who they are. ❄️🙏\n\nA rich woman laughed at an old man asking for coffee money. A young barista gave him coffee and a sandwich for free. That night, the old man walked into a luxury hotel… wearing a suit. He was the billionaire. 😳\n\nGuess who got the job? 🥹👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#kindness #karma #christmas",
+x:"\"Get a job. It's Christmas, not charity day.\"\n\nAn hour later the homeless man walked into her meeting in a suit. He was the billionaire. ❄️😳\n\nThe barista's ending 🥹 #christmasdrama #kindness"},
+{f:"04_the_parking_spot",date:"Wed, Dec 17",title:"The Parking Spot",hook:"He insulted a stranger... then needed him to save his child",
+yt:"He Insulted a Stranger in the Parking Lot… Then Needed Him to Save His Daughter 🙏",
+ytd:`"People like you don't have anywhere important to be."\n10 minutes later, the stranger walked in wearing scrubs. 😳\nWould you have saved her? 👇\n${SUBYT}\n#shorts #karma #plottwist #shortdrama`,
+tt:"He insulted a stranger in the parking lot… 10 minutes later he needed him 😳🙏 #instantkarma #plottwist #shortdrama #karma #fyp",
+ig:"\"People like you don't have anywhere important to be.\" 🚗\n10 minutes later, the stranger walked in wearing scrubs. 😳\n\nWould you have saved her? 🙏👇\nFollow @kharunestudios for daily drama 🔥\n\n#karma #instantkarma #plottwist #shortdrama #reels",
+fb:"Never judge someone in a parking lot… 🚗🙏\n\nA rich man screamed at a tired stranger for taking the last parking spot at the hospital. Ten minutes later, his daughter needed emergency surgery… and guess who walked through the doors? 😳\n\nIf you were the surgeon, what would YOU have done? 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#karma #bekind #plottwist",
+x:"\"People like you don't have anywhere important to be.\"\n\n10 minutes later his daughter needed surgery… and the stranger walked in wearing scrubs. 🙏😳\n\n#instantkarma #shortdrama"},
+{f:"08_the_staff_table",date:"Thu, Dec 18",title:"The Staff Table",xmas:1,hook:"Sent to eat with the staff... but she paid for the dinner",
+yt:"They Sent Her to Eat With the Staff on Christmas Eve… She Paid for Everything 🎄",
+ytd:`"Oh, not here. You'll eat in the kitchen with the staff." 🍽️\nThen the catering manager walked in with the bill… 😳\nWas her son right to walk out? 👇\n${SUBYT}\n#shorts #christmasdrama #familydrama #karma`,
+tt:"Her daughter-in-law sent her to eat with the staff… she paid for the whole dinner 🎄😳 #christmasdrama #familydrama #motherinlaw #shortdrama #fyp",
+ig:"\"Oh, not here. You'll eat in the kitchen with the staff.\" 🍽️\nShe said it to her mother-in-law. On Christmas Eve. 🎄\n\nShe didn't know who paid for the dinner… or the house. 😌\n\nWas her son right to walk out? 👇\nFollow @kharunestudios 🔥\n\n#christmasdrama #familydrama #motherinlaw #karma #reels",
+fb:"She brought a homemade pie to Christmas Eve dinner… 🥧🎄\n\nAnd her daughter-in-law sent her to eat in the kitchen with the staff. In front of everyone. What nobody knew: she paid for the dinner. And the house. For three years. 😌\n\nThen her son stood up and took her hand… ❤️\n\nTag someone who'd do this for their mom 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#christmas #familydrama #mom",
+x:"Her daughter-in-law sent her to eat with the staff on Christmas Eve.\n\nShe had paid for the dinner. And the house. For 3 years. 🎄\n\nThen her son stood up. ❤️ #christmasdrama #familydrama"},
+{f:"03_grandmas_will",date:"Fri, Dec 19",title:"Grandma's Will",hook:"They called her useless... until Grandma's will was read",
+yt:"They Called Her the Useless Granddaughter… Until Grandma's Will Was Read 💰",
+ytd:`Ten years of Sunday visits. $12 million. And a mirror for the greedy cousin. 🪞😂\nTag someone who never visits Grandma 👇\n${SUBYT}\n#shorts #inheritance #karma #familydrama`,
+tt:"They called her useless… then Grandma's will was read 💰🪞 Tag someone who never visits Grandma 😂 #inheritance #karma #familydrama #shortdrama #fyp",
+ig:"They called her \"the useless granddaughter\"… 🙄\nThen Grandma's will was read. 💰\n\n$12 million for her. A mirror for the greedy cousin. 🪞😂\nTag someone who never visits Grandma 👇\n\n#inheritance #karma #familydrama #shortdrama #reels",
+fb:"Grandma saw EVERYTHING. 😌💰\n\nThe family mocked the quiet granddaughter for years. But she was the only one who visited Grandma every single Sunday. When the will was read, she got the house, the land and $12 million. And the greedy cousin? He got a mirror. 🪞😂\n\nTag someone who needs to call their Grandma today 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#karma #grandma #inheritance",
+x:"They called her the useless granddaughter.\n\nShe visited Grandma every Sunday for 10 years. The will: $12 million for her… and a mirror for the greedy cousin. 🪞💰\n\n#karma #inheritance"},
+{f:"10_the_mistletoe",date:"Sat, Dec 20",title:"The Mistletoe",xmas:1,hook:"Caught under the mistletoe... so he changed her gift",
+yt:"He Caught His Wife Under the Mistletoe… So He Changed Her Gift 🎁💔",
+ytd:`She was holding hands with her coworker at the office Christmas party. 💔\nHe walked over calmly and handed her a gift: divorce papers. 😶\nAnd that ending… 😂👇\n${SUBYT}\n#shorts #christmasdrama #cheating #plottwist`,
+tt:"He caught his wife under the mistletoe… so he changed her Christmas gift 🎁💔 Wait for the ending 😂 #christmasdrama #cheating #plottwist #shortdrama #fyp",
+ig:"He came to surprise his wife at the Christmas party… 🎁\nShe was under the mistletoe with her coworker. 💔\n\nSo he handed her a different gift. 😶\nAnd that ending 😂\n\nTeam Ben? 👇\nFollow @kharunestudios 🔥\n\n#christmasdrama #cheating #plottwist #shortdrama #reels",
+fb:"He bought her diamonds for Christmas… 💎🎄\n\nThen he walked into her office party and saw her holding hands with a coworker under the mistletoe. He didn't yell. He didn't cry. He just handed her a gift box. Inside: divorce papers. 😶 And the coworker? His wife was standing right behind him. 😂\n\nTeam Ben? 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#christmas #cheating #karma",
+x:"He caught his wife under the mistletoe with her coworker.\n\nSo he swapped the diamonds for divorce papers. 🎁💔\n\nThe coworker's ending though 😂 #christmasdrama #cheating"},
+{f:"05_thanksgiving",date:"Sun, Dec 21",title:"Family Dinner",hook:"She announced her pregnancy... and my husband choked",
+yt:"My Sister-in-Law Announced She's Pregnant… and My Husband Choked 😳",
+ytd:`Everyone was celebrating… until I checked my phone. 📱\nShould there be a Part 2? 👀👇\n${SUBYT}\n#shorts #familydrama #plottwist #cheating`,
+tt:"She announced she's pregnant… and my husband choked 😳 Comment PART 2 👀 #familydrama #plottwist #cheating #shortdrama #fyp",
+ig:"She announced she's pregnant at family dinner… 🤰\nand my husband choked on his wine. 😳\n\nComment \"PART 2\" if you want to know what happened next 👀👇\nFollow @kharunestudios 🔥\n\n#familydrama #plottwist #cheating #shortdrama #reels",
+fb:"Family dinner was going perfectly… until THIS. 😳🍷\n\nMy sister-in-law stood up and announced she was pregnant. Everyone cheered… except my husband, who choked on his wine. Then I checked my phone and found a hotel receipt from 9 weeks ago. 📱\n\nShould I make a Part 2? Comment \"PART 2\" 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#familydrama #plottwist #cheating",
+x:"My sister-in-law announced she's pregnant at family dinner.\n\nEveryone cheered. My husband choked on his wine. 😳\n\nPart 2? #familydrama #plottwist"},
+{f:"07_christmas_eve",date:"Mon, Dec 22",title:"Christmas Eve",xmas:1,hook:"He threw his wife out... but whose house was it?",
+yt:"He Threw His Wife Out on Christmas Eve… But Whose House Was It? 🏠❄️",
+ytd:`"Merry Christmas. Get out. Tiffany lives here now." ❄️\nHe forgot one tiny detail… the deed. 😌\nWould you give him the hour? 👇\n${SUBYT}\n#shorts #christmasdrama #cheating #karma`,
+tt:"He threw his wife out on Christmas Eve for his mistress… but whose name was on the deed? 🏠❄️ #christmasdrama #cheating #karma #shortdrama #fyp",
+ig:"\"Merry Christmas. Get out. Tiffany lives here now.\" ❄️\nHe threw her suitcase into the snow… 🧳\n\nOne phone call later, the police showed up. And the deed had HER name on it. 😌\n\nOne hour was too generous, right? 👇\nFollow @kharunestudios 🔥\n\n#christmasdrama #cheating #karma #shortdrama #reels",
+fb:"Christmas Eve. Snow falling. And he threw his wife's suitcase onto the porch… ❄️🧳\n\n\"Get out. Tiffany lives here now.\" He even had his mistress waiting inside with champagne. But he forgot one thing: the house belonged to her grandmother. The deed was in HER name. 😌\n\nWhat would you have done? 👇\n\nFollow Kharune Studios for a new drama every day 🔥\n#christmas #cheating #karma",
+x:"\"Merry Christmas. Get out. Tiffany lives here now.\"\n\nHe threw his wife out on Christmas Eve. One problem: the deed was in HER name. 🏠❄️\n\n#christmasdrama #karma"}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const block=(name,text,n)=>`<div class="block"><h4><span>${name}${n?` <span class="count">· ${[...text].length}/${n}</span>`:""}</span><button class="copy" type="button" data-copy="${esc(text)}">Copy</button></h4><p class="text">${esc(text)}</p></div>`;
+const plat={yt:p=>block("Title",p.yt,100)+block("Description",p.ytd),tt:p=>block("Caption",p.tt),ig:p=>block("Caption",p.ig),fb:p=>block("Caption",p.fb),x:p=>block("Post",p.x,280)};
+const names={yt:"YouTube Shorts",tt:"TikTok",ig:"Instagram",fb:"Facebook",x:"X (Twitter)"};
+const post=(p,i)=>`<article class="post" id="day-${i+1}">
+ <div class="side"><div class="prev"><video src="videos/${p.f}.mp4" poster="thumbs/${p.f}.jpg" controls playsinline preload="none" aria-label="${esc(p.title)} video"></video></div>
+  <div class="dl"><a class="btn primary" href="${RAW}videos/${p.f}.mp4" target="_blank" rel="noopener">▶ Download video</a><a class="btn" href="${RAW}thumbs/${p.f}.jpg" target="_blank" rel="noopener">Download thumbnail</a></div></div>
+ <div><span class="day">Day ${i+1} · ${p.date} · 7:00 PM ET${p.xmas?" · Christmas drama":""}</span>
+  <h3>${esc(p.title)}</h3><p class="hook">Hook on screen: ${esc(p.hook)}</p>
+  <div class="tabs" role="tablist">${Object.keys(names).map((k,j)=>`<button class="tab" type="button" role="tab" data-p="${k}" aria-selected="${j==0}">${names[k]}</button>`).join("")}</div>
+  ${Object.keys(names).map((k,j)=>`<div class="pane" data-p="${k}"${j?" hidden":""}>${plat[k](p)}</div>`).join("")}
+  ${block("Pinned comment (all platforms)",PIN)}
+ </div></article>`;
+document.getElementById("sched").innerHTML=P.map((p,i)=>`<a href="#day-${i+1}"><img src="thumbs/${p.f}.jpg" alt=""><span><b>Day ${i+1}</b><small>${p.date}<br>${esc(p.title)}</small></span></a>`).join("");
+document.getElementById("kit").innerHTML=`<section class="week" id="week-1"><h2>Week 1<small>Dec 13–17</small></h2>${P.slice(0,5).map(post).join("")}</section><section class="week" id="week-2"><h2>Week 2<small>Dec 18–22</small></h2>${P.slice(5).map((p,i)=>post(p,i+5)).join("")}</section>`;
+document.addEventListener("click",async ev=>{
+  const t=ev.target.closest(".tab");
+  if(t){const a=t.closest("article");a.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",b===t));a.querySelectorAll(".pane").forEach(p=>p.hidden=p.dataset.p!==t.dataset.p);return}
+  const b=ev.target.closest(".copy"); if(!b) return;
+  const label=b.dataset.label||(b.dataset.label=b.textContent);
+  try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent="Copied"}
+  catch(e){const p=b.closest(".block").querySelector(".text");const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent="Selected"}
+  setTimeout(()=>{b.textContent=label},1600);
+});
+}
+</script>
+</body>
+</html>
