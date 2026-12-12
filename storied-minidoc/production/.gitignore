@@ -1,2 +1,5 @@
 build/
 out/NoWalls_*.mp4
+interview/*.mov
+interview/*.mp4
+interview/*.wav
