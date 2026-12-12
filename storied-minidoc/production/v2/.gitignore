@@ -1,0 +1,4 @@
+out/
+kw/
+__pycache__/
+frames/*_old.png
