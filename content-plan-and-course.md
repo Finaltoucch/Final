@@ -56,22 +56,17 @@ Rule: every episode **starts** on the last episode's cliffhanger, so the first 3
 - **"My Husband Is a Dragon King":** fantasy romance, the fastest-growing AI genre in 2026.
 - **"Sold to the Billionaire":** a girl is married off to pay her father's debt, and the cold husband falls for her.
 
-### Posting schedule: 2 posts per day
-Two full episodes a day is not realistic for one person, because each episode takes about 7–11 hours to make. So:
+### Posting schedule: 1 post per day at 8 PM WAT
+Quality beats volume. One strong post a day, every day, without missing.
 
-| Time (WAT) | What to post |
+| Day | What to post |
 |---|---|
-| **12 PM** | **New drama episode** (Ep 1, 2, 3…) |
-| **8 PM** | **Support video**, rotating: |
-| | Mon: "How I made this scene with AI" (sells the course) |
-| | Tue: Cliffhanger replay + "What should Adaeze do?" poll |
-| | Wed: Behind the scenes, before vs after AI |
-| | Thu: Recap of the week in 60 sec |
-| | Fri: "How I made this scene with AI" |
-| | Sat: Bonus scene / villain moment cut |
-| | Sun: Teaser for next week |
+| **Mon–Sat** | **New drama episode** (Ep 1, 2, 3…) |
+| **Sun** | **"How I made this scene with AI"** video, which sells the course |
 
-**Before launch:** have 10 episodes finished so you never miss a day.
+- **Season 1 (30 episodes) runs about 5 weeks.**
+- **Use Stories and Status** (Facebook, WhatsApp) for extras that don't need a full video: polls ("What should Adaeze do?"), cliffhanger replays, teasers.
+- **Before launch:** have 10 episodes finished so you never miss a day.
 **Where to post:** Facebook (pays Nigerian creators), YouTube Shorts, TikTok (reach only, it doesn't pay in Nigeria). Use the same video on all three.
 **Captions on every video.** Most people watch with the sound off.
 
@@ -91,7 +86,7 @@ Two full episodes a day is not realistic for one person, because each episode ta
 4. **Turn images into video:** image-to-video step by step (Kling / Higgsfield / Seedance), and which shots work best.
 5. **Voices and lip sync:** AI voices (ElevenLabs) and fixing mouth movement.
 6. **Edit in CapCut:** 9:16, captions, music, sound effects, cliffhanger cuts.
-7. **Post and grow:** the 2-a-day schedule, hooks, titles, what to post on Facebook, YouTube and TikTok.
+7. **Post and grow:** the once-a-day schedule, hooks, titles, what to post on Facebook, YouTube and TikTok.
 8. **Make money:** Facebook monetization, YouTube paid episodes, selling your own products.
 
 ### Bonuses (make people buy now)
@@ -101,7 +96,7 @@ Two full episodes a day is not realistic for one person, because each episode ta
 - CapCut caption style guide
 
 ### How the content sells the course
-1. The 8 PM "How I made this scene" videos end with: **"Comment COURSE and I'll send you the link."**
+1. The Sunday "How I made this scene" videos end with: **"Comment COURSE and I'll send you the link."**
 2. Send the Nestuge link by DM, and keep it in your bio as well.
 3. Collect emails or WhatsApp numbers with a free gift: **"10 cliffhanger lines + 1 script template."**
 4. Launch the course to that list.
