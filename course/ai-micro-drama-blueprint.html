@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AI Micro Drama Blueprint</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm 18mm 16mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Helvetica Neue", Arial, sans-serif; color: #1d1d1f; font-size: 11pt; line-height: 1.55; margin: 0; }
+  h1 { font-size: 26pt; line-height: 1.15; margin: 0 0 6mm; color: #7a1029; }
+  h2 { font-size: 13pt; margin: 7mm 0 2mm; color: #7a1029; }
+  h3 { font-size: 11.5pt; margin: 5mm 0 1.5mm; }
+  p { margin: 0 0 3mm; }
+  ul, ol { margin: 0 0 3mm; padding-left: 6mm; }
+  li { margin-bottom: 1mm; }
+  .chapter { page-break-before: always; }
+  .kicker { text-transform: uppercase; letter-spacing: .12em; font-size: 9pt; color: #b0893c; font-weight: 700; margin-bottom: 2mm; }
+  table { width: 100%; border-collapse: collapse; margin: 2mm 0 4mm; font-size: 10pt; }
+  th, td { border: 1px solid #ddd; padding: 2mm 2.5mm; text-align: left; vertical-align: top; }
+  th { background: #f6eef0; }
+  .box { background: #faf6ee; border-left: 4px solid #b0893c; padding: 3mm 4mm; margin: 3mm 0 4mm; page-break-inside: avoid; }
+  .warn { background: #fdf0f2; border-left: 4px solid #7a1029; padding: 3mm 4mm; margin: 3mm 0 4mm; page-break-inside: avoid; }
+  .prompt { font-family: "Courier New", monospace; font-size: 9.5pt; background: #f4f4f6; border: 1px solid #e2e2e6; padding: 3mm; margin: 2mm 0 4mm; white-space: pre-wrap; page-break-inside: avoid; }
+  .fill { border-bottom: 1px solid #999; display: inline-block; min-width: 60mm; }
+  .cover { height: 255mm; display: flex; flex-direction: column; justify-content: center; text-align: center; background: linear-gradient(160deg, #2b0610 0%, #7a1029 60%, #b0893c 100%); color: #fff; margin: -18mm -16mm 0; padding: 0 20mm; }
+  .cover h1 { color: #fff; font-size: 40pt; margin-bottom: 4mm; }
+  .cover .sub { font-size: 15pt; opacity: .95; margin-bottom: 14mm; }
+  .cover .by { font-size: 11pt; opacity: .85; }
+  .toc li { margin-bottom: 1.5mm; }
+  .cols { columns: 2; column-gap: 8mm; }
+  .cols li { break-inside: avoid; }
+  .small { font-size: 9.5pt; color: #555; }
+</style>
+</head>
+<body>
+
+<!-- COVER -->
+<div class="cover">
+  <div class="kicker" style="color:#f3d9a0">The step-by-step guide</div>
+  <h1>AI Micro Drama Blueprint</h1>
+  <div class="sub">Create viral drama series with AI.<br>No camera. No actors. No studio.</div>
+  <div class="by">By [Your Name] &nbsp;·&nbsp; 2026 Edition</div>
+</div>
+
+<!-- CONTENTS -->
+<div class="chapter">
+  <h1>What's inside</h1>
+  <ol class="toc">
+    <li>Welcome: how to use this guide</li>
+    <li>What works: the 5 drama formats people can't stop watching</li>
+    <li>The anatomy of a winning episode</li>
+    <li>Write your whole series with AI</li>
+    <li>Characters that look the same in every episode</li>
+    <li>Make the scenes: from images to video</li>
+    <li>Voices and lip sync</li>
+    <li>Edit like a pro in CapCut</li>
+    <li>Post and grow your page</li>
+    <li>How creators make money from micro dramas</li>
+    <li>Rules that keep your page safe</li>
+    <li>Your budget and time plan</li>
+  </ol>
+  <h2>Bonuses</h2>
+  <ol class="toc" start="13">
+    <li>Fill-in-the-blank series bible and episode script template</li>
+    <li>100 hooks and cliffhanger lines</li>
+    <li>The prompt pack (scripts, characters, scenes, motion)</li>
+    <li>CapCut caption style guide</li>
+    <li>30-day launch checklist</li>
+  </ol>
+</div>
+
+<!-- 1 WELCOME -->
+<div class="chapter">
+  <div class="kicker">Chapter 1</div>
+  <h1>Welcome: how to use this guide</h1>
+  <p>Micro dramas are short, vertical drama series. Each episode is 1–2 minutes and ends on a cliffhanger that makes people need the next one. They have become one of the fastest-growing kinds of entertainment in the world, and in 2026 most new micro dramas are made with AI.</p>
+  <p>That means one person with a phone or laptop can now make a series that would have needed actors, a camera crew and a location a few years ago.</p>
+  <p>This guide shows you the exact process, from idea to posted episode:</p>
+  <ol>
+    <li><b>Pick a format that works</b> (Chapter 2)</li>
+    <li><b>Structure every episode</b> so people keep watching (Chapter 3)</li>
+    <li><b>Write the series with AI</b> (Chapter 4)</li>
+    <li><b>Create characters</b> that stay consistent (Chapter 5)</li>
+    <li><b>Turn them into video scenes</b> (Chapter 6)</li>
+    <li><b>Add voices</b> (Chapter 7)</li>
+    <li><b>Edit</b> (Chapter 8)</li>
+    <li><b>Post, grow and earn</b> (Chapters 9–10)</li>
+  </ol>
+  <div class="box"><b>How to use it:</b> read it once from start to finish. Then go back to Chapter 4 and start building your first series with the templates and prompts in the bonus section. Don't wait to be perfect. Your first episode will be your worst, and that is normal.</div>
+  <div class="warn"><b>Honest note:</b> this guide teaches a skill. It does not promise any income. Results depend on your story, your consistency and the platforms. AI tools also change fast, so prices and features here are as of December 2026. Always check the tool's website.</div>
+</div>
+
+<!-- 2 WHAT WORKS -->
+<div class="chapter">
+  <div class="kicker">Chapter 2</div>
+  <h1>What works: the 5 drama formats people can't stop watching</h1>
+  <p>Micro drama viewers are mostly <b>women aged 25–55</b>. They watch for emotion, wish-fulfilment and payback. These five formats keep winning:</p>
+
+  <h2>1. Billionaire / CEO romance</h2>
+  <p>A poor or ordinary girl gets tied to a cold, rich, powerful man: a contract marriage, a one-night stand, a secret baby, a debt. He slowly falls for her. <b>Why it works:</b> pure fantasy and status.</p>
+
+  <h2>2. Revenge</h2>
+  <p>She is betrayed and humiliated by a husband, in-laws, a best friend or a boss. She comes back rich, powerful or beautiful, and destroys them. <b>Why it works:</b> viewers wait for the payback scenes, and every humiliation makes the payoff sweeter.</p>
+
+  <h2>3. Hidden identity</h2>
+  <p>Someone everyone looks down on (the gateman, the maid, the poor son-in-law) is secretly the heir, the owner or the boss. <b>Why it works:</b> the reveal moment, when the bullies realise who they insulted.</p>
+
+  <h2>4. Fantasy romance</h2>
+  <p>A dragon king, genie, werewolf, vampire or spirit falls for an ordinary girl. This is the fastest-growing AI genre in 2026, because AI can create magical visuals cheaply that would cost millions to film.</p>
+
+  <h2>5. Rich family drama</h2>
+  <p>Rejected by the in-laws, babies swapped at birth, inheritance wars, the wicked stepmother. <b>Why it works:</b> everybody knows a family like this.</p>
+
+  <div class="box"><b>The secret weapon: local flavour.</b> Take a proven global format and set it in your world: Lagos, Abuja, Port Harcourt, the village, owambe parties, the in-law wahala everyone recognises. A Nigerian short drama called <i>Billion Naira Bride</i> reportedly reached 25 million TikTok views in four days. Same tropes, local setting.</div>
+
+  <h3>The best combination</h3>
+  <p>The strongest series mix 2–3 formats. Example: <i>a girl humiliated at her wedding (revenge) marries a cold billionaire on a contract (billionaire romance) and turns out to be the lost daughter of an even richer man (hidden identity).</i></p>
+  <div class="warn">Copy <b>structures and tropes</b>, never a specific show's story, characters or title. Tropes belong to everyone; someone's actual story does not.</div>
+</div>
+
+<!-- 3 ANATOMY -->
+<div class="chapter">
+  <div class="kicker">Chapter 3</div>
+  <h1>The anatomy of a winning episode</h1>
+  <p>Every successful episode follows the same 4-part shape:</p>
+  <table>
+    <tr><th style="width:22%">Part</th><th style="width:18%">Time</th><th>What happens</th></tr>
+    <tr><td><b>1. Hook</b></td><td>0–3 sec</td><td>Start in the middle of the fire: a slap, a shocking line, a slammed door, a scream. No intros, no titles, no "previously on".</td></tr>
+    <tr><td><b>2. Escalation</b></td><td>3–40 sec</td><td>Make it worse. Insults pile up, the villain pushes harder, the stakes rise.</td></tr>
+    <tr><td><b>3. Reveal / turn</b></td><td>40–70 sec</td><td>Something changes: a secret comes out, someone fights back, the power shifts.</td></tr>
+    <tr><td><b>4. Cliffhanger</b></td><td>last 5–10 sec</td><td>Add a NEW, worse problem, then cut. End on a question, never an answer.</td></tr>
+  </table>
+
+  <h2>The golden rules</h2>
+  <ul>
+    <li><b>Length:</b> 60–90 seconds. Over 1 minute also helps with platform monetization rules.</li>
+    <li><b>Each episode starts on the last episode's cliffhanger.</b> That makes your hook automatic.</li>
+    <li><b>One big moment per episode.</b> Don't try to fit three twists into 90 seconds.</li>
+    <li><b>Faces, faces, faces.</b> Close-ups of emotion (tears, shock, anger, a smirk) carry the story on a small screen.</li>
+    <li><b>Short lines.</b> Dialogue should be punchy: "Kneel." "You're nothing." "Sign it."</li>
+    <li><b>Make the villain truly hateful.</b> The more people hate the villain, the more they need to see the payback.</li>
+    <li><b>Give a small win every 3–5 episodes</b>, so viewers don't get frustrated, then pull the rug again.</li>
+  </ul>
+
+  <h2>The 5 cliffhanger types</h2>
+  <ol>
+    <li><b>The arrival:</b> someone walks in at the worst possible moment.</li>
+    <li><b>The secret:</b> "There's something you need to know about your mother…"</li>
+    <li><b>The threat:</b> "If you don't sign by tomorrow, your father dies."</li>
+    <li><b>The discovery:</b> a photo, a letter, a DNA result, a text message.</li>
+    <li><b>The danger:</b> a car, a gun, a fall, a kidnapping.</li>
+  </ol>
+
+  <h2>Series shape</h2>
+  <p>Start with a season of <b>20–30 episodes</b>. Big turning points around episodes 10, 20 and the finale. End the season with a hook for Season 2.</p>
+</div>
+
+<!-- 4 WRITE -->
+<div class="chapter">
+  <div class="kicker">Chapter 4</div>
+  <h1>Write your whole series with AI</h1>
+  <p>Use an AI chat assistant (ChatGPT, Claude, Gemini) as your writing partner. You stay the boss of the story. The AI does the heavy lifting.</p>
+
+  <h2>Step 1: The series bible</h2>
+  <p>A one-page document with your title, premise, characters and the world. Use the template in Bonus 1, or ask the AI with prompt <b>W1</b> in the prompt pack.</p>
+
+  <h2>Step 2: The episode outline</h2>
+  <p>A list of all episodes, each with one line for <i>what happens</i> and one line for <i>the cliffhanger</i>. Use prompt <b>W2</b>. Read it carefully and fix anything that feels slow or silly. This is where your taste matters most.</p>
+
+  <h2>Step 3: Episode scripts</h2>
+  <p>Write one script per episode with prompt <b>W3</b>. Each script should be a list of short shots (3–6 seconds each), with who is in the shot, what they do, and any dialogue.</p>
+  <div class="box"><b>Tip:</b> a 75-second episode usually has <b>12–18 shots</b>. Fewer shots = less work and fewer AI mistakes. Plan smart: reaction close-ups are easy; crowd scenes and fights are hard.</div>
+
+  <h2>Step 4: The shot list</h2>
+  <p>Turn each script into a table (shot number, shot type, characters, location, action, dialogue). This becomes your production checklist. Use prompt <b>W4</b>.</p>
+
+  <h2>Make the AI write better</h2>
+  <ul>
+    <li>Tell it the audience: "women 25–55 who love Nigerian romance and revenge dramas".</li>
+    <li>Tell it the length: "75 seconds, maximum 15 shots".</li>
+    <li>Ask for <b>3 options</b> for every cliffhanger and pick the best.</li>
+    <li>Ask it to "make the dialogue shorter and more savage".</li>
+    <li>Give it your episode outline every time so it remembers the story.</li>
+  </ul>
+</div>
+
+<!-- 5 CHARACTERS -->
+<div class="chapter">
+  <div class="kicker">Chapter 5</div>
+  <h1>Characters that look the same in every episode</h1>
+  <p>This is the #1 problem in AI drama: your heroine has a different face in every scene. Viewers notice immediately. Here's how to fix it.</p>
+
+  <h2>The method: lock it in still images first</h2>
+  <ol>
+    <li><b>Write a character description</b> with fixed details: age, skin tone, face shape, hair, eyes, a signature item (earrings, a scar, glasses).</li>
+    <li><b>Generate a character sheet</b> with an image tool (Nano Banana Pro, Midjourney or the image tool inside Higgsfield / Kling) using prompt <b>C1</b>: front view, side view, three-quarter view, full body, on a plain background.</li>
+    <li><b>Generate many options and pick ONE face.</b> This is now your character, forever.</li>
+    <li><b>Save a reference pack</b> per character: 4–7 of the best images of that face. Video tools like Kling and Seedance let you upload several reference images per character.</li>
+    <li><b>Outfits:</b> create each new outfit FROM the locked reference image (edit the image, don't start a new prompt), so the face doesn't change.</li>
+  </ol>
+
+  <h2>Rules that save you</h2>
+  <ul>
+    <li>Keep a <b>character card</b> for each person with their exact description text. Paste the same text into every prompt.</li>
+    <li>Give characters <b>very different looks</b> (hair, age, build), so viewers never mix them up, even when the AI isn't perfect.</li>
+    <li>Do the same for <b>locations</b>: generate the mansion, the office and the wedding hall once, and reuse those images as references.</li>
+    <li>Fewer characters = easier. Season 1 should have <b>4–6 main characters</b>.</li>
+  </ul>
+</div>
+
+<!-- 6 SCENES -->
+<div class="chapter">
+  <div class="kicker">Chapter 6</div>
+  <h1>Make the scenes: from images to video</h1>
+
+  <h2>The workflow for every shot</h2>
+  <ol>
+    <li><b>Create the still frame</b> (the "keyframe"): your character, in the location, doing the action, in 9:16 vertical. Use your reference images.</li>
+    <li><b>Animate it</b> with an image-to-video tool: Kling (3.0), Seedance (2.0), Higgsfield, or Veo (3.1) for special hero shots. Write a short motion prompt (see <b>M1–M10</b>).</li>
+    <li><b>Generate 2–3 takes</b> and keep the best one.</li>
+    <li><b>Name and save it</b> with its shot number (e.g. <i>E01_S05.mp4</i>) so editing is easy.</li>
+  </ol>
+
+  <h2>Shot types to use</h2>
+  <table>
+    <tr><th>Shot</th><th>Use it for</th><th>AI difficulty</th></tr>
+    <tr><td>Close-up (face)</td><td>Emotion, reactions, dialogue</td><td>Easy ✅</td></tr>
+    <tr><td>Medium (waist up)</td><td>Two people talking, gestures</td><td>Medium</td></tr>
+    <tr><td>Wide (whole room)</td><td>Setting the scene, entrances</td><td>Medium</td></tr>
+    <tr><td>Insert (object)</td><td>A ring, a letter, a phone screen, a DNA envelope</td><td>Easy ✅</td></tr>
+    <tr><td>Crowd / action / fight</td><td>Parties, chases, slaps</td><td>Hard ⚠️</td></tr>
+  </table>
+
+  <h2>Pro tips</h2>
+  <ul>
+    <li><b>Keep clips short:</b> 4–6 seconds. Long clips drift and break.</li>
+    <li><b>One speaker per shot.</b> Two talking faces in one shot is where AI lip sync fails most.</li>
+    <li><b>Simple motion:</b> "slow push-in", "she turns her head", "tears roll down". Complicated actions come out strange.</li>
+    <li><b>Hard actions (a slap, a fall):</b> fake them with editing. Show the hand rising, cut to the reaction, add a loud slap sound. Your audience's brain fills in the rest.</li>
+    <li><b>Most of your cost is discarded takes.</b> Good keyframes = fewer failed videos.</li>
+  </ul>
+  <div class="box"><b>All-in-one option:</b> some platforms now offer "AI drama studios" that combine characters, scenes and video in one place (e.g. Higgsfield's Short Drama Studio, launched November 2026). They are new, so test before you commit.</div>
+</div>
+
+<!-- 7 VOICES -->
+<div class="chapter">
+  <div class="kicker">Chapter 7</div>
+  <h1>Voices and lip sync</h1>
+
+  <h2>Option A: The video tool's own audio</h2>
+  <p>Newer models (Kling 3.0, Veo 3.1) can generate speech and sound with the video. Fast, but you have less control over the voice and accent.</p>
+
+  <h2>Option B: Separate AI voices (recommended)</h2>
+  <ol>
+    <li>Choose one voice per character in <b>ElevenLabs</b> (or a similar tool) and use it in every episode. Pick voices with an accent that fits your story.</li>
+    <li>Generate each line of dialogue separately. Add emotion directions like <i>[angry]</i>, <i>[whispering]</i>, <i>[crying]</i>.</li>
+    <li>Sync the mouth to the voice with a lip-sync tool (Kling Lip Sync, Hedra, HeyGen or similar).</li>
+  </ol>
+
+  <h2>Tricks to hide weak lip sync</h2>
+  <ul>
+    <li>Put some lines over a <b>reaction shot</b> of the person listening. You only need the speaker's mouth on screen for the key lines.</li>
+    <li>Use <b>inner voice / narration</b> for thoughts: "<i>He thinks I'm weak. He has no idea.</i>"</li>
+    <li>Strong <b>music and sound effects</b> make viewers forgive small flaws.</li>
+  </ul>
+
+  <h2>Music and sound effects</h2>
+  <p>Use royalty-free music and SFX from CapCut's built-in library or an AI music tool whose licence allows commercial use. <b>Never use popular songs</b> you don't have rights to. Must-have SFX: slap, gasp, door slam, heartbeat, dramatic "boom" hit, phone notification, crowd murmur.</p>
+</div>
+
+<!-- 8 EDIT -->
+<div class="chapter">
+  <div class="kicker">Chapter 8</div>
+  <h1>Edit like a pro in CapCut</h1>
+  <h2>Step by step</h2>
+  <ol>
+    <li><b>New project, 9:16.</b></li>
+    <li><b>Import your clips in shot order</b> (that's why you named them E01_S01, S02…).</li>
+    <li><b>Trim hard.</b> Cut the first and last half-second of most clips. Fast cuts = more drama.</li>
+    <li><b>Lay in the dialogue audio</b> and line it up with the lip sync.</li>
+    <li><b>Add music</b> at low volume under dialogue, louder on the reveal and cliffhanger.</li>
+    <li><b>Add SFX</b> on every big moment (slap, gasp, boom).</li>
+    <li><b>Add captions</b> with auto-captions, then fix every spelling error. Style guide in Bonus 4.</li>
+    <li><b>The cliffhanger cut:</b> end on a frozen face or the shocking line, add a "boom" hit, and cut to black, or to a 1-second card: <i>"Episode 6 tomorrow 8PM"</i>.</li>
+    <li><b>Colour:</b> apply the same filter or LUT to every clip so the whole episode looks like one film.</li>
+    <li><b>Export:</b> 1080×1920, 30fps, high quality.</li>
+  </ol>
+  <div class="box"><b>Check before posting:</b> watch it on your phone with the sound OFF. Can you still follow the story? If yes, it's ready.</div>
+</div>
+
+<!-- 9 POST -->
+<div class="chapter">
+  <div class="kicker">Chapter 9</div>
+  <h1>Post and grow your page</h1>
+
+  <h2>Where to post</h2>
+  <table>
+    <tr><th>Platform</th><th>Why</th></tr>
+    <tr><td><b>Facebook</b></td><td>Large drama-loving audience, and its monetization is open to Nigerian creators.</td></tr>
+    <tr><td><b>YouTube Shorts</b></td><td>Now supports series and seasons, plus paid members-only episodes.</td></tr>
+    <tr><td><b>TikTok</b></td><td>Huge reach for discovery. Its Creator Rewards payout is not available in Nigeria, so use it to grow.</td></tr>
+  </table>
+  <p>Post the same episode on all three.</p>
+
+  <h2>The schedule: once a day, every day</h2>
+  <ul>
+    <li><b>Monday–Saturday, 8 PM:</b> a new episode.</li>
+    <li><b>Sunday:</b> a "How I made this scene with AI" video, or a recap.</li>
+    <li><b>Stories / Status:</b> polls ("What should she do?"), cliffhanger replays, teasers.</li>
+    <li><b>Have 10 episodes ready before you start</b>, so you never miss a day.</li>
+  </ul>
+  <div class="box"><b>Quality beats quantity.</b> One AI channel posted 114 times in 30 days and averaged about 4,000 views per video. A channel posting less often, with better episodes, averaged over 500,000. One great episode a day beats three weak ones.</div>
+
+  <h2>Titles and captions</h2>
+  <ul>
+    <li>Title format: <b>[Series name] Ep 5 | [shock line]</b>. Example: <i>The Bride They Rejected Ep 5 | "Apologize to my wife… or lose everything"</i></li>
+    <li>Caption: one question that makes people comment: <i>"Should she forgive him? 👀"</i></li>
+    <li>Pin a comment: <i>"Episode 6 drops tomorrow 8PM 🔥 Follow so you don't miss it."</i></li>
+    <li>Make a playlist / series collection so new viewers can binge from Episode 1.</li>
+  </ul>
+
+  <h2>What to track every week</h2>
+  <ul>
+    <li><b>3-second hold:</b> how many people stay past the hook. Low? Your opening is weak.</li>
+    <li><b>Average watch time:</b> are people finishing? Low? The middle is slow.</li>
+    <li><b>Follows per episode</b> and <b>comments</b>: are people hooked on the story?</li>
+  </ul>
+  <p>Double down on what works. If a villain gets huge reactions, give them more screen time.</p>
+</div>
+
+<!-- 10 MONEY -->
+<div class="chapter">
+  <div class="kicker">Chapter 10</div>
+  <h1>How creators make money from micro dramas</h1>
+  <p>There are several income streams. The truth: <b>views alone pay little</b> (often cents to a dollar per 1,000 views), so smart creators combine streams.</p>
+  <ol>
+    <li><b>Facebook monetization:</b> check your eligibility in the Professional Dashboard. Requirements change, so read Facebook's current rules.</li>
+    <li><b>YouTube Partner Program:</b> once you qualify, earn from Shorts ads, and use <b>channel memberships</b> to put later episodes behind a paywall (a few free episodes, then members-only).</li>
+    <li><b>Your own digital products:</b> templates, guides and courses about how you make your dramas. Your episodes are the proof.</li>
+    <li><b>Brand micro dramas:</b> businesses now pay for short drama-style ads. Once you have a portfolio, offer to make 3–5 episode mini-series for local brands.</li>
+    <li><b>Licensing:</b> big drama apps don't accept open uploads, but a strong series with proven views can open business conversations later.</li>
+  </ol>
+  <div class="warn">Be careful of anyone promising "₦1 million a month from AI dramas". Most such claims can't be verified. Build the skill, build the audience, and the money streams follow.</div>
+</div>
+
+<!-- 11 RULES -->
+<div class="chapter">
+  <div class="kicker">Chapter 11</div>
+  <h1>Rules that keep your page safe</h1>
+  <ul>
+    <li><b>Label AI content</b> where the platform asks you to. TikTok, YouTube and Meta all have AI-label rules, and some tools add labels automatically. Don't try to hide them.</li>
+    <li><b>Never use real people's faces</b>: no celebrities, no lookalikes, no friends without permission. Platforms now scan for this.</li>
+    <li><b>No copyrighted characters, songs or footage.</b></li>
+    <li><b>Make original stories.</b> Platforms demonetize "repetitive, mass-produced" content. Real storylines and characters with personality are the difference.</li>
+    <li><b>Use paid plans for commercial work.</b> Many AI tools only allow commercial use on paid plans. Read each tool's terms.</li>
+    <li><b>Know the copyright position:</b> purely AI-generated footage may not be protected by copyright, but your script, story, characters and edit are your creative work. Keep your scripts and project files as proof.</li>
+  </ul>
+</div>
+
+<!-- 12 BUDGET -->
+<div class="chapter">
+  <div class="kicker">Chapter 12</div>
+  <h1>Your budget and time plan</h1>
+  <p class="small">Approximate prices as of December 2026. Check current pricing; tools change often.</p>
+  <table>
+    <tr><th>Tool</th><th>Use</th><th>Approx. monthly cost</th></tr>
+    <tr><td>ChatGPT / Claude / Gemini</td><td>Writing</td><td>Free–$20</td></tr>
+    <tr><td>Kling, Higgsfield or Seedance</td><td>Images and video</td><td>$10–92 (Kling: about $10 / $37 / $92 plans)</td></tr>
+    <tr><td>ElevenLabs</td><td>Voices</td><td>$6–22</td></tr>
+    <tr><td>Lip-sync tool</td><td>Mouth sync</td><td>Often included or pay-per-use</td></tr>
+    <tr><td>CapCut (Pro optional)</td><td>Editing</td><td>Free–$20</td></tr>
+  </table>
+  <table>
+    <tr><th>Item</th><th>Estimate</th></tr>
+    <tr><td>Generation cost per 75–90 sec episode</td><td>About $40–60 (with 2–3 takes per shot)</td></tr>
+    <tr><td>Time per episode (once you're practised)</td><td>About 7–11 hours</td></tr>
+    <tr><td>First 10 episodes</td><td>About $400–600 plus subscriptions</td></tr>
+  </table>
+  <h2>How to spend less</h2>
+  <ul>
+    <li>More close-ups and inserts, fewer crowd and action shots.</li>
+    <li>Perfect your keyframe before animating it. Bad images = wasted video credits.</li>
+    <li>Reuse locations and establishing shots across episodes.</li>
+    <li>Batch work: write 10 scripts in one day, make all characters in one day, generate all shots for 2–3 episodes in one session.</li>
+  </ul>
+</div>
+
+<!-- BONUS 1 -->
+<div class="chapter">
+  <div class="kicker">Bonus 1</div>
+  <h1>Series bible and episode script template</h1>
+  <h2>Series bible</h2>
+  <p><b>Series title:</b> <span class="fill"></span></p>
+  <p><b>Formats (pick 2–3):</b> billionaire romance / revenge / hidden identity / fantasy romance / rich family</p>
+  <p><b>Setting (city, world):</b> <span class="fill"></span></p>
+  <p><b>One-line premise:</b> When <span class="fill" style="min-width:40mm"></span> (heroine) is <span class="fill" style="min-width:40mm"></span> (humiliation), she <span class="fill" style="min-width:40mm"></span> (big choice), not knowing <span class="fill" style="min-width:40mm"></span> (secret).</p>
+  <h3>Characters (fill one card each)</h3>
+  <table>
+    <tr><th style="width:28%">Field</th><th>Heroine / Hero / Villain / Rival / Ally</th></tr>
+    <tr><td>Name, age</td><td></td></tr>
+    <tr><td>Look (fixed description for prompts)</td><td></td></tr>
+    <tr><td>Signature item</td><td></td></tr>
+    <tr><td>What they want</td><td></td></tr>
+    <tr><td>Their secret</td><td></td></tr>
+    <tr><td>Voice (accent, tone)</td><td></td></tr>
+  </table>
+  <h3>Big turning points</h3>
+  <p>Ep 1 (the humiliation): <span class="fill"></span></p>
+  <p>Ep 10 (the first big reveal): <span class="fill"></span></p>
+  <p>Ep 20 (everything falls apart): <span class="fill"></span></p>
+  <p>Finale (payback and Season 2 hook): <span class="fill"></span></p>
+
+  <h2>Episode script template</h2>
+  <div class="prompt">EPISODE [#]: "[Episode title]"   Length: 75 sec   Shots: max 15
+Starts on: [last episode's cliffhanger]
+
+HOOK (0–3s)
+Shot 1 – [close-up/medium/wide] – [character] – [action] – "[line]"
+
+ESCALATION (3–40s)
+Shot 2 – ...
+Shot 3 – ...
+
+REVEAL / TURN (40–70s)
+Shot 9 – ...
+
+CLIFFHANGER (last 5–10s)
+Shot 14 – ...
+Shot 15 – [frozen reaction / shocking line] – BOOM – cut to black
+End card: "Episode [#+1] tomorrow 8PM"</div>
+</div>
+
+<!-- BONUS 2 -->
+<div class="chapter">
+  <div class="kicker">Bonus 2</div>
+  <h1>100 hooks and cliffhanger lines</h1>
+  <p>Adapt these to your characters. Change names, places and details so they fit your story.</p>
+  <h2>50 opening hooks (first 3 seconds)</h2>
+  <ol class="cols">
+    <li>"A poor girl will never enter my house." *slap*</li>
+    <li>"This wedding is cancelled."</li>
+    <li>"Kneel and apologize to my fiancée."</li>
+    <li>"Security, throw this beggar out."</li>
+    <li>"Sign it, or your father goes to prison."</li>
+    <li>"I'm pregnant… and it's not his."</li>
+    <li>"You have 24 hours to leave this house."</li>
+    <li>"Who allowed the gateman to sit at this table?"</li>
+    <li>"Read the will." "Everything goes to… the maid?"</li>
+    <li>"One year. No love. Just a contract."</li>
+    <li>"Your mother didn't die in an accident."</li>
+    <li>"Divorce papers. Sign them. Now."</li>
+    <li>"She stole my husband. Today I take everything."</li>
+    <li>"Mummy, why is Daddy kissing Aunty?"</li>
+    <li>"You're fired. Pack your things."</li>
+    <li>"I married you for your money. Surprise."</li>
+    <li>"The DNA test is back."</li>
+    <li>"Five years ago they threw me out. Today I came back."</li>
+    <li>"Clean the floor. With your hands."</li>
+    <li>"He's not dead. I saw him this morning."</li>
+    <li>"Meet my new wife." *at the anniversary party*</li>
+    <li>"How much to make you disappear from his life?"</li>
+    <li>"Don't touch me. You're not my husband anymore."</li>
+    <li>"This is the girl who poisoned my son."</li>
+    <li>"I'm the new CEO. And you're all fired."</li>
+    <li>*She wakes up in a stranger's bed. A ring on her finger.*</li>
+    <li>"Your daughter for my debt. Deal?"</li>
+    <li>"The baby isn't yours." *in front of the whole family*</li>
+    <li>"You'll marry the old Chief by Friday."</li>
+    <li>*A man in a black suit kneels before the "poor" cleaner.* "Madam."</li>
+    <li>"Why does that maid look exactly like your late wife?"</li>
+    <li>"I'm not human. And neither are you."</li>
+    <li>"He chose her. Over me. On my wedding day."</li>
+    <li>"Give back the dress. You can't afford it."</li>
+    <li>"Your husband is in the room upstairs. With your sister."</li>
+    <li>"You are the heir. You've always been the heir."</li>
+    <li>"Drink it. Or she dies."</li>
+    <li>"Twenty years I served this family. Today I speak."</li>
+    <li>"I'm the woman your husband has been sending money to."</li>
+    <li>"The ring is fake. Like your love."</li>
+    <li>"Get out of my seat. That's the owner's seat." "I know."</li>
+    <li>"I paid your school fees. Now you'll pay me back."</li>
+    <li>"You're not leaving this room until you say yes."</li>
+    <li>"Daddy, the man in the photo is standing outside."</li>
+    <li>"She's a witch. I saw her eyes glow."</li>
+    <li>"From today, you serve my daughter."</li>
+    <li>"I lost my memory. But I remember your face."</li>
+    <li>"Open the envelope. Read it out loud."</li>
+    <li>"The bride has run away!"</li>
+    <li>"You called me a nobody. Let me introduce myself."</li>
+  </ol>
+</div>
+
+<div class="chapter">
+  <h2>50 cliffhanger lines (last 5 seconds)</h2>
+  <ol class="cols">
+    <li>"Sir… the DNA result is back."</li>
+    <li>"Stop the wedding! He's MY husband."</li>
+    <li>"There's something you need to know about your father."</li>
+    <li>*The door opens. It's the person everyone thought was dead.*</li>
+    <li>"If you love her, why is she in my bed?"</li>
+    <li>"The baby… it's not breathing."</li>
+    <li>*She opens the box. Her mother's bloody necklace.*</li>
+    <li>"Madam, the police are here. For you."</li>
+    <li>"You have until midnight."</li>
+    <li>*Text message: "I know what you did."*</li>
+    <li>"I'm the one who switched the babies."</li>
+    <li>"Look at the CCTV. That's your mother's car."</li>
+    <li>"Who are you?" *He doesn't remember her.*</li>
+    <li>"Sir, the investors want to meet… your wife."</li>
+    <li>*A gunshot. Black screen.*</li>
+    <li>"She's not your daughter. She's mine."</li>
+    <li>"The contract has a second page. Did you read it?"</li>
+    <li>"I'm pregnant." *His face drops.*</li>
+    <li>"Your husband's real name isn't Emeka."</li>
+    <li>*She sees him across the room. Holding another woman's hand.*</li>
+    <li>"The company is bankrupt. As of today."</li>
+    <li>"He paid me to marry you."</li>
+    <li>*The brakes don't work.*</li>
+    <li>"I'm not the maid. I own this house."</li>
+    <li>"Read the last line of the will."</li>
+    <li>"Your sister knew. She always knew."</li>
+    <li>*Her eyes glow gold.*</li>
+    <li>"Why is your blood on my father's shirt?"</li>
+    <li>"Tomorrow, I'm marrying your father."</li>
+    <li>"Don't drink that!"</li>
+    <li>"Mummy didn't run away. Daddy sent her away."</li>
+    <li>"The man you insulted? He just bought this hotel."</li>
+    <li>*A woman steps out of the car. Same face as the heroine.*</li>
+    <li>"I'm leaving. And I'm taking the children."</li>
+    <li>"The ring in his pocket… it's not for you."</li>
+    <li>"You were never an orphan."</li>
+    <li>*Phone rings. Caller ID: "Dead Husband."*</li>
+    <li>"She's awake. And she's asking for you."</li>
+    <li>"Kneel. Or I'll tell them everything."</li>
+    <li>"The real heir has arrived." *Everyone turns.*</li>
+    <li>"Why does he have my mother's eyes?"</li>
+    <li>"We buried an empty coffin."</li>
+    <li>"Sir, the bride is gone. She left this note."</li>
+    <li>*He lifts her veil. It's not her.*</li>
+    <li>"It was never an accident."</li>
+    <li>"Choose: your mother or your wife."</li>
+    <li>"I gave birth to twins. Where is the second baby?"</li>
+    <li>"Welcome home… Princess."</li>
+    <li>"You signed the divorce. I tore it up."</li>
+    <li>"Look behind you."</li>
+  </ol>
+</div>
+
+<!-- BONUS 3 -->
+<div class="chapter">
+  <div class="kicker">Bonus 3</div>
+  <h1>The prompt pack</h1>
+  <p>Copy, paste and fill in the [brackets]. Work in this order: W prompts → C prompts → S prompts → M prompts.</p>
+
+  <h2>Writing prompts</h2>
+  <h3>W1: Series bible</h3>
+  <div class="prompt">You are an expert writer of viral vertical micro dramas for women aged 25–55. Create a series bible for an original series set in [Lagos, Nigeria].
+Formats: [billionaire romance + revenge + hidden identity].
+Include: a gripping title (5 options), a one-line premise, 5 main characters (name, age, fixed physical description, personality, what they want, their secret), the setting, and the 4 big turning points (Ep 1, 10, 20, finale with a Season 2 hook). Make the villain truly hateful and the heroine easy to root for.</div>
+
+  <h3>W2: Episode outline</h3>
+  <div class="prompt">Using this series bible: [paste bible]
+Write a [30]-episode outline. For each episode give: (1) what happens, in one sentence, (2) the cliffhanger, in one sentence. Every episode must start on the previous cliffhanger. Give a small win for the heroine every 3–5 episodes. No slow episodes. Present it as a table.</div>
+
+  <h3>W3: Episode script</h3>
+  <div class="prompt">Write Episode [#] of [series title] using this outline: [paste outline line] and these characters: [paste character cards].
+Rules: 75 seconds, maximum 15 shots of 3–6 seconds each. Shot 1 must be a shocking hook in the first 3 seconds. Structure: hook → escalation → reveal → cliffhanger. Dialogue short, punchy and emotional, with natural Nigerian English. For each shot give: shot type, characters, action, dialogue.
+Then give me 3 alternative cliffhanger endings.</div>
+
+  <h3>W4: Shot list</h3>
+  <div class="prompt">Turn this script into a production shot list table with columns: Shot #, Shot type (close-up / medium / wide / insert), Characters, Location, Action (one simple motion), Dialogue, Sound effect. Flag any shot that would be hard for AI video (crowds, fights, two people talking at once) and suggest an easier alternative.
+[paste script]</div>
+
+  <h2>Character prompts</h2>
+  <h3>C1: Character reference sheet</h3>
+  <div class="prompt">Character reference sheet of [Adaeze], a [24]-year-old Nigerian woman, [dark brown] skin, [oval] face, [soft brown eyes], [black hair in neat long braids], [small gold stud earrings], wearing [a simple cream blouse]. Front view, three-quarter view, side view and full body, standing on a plain light grey background, even soft studio lighting, photorealistic, cinematic, highly detailed face, consistent features across all views.</div>
+  <h3>C2: Male lead</h3>
+  <div class="prompt">Character reference sheet of [Emeka], a [32]-year-old Nigerian man, [deep brown] skin, [sharp jawline], [short low-cut hair with a neat beard], [serious, cold expression], wearing [a tailored black suit with a white shirt and silver watch]. Front, three-quarter, side and full-body views on a plain grey background, soft studio lighting, photorealistic, cinematic.</div>
+  <h3>C3: Villain</h3>
+  <div class="prompt">Character reference sheet of [Mama Tobenna], a [55]-year-old wealthy Nigerian woman, [light brown] skin, [round face], [heavy gold jewellery], [elaborate gele headwrap in royal purple], [proud, disapproving expression], wearing [expensive lace iro and buba]. Front, three-quarter, side and full-body views on a plain grey background, photorealistic, cinematic.</div>
+  <h3>C4: New outfit (keep the same face)</h3>
+  <div class="prompt">[Upload the locked character image] Keep this exact same woman, same face, same hair, same skin tone. Change only her outfit to [a white wedding gown with lace sleeves]. Same lighting, photorealistic.</div>
+
+  <h2>Scene (keyframe) prompts</h2>
+  <h3>S1: Location</h3>
+  <div class="prompt">[Luxurious Lagos wedding reception hall], [gold and white decorations, round tables, chandeliers, guests in colourful aso-ebi], cinematic lighting, photorealistic, vertical 9:16, no people in focus.</div>
+  <h3>S2: Emotional close-up</h3>
+  <div class="prompt">[Upload character reference] Close-up of [Adaeze] in [her wedding gown], [tears in her eyes, trembling lips, a red mark on her cheek], [blurred wedding guests behind her], dramatic soft lighting, shallow depth of field, photorealistic, cinematic, vertical 9:16.</div>
+  <h3>S3: Power entrance</h3>
+  <div class="prompt">[Upload character reference] [Emeka] walking through [the wedding hall doors] toward the camera, [confident, cold expression], [guests turning to look], backlit by bright light from the doorway, low camera angle, photorealistic, cinematic, vertical 9:16.</div>
+  <h3>S4: Insert shot</h3>
+  <div class="prompt">Close-up of [a woman's hand holding a sealed DNA test envelope with a hospital logo], [shaking slightly], dramatic side lighting, shallow depth of field, photorealistic, vertical 9:16.</div>
+
+  <h2>Motion prompts (image-to-video)</h2>
+  <div class="prompt">M1  Slow push-in on her face as tears roll down her cheeks. She blinks slowly. Background stays still.
+M2  She turns her head sharply toward the camera, eyes widening in shock.
+M3  He walks forward slowly toward the camera, steady and confident. Camera tracks backward.
+M4  She smirks slightly and raises one eyebrow. Subtle movement only.
+M5  The camera slowly circles around him as he stands still, staring coldly.
+M6  Her hand trembles as she opens the envelope. Close focus on the paper.
+M7  He clenches his jaw and looks away in anger. Slight handheld camera shake.
+M8  The guests in the background gasp and turn to look. Main character stays still in the foreground.
+M9  She raises her hand as if to slap, freezing at the top of the motion.
+M10 Slow zoom out from her face to reveal the whole room staring at her.</div>
+  <p class="small">Tips: describe ONE simple motion per clip, keep clips at 4–6 seconds, and add "no camera cuts, no extra people" if the tool adds random elements.</p>
+</div>
+
+<!-- BONUS 4 -->
+<div class="chapter">
+  <div class="kicker">Bonus 4</div>
+  <h1>CapCut caption style guide</h1>
+  <table>
+    <tr><th style="width:30%">Setting</th><th>What to use</th></tr>
+    <tr><td>Font</td><td>A bold, clean sans-serif (e.g. Montserrat ExtraBold, or CapCut's bold presets). Use the same font in every episode.</td></tr>
+    <tr><td>Colour</td><td>White text with a black outline or shadow, so it's readable on any background.</td></tr>
+    <tr><td>Highlight</td><td>Make the key word of each line pop in yellow or gold: "You're <span style="background:#ffe28a">nothing</span> to me."</td></tr>
+    <tr><td>Size</td><td>Big enough to read on a small phone without squinting.</td></tr>
+    <tr><td>Words per line</td><td>2–6 words. Never full paragraphs.</td></tr>
+    <tr><td>Position</td><td>Middle to lower-middle of the screen. Keep out of the bottom 20% and the right edge, where the platform's buttons and caption cover your text.</td></tr>
+    <tr><td>Speaker names</td><td>Optional: for the first few episodes, show a small name tag the first time each character appears ("Emeka – CEO, Obi Holdings").</td></tr>
+    <tr><td>Animation</td><td>A simple pop-in. No spinning or bouncing; it distracts from faces.</td></tr>
+    <tr><td>Accuracy</td><td>Always proofread auto-captions. Names and Nigerian words often come out wrong.</td></tr>
+  </table>
+  <h2>Episode cards</h2>
+  <ul>
+    <li><b>Start:</b> no title card. Go straight into the hook. Put the series name in the post title instead.</li>
+    <li><b>End:</b> a 1-second card: <i>"Episode [#] tomorrow 8PM 🔥"</i> in your series font and colours.</li>
+  </ul>
+</div>
+
+<!-- BONUS 5 -->
+<div class="chapter">
+  <div class="kicker">Bonus 5</div>
+  <h1>30-day launch checklist</h1>
+  <h2>Week 1: Plan</h2>
+  <ul>
+    <li>☐ Choose your formats and setting (Chapter 2)</li>
+    <li>☐ Write the series bible (W1)</li>
+    <li>☐ Write the 30-episode outline (W2) and polish it</li>
+    <li>☐ Create character reference sheets and pick final faces (C1–C3)</li>
+    <li>☐ Create your main locations (S1)</li>
+    <li>☐ Choose a voice for each character</li>
+  </ul>
+  <h2>Weeks 2–3: Produce your first 10 episodes</h2>
+  <ul>
+    <li>☐ Write scripts and shot lists for episodes 1–10 (W3, W4)</li>
+    <li>☐ Make keyframes, then video clips, for each shot</li>
+    <li>☐ Record voices and do lip sync</li>
+    <li>☐ Edit, add captions, music and SFX</li>
+    <li>☐ Watch every episode on your phone with sound off</li>
+  </ul>
+  <h2>Week 3: Set up your pages</h2>
+  <ul>
+    <li>☐ Create your Facebook page, YouTube channel and TikTok account with the same name</li>
+    <li>☐ Profile picture: your heroine's best close-up. Banner: the main cast.</li>
+    <li>☐ Bio: "New episode every day 8PM 🔥 [Series name]"</li>
+  </ul>
+  <h2>Week 4: Launch</h2>
+  <ul>
+    <li>☐ Post Episode 1 at 8PM on all platforms</li>
+    <li>☐ Reply to comments in the first hour</li>
+    <li>☐ Post a poll on Stories / Status</li>
+    <li>☐ Keep producing so you always have 7+ episodes ready</li>
+    <li>☐ After 2 weeks, review your numbers (Chapter 9) and adjust</li>
+  </ul>
+  <div class="box" style="margin-top:8mm"><b>Final word:</b> the creators who win are not the ones with the best tools. They are the ones who tell a story people <i>need</i> to finish, and who show up every single day. Start today. Episode 1 is waiting.</div>
+</div>
+
+</body>
+</html>
