@@ -1,0 +1,25 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,30,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,1.5,1,2,60,60,370,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.90,0:00:22.78,Sub,,0,0,0,,Ben!
+Dialogue: 0,0:00:23.34,0:00:25.58,Sub,,0,0,0,,It's not what it looks like.
+Dialogue: 0,0:00:26.28,0:00:27.72,Sub,,0,0,0,,Relax.
+Dialogue: 0,0:00:27.72,0:00:29.02,Sub,,0,0,0,,I just came to give
+Dialogue: 0,0:00:29.02,0:00:30.54,Sub,,0,0,0,,you a Christmas present.
+Dialogue: 0,0:00:39.36,0:00:40.72,Sub,,0,0,0,,Divorce papers?
+Dialogue: 0,0:00:41.60,0:00:42.82,Sub,,0,0,0,,I bought you diamonds this
+Dialogue: 0,0:00:42.82,0:00:43.74,Sub,,0,0,0,,morning.
+Dialogue: 0,0:00:43.84,0:00:45.62,Sub,,0,0,0,,Then I changed my mind.
+Dialogue: 0,0:00:45.86,0:00:47.56,Sub,,0,0,0,,Guess she's with me now, man.
+Dialogue: 0,0:00:48.90,0:00:50.18,Sub,,0,0,0,,Good luck.
+Dialogue: 0,0:00:50.62,0:00:50.84,Sub,,0,0,0,,Oh, and
+Dialogue: 0,0:00:50.84,0:00:52.46,Sub,,0,0,0,,your wife's right behind you.
+
