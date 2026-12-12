@@ -98,13 +98,14 @@ def music():
 
 # ---- typography ---------------------------------------------------------------
 _tf = [0]
-def txt(text, t0, t1, font, size, color, x, y, fade=0.35, spacing=0):
+def txt(text, t0, t1, font, size, color, x, y, fade=0.35, spacing=0, box=False):
     _tf[0] += 1; p = f'{TMP}/t{_tf[0]:03d}.txt'
     open(p, 'w').write(text)
     a = f"if(lt(t,{t0}+{fade}),(t-{t0})/{fade},if(gt(t,{t1}-{fade}),({t1}-t)/{fade},1))"
     return (f"drawtext=fontfile={font}:textfile={p}:fontsize={size}:fontcolor={color}:x={x}:y={y}"
             f":line_spacing={spacing}:shadowcolor=black@0.55:shadowx=0:shadowy=2"
-            f":enable='between(t,{t0},{t1})':alpha='{a}'")
+            + (":box=1:boxcolor=black@0.5:boxborderw=14" if box else "")
+            + f":enable='between(t,{t0},{t1})':alpha='{a}'")
 
 BOLD = [(37.0, 40.2, "OPTIMAL WELLBEING IS CREATED\nTHROUGH RELATIONSHIP"),
         (48.8, 51.8, "ILLNESS ISN’T MERELY\nA BIOLOGICAL GLITCH."),
@@ -140,8 +141,8 @@ def overlays(fmt):
         if not v: s = '\n'.join(textwrap.wrap(s.replace('\n', ' '), 28))
         f.append(txt(s, t0, t1, FONT_I, 46 if v else 50, CREAM, "(w-text_w)/2", "h*0.84-text_h/2" if v else "h*0.74", 0.3, 10))
     lx = "w*0.06" if v else "w*0.08"; ly = "h*0.08" if v else "h*0.12"
-    f.append(txt(LOWER[2], LOWER[0], LOWER[1], FONT_B, 34, CREAM, lx, ly, 0.4))
-    f.append(txt(LOWER[3], LOWER[0]+0.2, LOWER[1], FONT_M, 26, OCHRE, lx, f"{ly}+46", 0.4))
+    f.append(txt(LOWER[2], LOWER[0], LOWER[1], FONT_B, 34, CREAM, lx, ly, 0.4, box=True))
+    f.append(txt(LOWER[3], LOWER[0]+0.2, LOWER[1], FONT_M, 26, OCHRE, lx, f"{ly}+56", 0.4, box=True))
     f.append(txt("STORIED", END-1.6, END-0.1, FONT_B, 64 if v else 72, CREAM, "(w-text_w)/2", "(h-text_h)/2", 0.6))
     if not v:
         for t0, t1, s in CAPS:
