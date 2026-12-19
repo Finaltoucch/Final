@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The 60-Second Drama System</title>
+<meta name="claude:search" content="Sales page for a Claude skill that turns one idea into a complete one-minute AI drama video: idea score, script, character prompts, shot-by-shot video prompts, edit plan and captions for five platforms. Black and neon-lime landing page with sample videos, a how-it-works section, what you get, a comparison, FAQ and buy buttons.">
+<meta property="og:title" content="The 60-Second Drama System">
+<meta property="og:description" content="Paste one idea into Claude. Get a complete 1-minute AI drama: script, characters, video prompts, edit and captions.">
+<meta property="og:image" content="https://finaltoucch.github.io/final/cover.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;800&display=swap">
+<style>
+:root{--bg:#0b0b0a;--panel:#151513;--line:#2b2b27;--fg:#f3f3ec;--muted:#a6a69c;--lime:#E0FB23;--ink:#0b0b0a;
+--display:"Archivo Black","Arial Black",Impact,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 var(--body);overflow-x:clip;padding-bottom:76px}
+.w{max-width:1120px;margin:0 auto;padding-inline:max(18px,env(safe-area-inset-left,0px)) max(18px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(38px,7vw,72px)}
+h2{font-size:clamp(28px,4.6vw,46px);margin-bottom:18px}
+h3{font-size:20px}
+.lime{color:var(--lime)}
+.muted{color:var(--muted)}
+section{padding-block:64px;border-top:1px solid var(--line)}
+.hero{padding-top:max(36px,env(safe-area-inset-top,0px));border:0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:36px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;margin-bottom:26px}
+.brand img{width:40px;height:40px;border-radius:9px}
+.lead{font-size:20px;color:#d6d6cc;margin:18px 0 24px;max-width:56ch}
+.price{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.price s{color:var(--muted);font-size:24px}
+.price b{font:46px var(--display);color:var(--lime)}
+.price span{background:var(--lime);color:var(--ink);font-weight:800;font-size:13px;padding:4px 10px;border-radius:999px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--lime);color:var(--ink);font:800 18px var(--body);padding:16px 26px;border-radius:14px;text-decoration:none;min-height:54px}
+.cta:hover{filter:brightness(1.07)}
+.cta:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{font-size:14px;color:var(--muted);margin-top:10px}
+.phones{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.phones video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:18px;border:1px solid var(--line);background:#000;display:block}
+.phones video:nth-child(2){margin-top:44px}
+.ticker{overflow:hidden;border-block:1px solid var(--line);background:var(--lime);color:var(--ink);font:800 15px var(--body);white-space:nowrap;padding:12px 0}
+.ticker div{display:inline-block;animation:t 30s linear infinite}
+@keyframes t{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker div{animation:none}}
+.formats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.fmt{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+.fmt b{display:block;font:34px var(--display);color:var(--lime)}
+.fmt p{margin:6px 0 0;color:#d6d6cc;font-size:15px}
+.steps{display:grid;gap:18px}
+.step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:24px;align-items:center}
+@media(max-width:760px){.step{grid-template-columns:1fr}}
+.step h3{font-size:24px;margin-bottom:8px}
+.step h3 i{font-style:normal;color:var(--lime);margin-right:8px}
+.step p{margin:0;color:#d6d6cc}
+.demo{background:#0f0f0d;border:1px solid var(--line);border-radius:14px;padding:16px;font-size:15px}
+.demo .lab{font-weight:800;font-size:12px;color:var(--muted);margin-bottom:8px}
+.bar{display:grid;grid-template-columns:120px 1fr 24px;gap:10px;align-items:center;margin:6px 0;font-size:14px}
+.bar div{height:10px;border-radius:9px;background:#2b2b27}
+.bar div i{display:block;height:100%;border-radius:9px;background:var(--lime)}
+.bad{color:#ff8a7a;text-decoration:line-through}
+.good{color:var(--lime);font-weight:800}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:#d6d6cc;white-space:pre-wrap}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.cast img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:10px}
+.tl{display:grid;gap:6px}
+.tl div{display:grid;grid-template-columns:54px 1fr;gap:10px;font-size:14px}
+.tl b{color:var(--lime)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:12px}
+.gallery figure{margin:0}
+.gallery video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:14px;border:1px solid var(--line);background:#000;display:block}
+.gallery figcaption{font-size:14px;color:var(--muted);margin-top:6px}
+.get{display:grid;gap:10px}
+.get div{display:grid;grid-template-columns:30px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.get div::before{content:"✓";display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--lime);color:var(--ink);font-weight:800}
+.get b{display:block}
+.get span{color:#d6d6cc;font-size:15px}
+.offer{background:var(--lime);color:var(--ink);border-radius:24px;padding:34px;text-align:center}
+.offer h2{margin-bottom:8px}
+.offer .price{justify-content:center}
+.offer .price b{color:var(--ink)}
+.offer .price s{color:#4a4a3a}
+.offer .price span{background:var(--ink);color:var(--lime)}
+.offer .cta{background:var(--ink);color:var(--lime)}
+.offer ul{list-style:none;padding:0;margin:14px 0 22px;display:flex;gap:8px 22px;justify-content:center;flex-wrap:wrap;font-weight:800}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:700px){.vs{grid-template-columns:1fr}}
+.vs>div{border-radius:18px;padding:22px;border:1px solid var(--line)}
+.vs>div:last-child{border-color:var(--lime)}
+.vs ul{margin:10px 0 0;padding-left:20px}
+.vs li{margin:6px 0}
+details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:10px}
+summary{font-weight:800;cursor:pointer;min-height:28px}
+details p{margin:10px 0 0;color:#d6d6cc}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:9;background:rgba(11,11,10,.94);backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px max(16px,env(safe-area-inset-left,0px)) max(10px,env(safe-area-inset-bottom,0px))}
+.sticky .w{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0}
+.sticky .cta{padding:12px 18px;font-size:16px;min-height:46px}
+footer{padding:34px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="w">
+  <header class="hero">
+    <div>
+      <div class="brand"><img src="logo.png" alt="">Kharune Studios</div>
+      <h1>The 60-Second<br><span class="lime">Drama System</span></h1>
+      <p class="lead">Paste one idea into Claude. Get a complete 1-minute AI drama: the script, the characters, every video prompt, the edit and the captions for 5 platforms. Built for American audiences, where short drama pays best.</p>
+      <div class="price"><s>$29</s><b>$11</b><span>LAUNCH PRICE</span></div>
+      <a class="cta buy" href="#">Get the system for $11 →</a>
+      <p class="small">Instant download · Use it for every video you make · Checkout shows ₦15,000 (about $11); your card converts it automatically</p>
+    </div>
+    <div class="phones">
+      <video src="v/06_the_coal_box.mp4" poster="v/06_the_coal_box.jpg" muted autoplay loop playsinline aria-label="Sample drama: The Coal Box"></video>
+      <video src="v/09_the_homeless_man.mp4" poster="v/09_the_homeless_man.jpg" muted autoplay loop playsinline aria-label="Sample drama: The Homeless Man"></video>
+    </div>
+  </header>
+</div>
+
+<div class="ticker" aria-hidden="true"><div>PASTE YOUR IDEA · GET THE SCRIPT · MAKE THE CAST · GENERATE THE CLIPS · ADD THE HOOK · POST EVERYWHERE · PASTE YOUR IDEA · GET THE SCRIPT · MAKE THE CAST · GENERATE THE CLIPS · ADD THE HOOK · POST EVERYWHERE · </div></div>
+
+<div class="w">
+  <section>
+    <h2>These story formats are pulling <span class="lime">millions of views</span> right now</h2>
+    <p class="muted">Real YouTube Shorts, December 2026. The system builds every video on one of these proven formats.</p>
+    <div class="formats" id="formats"></div>
+  </section>
+
+  <section>
+    <h2>From one idea to a video people watch to the end</h2>
+    <div class="steps">
+      <div class="step"><div><h3><i>1</i>It scores your idea and makes it bigger</h3><p>A score on what makes people stop scrolling, then a sharper version: a crueler villain line, a bigger reveal, a title and the hook text.</p></div>
+        <div class="demo"><div class="lab">Idea scorecard</div><div id="score"></div></div></div>
+      <div class="step"><div><h3><i>2</i>It writes dialogue that sounds human</h3><p>Four 15-second clips, shot by shot. A villain line people quote in the comments, a calm victim, a cold final line.</p></div>
+        <div class="demo"><div class="lab">Robotic → human</div><p class="bad">"I am actually the owner of this company."</p><p class="good">"I own this company. This interview is over."</p></div></div>
+      <div class="step"><div><h3><i>3</i>It builds your cast</h3><p>Character photo prompts that keep every face the same in all four clips, with outfits that won't get your clips blocked.</p></div>
+        <div class="demo"><div class="lab">Same cast, every clip</div><div class="cast"><img src="v/01_the_waitress.jpg" alt="Brooke"><img src="v/08_the_staff_table.jpg" alt="Linda"><img src="v/10_the_mistletoe.jpg" alt="Sabrina"></div></div></div>
+      <div class="step"><div><h3><i>4</i>It directs the video for you</h3><p>Ready-to-paste clip prompts with camera angles, dialogue and sound, safety-checked so the video tool doesn't block them. Something breaks? It rewrites only that clip.</p></div>
+        <div class="demo"><div class="lab">Clip 3 · 15 seconds · 4 shots</div><div class="tl"><div><b>0.0s</b>Wide · glass office lobby, morning</div><div><b>3.5s</b>Medium · she waits, smiling</div><div><b>7.0s</b>Low angle · the door opens · BOOM</div><div><b>11.0s</b>Close-up · "You're the waitress?"</div></div></div></div>
+      <div class="step"><div><h3><i>5</i>It writes the edit and the captions</h3><p>Hook text, subtitles already split into lines, the cover frame, and captions for YouTube Shorts (with tags), TikTok, Instagram, Facebook and X, plus your posting time in your own time zone.</p></div>
+        <div class="demo"><div class="lab">YouTube title</div><p class="mono">She Mocked a Homeless Man on Christmas Eve… Then Walked Into Her Meeting ❄️</p><div class="lab">Posting time</div><p class="mono">7:00 PM US Eastern = 1:00 AM Lagos (next day)</p></div></div>
+    </div>
+    <p style="margin-top:26px"><a class="cta buy" href="#">Get the system for $11 →</a></p>
+  </section>
+
+  <section>
+    <h2>Made with the system</h2>
+    <p class="muted">Real 60-second dramas made with this exact process. Tap to play with sound.</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <section>
+    <h2>Everything you get today</h2>
+    <div class="get" id="get"></div>
+  </section>
+
+  <section>
+    <div class="offer">
+      <h2>The 60-Second Drama System</h2>
+      <div class="price"><s>$29</s><b>$11</b><span>LAUNCH PRICE</span></div>
+      <ul><li>Instant download</li><li>Claude skill + Project version</li><li>Every video you ever make</li></ul>
+      <a class="cta buy" href="#">Get instant access · $11</a>
+    </div>
+  </section>
+
+  <section>
+    <h2>Two ways to make AI dramas</h2>
+    <div class="vs">
+      <div><h3 class="muted">Guessing on your own</h3><ul><li>Pretty clips where nothing happens</li><li>Dialogue that sounds like a robot</li><li>Faces that change every clip</li><li>Clips blocked by the filter, credits wasted</li><li>Captions written at 1 AM</li></ul></div>
+      <div><h3 class="lime">With the 60-Second Drama System</h3><ul><li>A complete story in 60 seconds, built on a proven format</li><li>Lines people quote in the comments</li><li>The same cast in every clip</li><li>Safety-checked prompts; fix only what breaks</li><li>Captions for 5 platforms in one go</li></ul></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Questions</h2>
+    <div id="faq"></div>
+  </section>
+
+  <section style="text-align:center">
+    <h2>Your first drama starts with <span class="lime">one idea</span></h2>
+    <p class="muted">Plug in the system, paste the idea, and post tonight.</p>
+    <div class="price" style="justify-content:center"><s>$29</s><b>$11</b><span>LAUNCH PRICE</span></div>
+    <a class="cta buy" href="#">Get the system for $11 →</a>
+  </section>
+</div>
+<footer><div class="w">© 2026 Kharune Studios · The 60-Second Drama System · Questions? Message us on Instagram @kharunestudios. Results depend on your content, consistency and platform; no views or income are promised.</div></footer>
+<div class="sticky"><div class="w"><span><s class="muted">$29</s> <b class="lime">$11</b> · The 60-Second Drama System</span><a class="cta buy" href="#">Get it →</a></div></div>
+<script>
+{
+const BUY="https://nestuge.com/wn5o1wgfl";
+document.querySelectorAll(".buy").forEach(a=>{a.href=BUY;if(BUY!=="#"){a.target="_blank";a.rel="noopener"}});
+const F=[["95M","Revenge on a cheating husband"],["43M","Instant karma for a rude consultant"],["5.2M","Poor girl saves a billionaire's son"],["2.1M","Bride humiliated the maid… then the truth"],["1.7M","Homeless billionaire husband for Christmas"],["1.2M","Mother-in-law humiliated her… until the Chairman walked in"]];
+document.getElementById("formats").innerHTML=F.map(([v,t])=>`<div class="fmt"><b>${v}</b><p>${t}</p></div>`).join("");
+const S=[["Hook",5],["Rage factor",5],["Payoff",5],["Relatable",5],["Fits in 60s",4]];
+document.getElementById("score").innerHTML=S.map(([k,v])=>`<div class="bar"><span>${k}</span><div><i style="width:${v*20}%"></i></div><b>${v}</b></div>`).join("");
+const G=[["06_the_coal_box","The Coal Box"],["01_the_waitress","The Waitress"],["09_the_homeless_man","The Homeless Man"],["10_the_mistletoe","The Mistletoe"],["02_the_vows","The Vows"],["08_the_staff_table","The Staff Table"]];
+document.getElementById("gallery").innerHTML=G.map(([f,t])=>`<figure><video src="v/${f}.mp4" poster="v/${f}.jpg" controls playsinline preload="none" aria-label="${t}"></video><figcaption>${t}</figcaption></figure>`).join("");
+const GET=[["The 60-Second Drama System (Claude skill)","Upload it to Claude once. It runs the whole process with you, from idea to posting kit."],["The idea scorecard + viral formats","Proven formats with real view counts, the title formula, hook text rules and seasonal angles."],["Human dialogue rules","Turns robotic lines into ones people quote."],["Character and clip prompt templates","Same faces in every clip, real camera angles, sound and lip sync."],["The safety check + fix guide","Avoid blocked clips, black screens, face drift and garbled text. Redo one clip, never four."],["Edit plan + captions for 5 platforms","Hook text, subtitles, watermark, cover frame, and captions for YouTube (with tags), TikTok, Instagram, Facebook and X."],["10 real worked examples","10 posted videos, from idea to captions, with every character prompt, clip prompt, hook and caption. Copy what works."],["Bank of 50 ready-to-use ideas","Sorted by format and season, each with the hook text and the killer last line. Never stare at a blank page."],["Start Here PDF + Claude Project version","Setup in 5 minutes, a beginner walkthrough, and a one-file version for any Claude plan."]];
+document.getElementById("get").innerHTML=GET.map(([b,s])=>`<div><p style="margin:0"><b>${b}</b><span>${s}</span></p></div>`).join("");
+const Q=[["Do I need experience?","No. The system asks if you've made an AI video before. If not, it explains the tools and walks you through every step."],["What do I need?","A Claude account, an AI video tool with reference images and audio (tested on Higgsfield with Seedance 2.5), and the free CapCut editor. One 1-minute video costs about 423 Higgsfield credits at 720p."],["Do I need a paid Claude plan?","No. Use the Claude Project version on any plan. The skill version needs a plan that supports skills."],["Can I post from outside the US?","Yes. The system writes for American viewers and converts the best posting time (7 PM Eastern) to your own time zone."],["How do I get it?","Right after checkout you get a download link with the skill, the Project version and the Start Here PDF."],["Will I go viral?","Nobody can promise that. You get a proven process and formats that are getting millions of views; your results depend on your ideas and consistency."]];
+document.getElementById("faq").innerHTML=Q.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+}
+</script>
+</body>
+</html>
