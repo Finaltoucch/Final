@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2.5,1,8,60,60,1330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:13.04,0:00:15.39,Sub,,0,0,0,,What is this?
+Dialogue: 0,0:00:24.70,0:00:26.51,Sub,,0,0,0,,Those aren't village walls,
+Dialogue: 0,0:00:26.72,0:00:28.87,Sub,,0,0,0,,they've surrounded the city.
+Dialogue: 0,0:00:29.72,0:00:30.75,Sub,,0,0,0,,They had expected a
+Dialogue: 0,0:00:30.50,0:00:31.15,Sub,,0,0,0,,settlement.
+Dialogue: 0,0:00:31.54,0:00:33.49,Sub,,0,0,0,,Instead, they found a capital
+Dialogue: 0,0:00:33.24,0:00:34.55,Sub,,0,0,0,,protected by one of the
+Dialogue: 0,0:00:34.30,0:00:36.07,Sub,,0,0,0,,greatest earthwork systems in
+Dialogue: 0,0:00:35.82,0:00:36.49,Sub,,0,0,0,,Africa.
+Dialogue: 0,0:00:38.88,0:00:41.45,Sub,,0,0,0,,Inside those defenses was a
+Dialogue: 0,0:00:41.20,0:00:42.17,Sub,,0,0,0,,living city.
+Dialogue: 0,0:00:42.46,0:00:44.53,Sub,,0,0,0,,A city of craftsmen, traders,
+Dialogue: 0,0:00:45.24,0:00:46.91,Sub,,0,0,0,,soldiers, chiefs, and a
+Dialogue: 0,0:00:46.66,0:00:48.13,Sub,,0,0,0,,powerful royal court.
+Dialogue: 0,0:00:48.56,0:00:49.95,Sub,,0,0,0,,And now an army was
+Dialogue: 0,0:00:49.70,0:00:51.39,Sub,,0,0,0,,standing outside its wall.
+Dialogue: 0,0:01:08.66,0:01:11.35,Sub,,0,0,0,,Every night, Firelight guided
+Dialogue: 0,0:01:11.10,0:01:14.13,Sub,,0,0,0,,people through the city.
+Dialogue: 0,0:01:28.07,0:01:30.71,Sub,,0,0,0,,They are still out there.
+Dialogue: 0,0:01:31.64,0:01:32.73,Sub,,0,0,0,,Let them wait.
+Dialogue: 0,0:01:33.78,0:01:34.79,Sub,,0,0,0,,They will.

@@ -1,0 +1,15 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2.5,1,8,60,60,1330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:39.26,0:00:41.07,Sub,,0,0,0,,Protect the O -BOLB!
+Dialogue: 0,0:00:53.42,0:00:55.73,Sub,,0,0,0,,Benin does not run.
+Dialogue: 0,0:01:14.84,0:01:16.27,Sub,,0,0,0,,I learned the sword in
+Dialogue: 0,0:01:16.02,0:01:20.09,Sub,,0,0,0,,England ten years I learned
+Dialogue: 0,0:01:19.84,0:01:20.81,Sub,,0,0,0,,it here
+Dialogue: 0,0:02:05.16,0:02:06.87,Sub,,0,0,0,,Benin remembers.

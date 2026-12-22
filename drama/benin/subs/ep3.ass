@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2.5,1,8,60,60,1330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.84,0:00:05.55,Sub,,0,0,0,,We come under the authority
+Dialogue: 0,0:00:05.30,0:00:06.19,Sub,,0,0,0,,of the crown.
+Dialogue: 0,0:00:07.72,0:00:09.25,Sub,,0,0,0,,Then your crown should have
+Dialogue: 0,0:00:09.00,0:00:10.61,Sub,,0,0,0,,sent a message before sending
+Dialogue: 0,0:00:10.36,0:00:10.91,Sub,,0,0,0,,soldiers.
+Dialogue: 0,0:00:11.90,0:00:13.35,Sub,,0,0,0,,We require passage.
+Dialogue: 0,0:00:15.08,0:00:16.75,Sub,,0,0,0,,You require permission.
+Dialogue: 0,0:00:26.70,0:00:29.95,Sub,,0,0,0,,Look at this, they have
+Dialogue: 0,0:00:29.70,0:00:31.89,Sub,,0,0,0,,this much, they have far
+Dialogue: 0,0:00:31.64,0:00:32.51,Sub,,0,0,0,,more.
+Dialogue: 0,0:00:39.30,0:00:40.57,Sub,,0,0,0,,And the palace?
+Dialogue: 0,0:00:41.12,0:00:42.07,Sub,,0,0,0,,Inside the city.
+Dialogue: 0,0:00:49.28,0:00:51.09,Sub,,0,0,0,,Then that's where we're going.
+Dialogue: 0,0:00:54.14,0:00:55.77,Sub,,0,0,0,,The more they saw, the
+Dialogue: 0,0:00:55.52,0:00:57.53,Sub,,0,0,0,,less interested they became in
+Dialogue: 0,0:00:57.28,0:00:58.65,Sub,,0,0,0,,simply passing through.
+Dialogue: 0,0:01:03.60,0:01:06.27,Sub,,0,0,0,,They are preparing to attack
+Dialogue: 0,0:01:06.02,0:01:09.65,Sub,,0,0,0,,then prepare the men and
+Dialogue: 0,0:01:09.40,0:01:10.85,Sub,,0,0,0,,if they reach the city
+Dialogue: 0,0:01:10.60,0:01:13.29,Sub,,0,0,0,,make them regret it

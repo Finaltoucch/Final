@@ -1,0 +1,30 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Inter,46,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,2.5,1,8,60,60,1330,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.31,0:00:03.03,Sub,,0,0,0,,The city had been attacked.
+Dialogue: 0,0:00:03.48,0:00:04.75,Sub,,0,0,0,,The palace had burned.
+Dialogue: 0,0:00:04.50,0:00:06.75,Sub,,0,0,0,,But Benin's story was not
+Dialogue: 0,0:00:06.50,0:00:07.75,Sub,,0,0,0,,over.
+Dialogue: 0,0:00:15.66,0:00:16.63,Sub,,0,0,0,,Oba,
+Dialogue: 0,0:00:17.14,0:00:18.47,Sub,,0,0,0,,where do we go?
+Dialogue: 0,0:00:20.76,0:00:22.39,Sub,,0,0,0,,Wherever Benin still
+Dialogue: 0,0:00:22.14,0:00:22.87,Sub,,0,0,0,,remembers.
+Dialogue: 0,0:00:30.32,0:00:32.15,Sub,,0,0,0,,They came looking for
+Dialogue: 0,0:00:31.90,0:00:32.51,Sub,,0,0,0,,treasure.
+Dialogue: 0,0:00:34.52,0:00:36.43,Sub,,0,0,0,,They found a civilization.
+Dialogue: 0,0:00:37.78,0:00:38.99,Sub,,0,0,0,,They took the artworks.
+Dialogue: 0,0:00:39.72,0:00:41.13,Sub,,0,0,0,,They took the royal treasures.
+Dialogue: 0,0:00:42.18,0:00:44.41,Sub,,0,0,0,,They burned the palace, but
+Dialogue: 0,0:00:44.16,0:00:45.59,Sub,,0,0,0,,they could not take the
+Dialogue: 0,0:00:45.34,0:00:45.97,Sub,,0,0,0,,memory.
+Dialogue: 0,0:00:46.50,0:00:48.15,Sub,,0,0,0,,Because a kingdom can be
+Dialogue: 0,0:00:47.90,0:00:50.37,Sub,,0,0,0,,attacked and still live in
+Dialogue: 0,0:00:50.12,0:00:52.03,Sub,,0,0,0,,the stories its people refuse
+Dialogue: 0,0:00:51.78,0:00:52.71,Sub,,0,0,0,,to forget.
+Dialogue: 0,0:00:53.60,0:00:54.61,Sub,,0,0,0,,Benin remembers.
