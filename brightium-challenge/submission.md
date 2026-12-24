@@ -13,7 +13,7 @@ Files: `slideshow/slide-1.png` to `slide-7.png`, in order.
 >
 > Which one are you making first?
 >
-> #cookingforone #easydinner #onepanmeals #livingalone #15minutemeals
+> \#cookingforone #easydinner #onepanmeals #livingalone #15minutemeals
 
 ### Video (15 seconds, with Aylu)
 File: `video/aylu-post.mp4`
@@ -26,17 +26,17 @@ File: `video/aylu-post.mp4`
 >
 > What's the saddest thing in your fridge right now?
 >
-> #livingalone #cookingforone #dinnerideas #mealplanning #solodining
+> \#livingalone #cookingforone #dinnerideas #mealplanning #solodining
 
 ## 2. Ad test
 
-Same video, only the first 4 seconds change. The ads also end with the price.
+The same Aylu video, with a different first 4 seconds for each hook.
 
-| Ad | Hook | Why someone would care | File |
-|---|---|---|---|
-| 1 | "The worst part of living alone? Deciding dinner. Every single night." | Tired of deciding | `video/ad-1-deciding.mp4` |
-| 2 | "I kept throwing away half a bag of spinach every week." | Wasted food and guilt | `video/ad-2-waste.mp4` |
-| 3 | "One takeout order costs more than a month of this." | Money | `video/ad-3-price.mp4` |
+| Ad | Hook | Why someone would care |
+|---|---|---|
+| 1 | "The worst part of living alone? Deciding dinner. Every single night." | Tired of deciding |
+| 2 | "I kept throwing away half a bag of spinach every week." | Wasted food and guilt |
+| 3 | "One takeout order costs more than a month of this." | Money |
 
 **How I would spend $500 in 7 days**
 
@@ -50,15 +50,3 @@ Same video, only the first 4 seconds change. The ads also end with the price.
 8. **Scale:** if it stays under $10 per trial, raise the budget about 20% every two days. If no hook gets there, I write new hooks before spending more.
 
 *Assumptions behind the $10: Aylu has a free trial, a subscriber stays 4 months ($32, about $25 after store fees), and 40% of trials pay. $25 x 40% = $10.*
-
-## 3. Loom
-
-Link: [add]
-
-## 4. Past work
-
-- [link 1]
-- [link 2]
-- [link 3]
-
-I haven't run a paid campaign yet, so here is an organic result instead: my AI-made YouTube videos reached 50K views. [Add the screenshot, and say if this is one video or the total of several.]

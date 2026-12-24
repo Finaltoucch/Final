@@ -1,4 +1,4 @@
-# Loom script (about 4 minutes 30 seconds)
+# Loom script (4.5 minutes)
 
 Say it in your own words. Change anything that isn't true for you.
 
@@ -13,7 +13,7 @@ Hi, I'm [name]. I make AI videos for YouTube. I'll show you how I made these pos
 - The app screens are designed separately, because AI video often gets text on screens wrong.
 - The slideshow never mentions Aylu. It earns saves and trust. The video shows the app only after the problem.
 
-## 1:30 The ad test (show the three ads)
+## 1:30 The ad test (show the hooks in the submission PDF)
 - **Why these hooks:** each tests a different reason to care: tired of deciding, wasting food, and money. The rest of the video is the same, so if one wins, I know it was the hook.
 - **Why this style:** it's UGC style. It looks like a person's post, not an ad, so people are less likely to skip it.
 - **Why this audience:** US, 22 to 35, and broad. Meta has no reliable "lives alone" option, so the hook does the targeting.
