@@ -73,7 +73,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--lime);color:var(--lime);outli
     <b>How to use this kit</b>
     <ul>
       <li><b>Post in order, 3 episodes a day</b> at 5:00, 7:00 and 9:00 PM (WAT, GMT+1), your audience's evening peak. The same episode goes on YouTube Shorts, TikTok and Facebook Reels in the same slot.</li>
-      <li><b>Download:</b> "Download video" opens the full 1080×1920 file in a new tab. On a phone, press and hold the video and choose Save. On a computer, right-click it and choose Save as. The preview here is a small copy.</li>
+      <li><b>Download:</b> "Download video" and "Download cover" open the full 1080×1920 file in a new tab. On a phone, press and hold the video and choose Save. On a computer, right-click it and choose Save as. The preview here is a small copy.</li>
       <li><b>Put every episode in a series:</b> a YouTube playlist, a TikTok playlist and a Facebook Reels series, each called "The Maid Who Stayed", so viewers can binge in order.</li>
       <li><b>Pin the pinned comment</b> on every platform, and when the next episode is up, reply to it with "Episode N is up 👉".</li>
       <li><b>Turn on the AI label everywhere:</b> TikTok "AI-generated content", Facebook "AI info", YouTube "Altered or synthetic content". Unlabeled AI videos get their reach cut.</li>
@@ -105,7 +105,7 @@ document.getElementById("tagsets").innerHTML=
  block("Hashtags · Facebook Reels","#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels");
 const post=(p,i)=>`<article class="post" id="ep-${p.n}">
  <div class="side"><div class="prev"><video src="videos/ep${String(p.n).padStart(2,"0")}.mp4" poster="thumbs/ep${String(p.n).padStart(2,"0")}.jpg" controls playsinline preload="none" aria-label="Episode ${p.n} preview"></video></div>
-  <div class="dl"><a class="btn primary" href="${esc(p.url)}" target="_blank" rel="noopener">▶ Download video</a><a class="btn" href="covers/ep${String(p.n).padStart(2,"0")}.jpg" target="_blank" rel="noopener">Download cover</a></div></div>
+  <div class="dl"><a class="btn primary" href="${esc(p.url)}" target="_blank" rel="noopener">▶ Download video</a><a class="btn" href="${esc(p.cover)}" target="_blank" rel="noopener">Download cover</a></div></div>
  <div><span class="day">Day ${dayOf(i)+1} · ${dateOf(i)} · ${slotOf(i)} WAT · ${p.dur} s${p.n>1?" · opens with \"Previously\"":""}</span>
   <h3>Episode ${p.n}: ${esc(p.title)}</h3><p class="hook">${esc(p.what)}</p>
   <div class="tabs" role="tablist">${Object.keys(names).map((k,j)=>`<button class="tab" type="button" role="tab" data-p="${k}" aria-selected="${j==0}">${names[k]}</button>`).join("")}</div>

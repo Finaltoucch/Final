@@ -2,6 +2,7 @@
 # usage: python3 md_kit_build.py episodes.json micro-kit/media_ids.txt micro-kit/index.html
 import json,sys,html
 E=json.load(open(sys.argv[1]));S={i+1:'https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/'+l.strip()+'.mp4' for i,l in enumerate(open(sys.argv[2]).read().split())}
+import os;_cf=os.path.join(os.path.dirname(sys.argv[2]),'cover_urls.txt');CV={i+1:l for i,l in enumerate(open(_cf).read().split())}
 # n: (episode title, what happens, tease line, question)
 import importlib.util as _iu
 _sp=_iu.spec_from_file_location('kt','/home/user/Final/tools/md_kit_titles.py');_kt=_iu.module_from_spec(_sp);_sp.loader.exec_module(_kt);C=_kt.C
@@ -19,7 +20,7 @@ for e in E:
   tt=f"Ep {n}/{N} 💔 {tease} {q} #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo"
   fb=f"The Maid Who Stayed · Episode {n} of {N} 💔\n\n{what}\n\n{q}{down}\n{nxt}\n\n#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels"
   tags=f"the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode {n}, {t.lower()}, kharune studios"
-  P.append(dict(n=n,title=t,what=what,tease=tease,q=q,dur=dur,url=S[n],yt=yt,ytd=ytd,tt=tt,fb=fb,tags=tags))
+  P.append(dict(n=n,title=t,what=what,tease=tease,q=q,dur=dur,url=S[n],cover=CV[n],yt=yt,ytd=ytd,tt=tt,fb=fb,tags=tags))
 page=open('/home/user/Final/tools/md_kit_template.html').read().replace('/*DATA*/',json.dumps(P,ensure_ascii=False))
 open(sys.argv[3],'w').write(page);print('KIT',len(P))
 # the same copy as a markdown posting guide for the repo
@@ -49,7 +50,7 @@ if len(sys.argv)>4:
     n=p['n'];day=d0+datetime.timedelta(days=i//3)
     pin=(f"{p['q']} 👇\nEpisode {n+1} drops next. Follow Kharune Studios so you don't miss it 🔥" if n<N else f"{p['q']}\nThank you for watching all {N} episodes. Follow Kharune Studios for the next series 🔥")
     L+=["",f"### Episode {n}: {p['title']}",
-    f"Day {i//3+1} · {day.strftime('%a, %b')} {day.day} · {slots[i%3]} WAT · {p['dur']} s · [video]({p['url']}) · cover `micro-kit/covers/ep{n:02d}.jpg`","",
+    f"Day {i//3+1} · {day.strftime('%a, %b')} {day.day} · {slots[i%3]} WAT · {p['dur']} s · [video]({p['url']}) · [cover]({p['cover']})","",
     f"{p['what']}","","**YouTube Shorts title**","```",p['yt'],"```","**YouTube description**","```",p['ytd'],"```","**YouTube tags**","```",p['tags'],"```",
     "**TikTok caption**","```",p['tt'],"```","**Facebook Reels caption**","```",p['fb'],"```","**Pinned comment**","```",pin,"```"]
   open(sys.argv[4],'w').write('\n'.join(L)+'\n');print('MD',sys.argv[4])

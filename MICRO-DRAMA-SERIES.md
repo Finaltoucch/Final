@@ -25,7 +25,7 @@ Open the visual kit (video previews, covers and copy buttons) from `micro-kit/in
 ## Episodes
 
 ### Episode 1: The Collapse
-Day 1 · Sun, Dec 27 · 5:00 PM WAT · 59 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/846cd94c-a650-48b0-89de-ba1b73b74b27.mp4) · cover `micro-kit/covers/ep01.jpg`
+Day 1 · Sun, Dec 27 · 5:00 PM WAT · 59 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/846cd94c-a650-48b0-89de-ba1b73b74b27.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/4a2d1183-2ea8-4ac1-9276-e3a09b201823.jpg)
 
 A CEO collapses mid-toast and only the maid calls for help. Then we rewind to her first day at the mansion gate, where his fiancée nearly runs her over.
 
@@ -69,7 +69,7 @@ Episode 2 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 2: Rule Number Three
-Day 1 · Sun, Dec 27 · 7:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/2167007b-410a-417c-9c5e-42ad421ec88f.mp4) · cover `micro-kit/covers/ep02.jpg`
+Day 1 · Sun, Dec 27 · 7:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/2167007b-410a-417c-9c5e-42ad421ec88f.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1b5d8599-6d51-4107-b011-2d0cad908d25.jpg)
 
 Grace meets the guard and strict Mrs. Hayes, who gives her three rules. The last one: never, ever argue with Ms. Pierce.
 
@@ -113,7 +113,7 @@ Episode 3 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 3: The Kind Boss
-Day 1 · Sun, Dec 27 · 9:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/74baf0dc-66cd-434b-8e45-64d080b55698.mp4) · cover `micro-kit/covers/ep03.jpg`
+Day 1 · Sun, Dec 27 · 9:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/74baf0dc-66cd-434b-8e45-64d080b55698.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/722f5cea-3e39-4c12-bfe7-bec748c46dfb.jpg)
 
 Grace meets the kind CEO, Ethan Caldwell, and notices something nobody else in the house ever did.
 
@@ -157,7 +157,7 @@ Episode 4 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 4: It's Refreshing
-Day 2 · Mon, Dec 28 · 5:00 PM WAT · 79 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f306c7b9-a4f0-42d6-8502-e797fd0357f7.mp4) · cover `micro-kit/covers/ep04.jpg`
+Day 2 · Mon, Dec 28 · 5:00 PM WAT · 79 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f306c7b9-a4f0-42d6-8502-e797fd0357f7.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/97aa0e82-ee39-446e-aa87-2917a0a5f911.jpg)
 
 Grace fixes Ethan's coffee and he loves her honesty. Then she overhears his brother's strange phone call, and the fiancée comes back to bully her.
 
@@ -201,7 +201,7 @@ Episode 5 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 5: Clean It Again
-Day 2 · Mon, Dec 28 · 7:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/534c5f0d-17c7-4535-a926-3de5f36b4bc7.mp4) · cover `micro-kit/covers/ep05.jpg`
+Day 2 · Mon, Dec 28 · 7:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/534c5f0d-17c7-4535-a926-3de5f36b4bc7.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/5ee0d45f-260c-4c3d-acfe-a032a16588d3.jpg)
 
 Vanessa humiliates Grace over a spotless table. Ethan sees it, but Grace refuses to complain: "I need this job more than I need my pride."
 
@@ -245,7 +245,7 @@ Episode 6 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 6: Her Secret Dream
-Day 2 · Mon, Dec 28 · 9:00 PM WAT · 62 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3cecd089-b719-4adb-8fb1-b4bcbf14f8b5.mp4) · cover `micro-kit/covers/ep06.jpg`
+Day 2 · Mon, Dec 28 · 9:00 PM WAT · 62 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3cecd089-b719-4adb-8fb1-b4bcbf14f8b5.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/41bdf0a7-37b9-4822-90ef-ba5ea701d664.jpg)
 
 Ethan finds Grace studying physical therapy at night, because her father had a stroke. At home, her little brother's inhaler now costs $340.
 
@@ -289,7 +289,7 @@ Episode 7 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 7: Good Girl
-Day 3 · Tue, Dec 29 · 5:00 PM WAT · 55 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/05d36d88-982e-4041-9c4d-951c127ca2b3.mp4) · cover `micro-kit/covers/ep07.jpg`
+Day 3 · Tue, Dec 29 · 5:00 PM WAT · 55 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/05d36d88-982e-4041-9c4d-951c127ca2b3.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/df1628c9-f3a6-4a59-8907-4248065a13d1.jpg)
 
 Vanessa overhears Grace's money trouble and threatens her: one word to Ethan and she'll never work in Nashville again.
 
@@ -333,7 +333,7 @@ Episode 8 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 8: The Toast
-Day 3 · Tue, Dec 29 · 7:00 PM WAT · 57 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/06f8c984-2c36-4419-a7db-e35ba4688b21.mp4) · cover `micro-kit/covers/ep08.jpg`
+Day 3 · Tue, Dec 29 · 7:00 PM WAT · 57 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/06f8c984-2c36-4419-a7db-e35ba4688b21.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/81a67654-d4d0-4def-9a15-e11c220b5d2a.jpg)
 
 The engagement party. His brother raises a glass: "Don't forget your blood pressure meds, old man."
 
@@ -377,7 +377,7 @@ Episode 9 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 9: Don't Call 911
-Day 3 · Tue, Dec 29 · 9:00 PM WAT · 66 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/66521e8a-f87f-4484-b899-26d249ce82a6.mp4) · cover `micro-kit/covers/ep09.jpg`
+Day 3 · Tue, Dec 29 · 9:00 PM WAT · 66 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/66521e8a-f87f-4484-b899-26d249ce82a6.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f4f10d8e-28f0-4067-a911-4771eb6fb680.jpg)
 
 Ethan collapses. Vanessa says don't call 911 because the press is there. Grace calls anyway, and the doctor says the maid saved his life.
 
@@ -421,7 +421,7 @@ Episode 10 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 10: Will I Walk Again?
-Day 4 · Wed, Dec 30 · 5:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c49abeff-d2c3-425b-ab40-f479cf69622c.mp4) · cover `micro-kit/covers/ep10.jpg`
+Day 4 · Wed, Dec 30 · 5:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c49abeff-d2c3-425b-ab40-f479cf69622c.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/fbebd9f7-0699-4272-bef6-289099bb1918.jpg)
 
 Ethan wakes up: a stroke at 34. He can't move his legs, and the doctor can't promise he'll walk again.
 
@@ -465,7 +465,7 @@ Episode 11 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 11: I Picked Up
-Day 4 · Wed, Dec 30 · 7:00 PM WAT · 65 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/dfbb824c-c47c-4e65-b74f-13275708a969.mp4) · cover `micro-kit/covers/ep11.jpg`
+Day 4 · Wed, Dec 30 · 7:00 PM WAT · 65 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/dfbb824c-c47c-4e65-b74f-13275708a969.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c165c428-d0e5-48b2-94cb-4c50dea390d3.jpg)
 
 His fiancée: "I didn't sign up to push a wheelchair." Everyone stops answering his calls, except Grace.
 
@@ -509,7 +509,7 @@ Episode 12 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 12: The Storage Room
-Day 4 · Wed, Dec 30 · 9:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/60869866-8d54-43b1-ad0c-d69c29c856fd.mp4) · cover `micro-kit/covers/ep12.jpg`
+Day 4 · Wed, Dec 30 · 9:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/60869866-8d54-43b1-ad0c-d69c29c856fd.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c250dc17-c46b-467e-ba42-470db7be835c.jpg)
 
 Ethan comes home from hospital to find he's been moved into the old storage room. Grace turns it into a home in one hour.
 
@@ -553,7 +553,7 @@ Episode 13 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 13: I'm Running This House
-Day 5 · Thu, Dec 31 · 5:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/789a6aba-b7f8-49e3-8ad4-ba5dd2522a6c.mp4) · cover `micro-kit/covers/ep13.jpg`
+Day 5 · Thu, Dec 31 · 5:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/789a6aba-b7f8-49e3-8ad4-ba5dd2522a6c.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/15e47e28-f81a-4419-bb9d-c976fe5f2a8d.jpg)
 
 His brother becomes acting CEO with a $90 million sale. Vanessa fires the nurse and cuts Grace's pay in half.
 
@@ -597,7 +597,7 @@ Episode 14 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 14: You Fight!
-Day 5 · Thu, Dec 31 · 7:00 PM WAT · 64 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b1b34243-634c-4b59-9f7e-1c6df8c65a87.mp4) · cover `micro-kit/covers/ep14.jpg`
+Day 5 · Thu, Dec 31 · 7:00 PM WAT · 64 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b1b34243-634c-4b59-9f7e-1c6df8c65a87.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/59377ff7-b2b6-435d-be45-025848d10e24.jpg)
 
 Grace starts his therapy herself. He explodes at her, and she refuses to leave: "You're allowed to cry. You're not allowed to quit."
 
@@ -641,7 +641,7 @@ Episode 15 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 15: Be Careful With Your Heart
-Day 5 · Thu, Dec 31 · 9:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/cc64bae6-1d33-485a-a2f9-55eda836161b.mp4) · cover `micro-kit/covers/ep15.jpg`
+Day 5 · Thu, Dec 31 · 9:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/cc64bae6-1d33-485a-a2f9-55eda836161b.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/47a71b7d-9c71-4139-be25-a66d768fc79d.jpg)
 
 Grace's mother warns her: be careful with your heart. What if he wants more than help?
 
@@ -685,7 +685,7 @@ Episode 16 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 16: The Pills
-Day 6 · Fri, Jan 1 · 5:00 PM WAT · 64 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/9430abb0-bc7a-4f0c-8709-48886694c894.mp4) · cover `micro-kit/covers/ep16.jpg`
+Day 6 · Fri, Jan 1 · 5:00 PM WAT · 64 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/9430abb0-bc7a-4f0c-8709-48886694c894.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/6928220d-9be6-41ef-91b6-b1929391d40f.jpg)
 
 Grace discovers his pills would raise his blood pressure: someone tried to kill him. And she confesses she's falling in love.
 
@@ -729,7 +729,7 @@ Episode 17 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 17: He Heard Everything
-Day 6 · Fri, Jan 1 · 7:00 PM WAT · 61 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8229afc1-e015-4429-a8da-ac6060d97a45.mp4) · cover `micro-kit/covers/ep17.jpg`
+Day 6 · Fri, Jan 1 · 7:00 PM WAT · 61 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8229afc1-e015-4429-a8da-ac6060d97a45.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d6997fd8-7433-4eaa-9c7d-eb84100626a7.jpg)
 
 Vanessa and Bradley plan to declare him incompetent, sell for $90 million and send him to Memphis. But Ethan understood every word.
 
@@ -773,7 +773,7 @@ Episode 18 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 18: I'll Stand Watch
-Day 6 · Fri, Jan 1 · 9:00 PM WAT · 58 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/ce8f1983-4112-447f-ae77-28e9cf04e3e8.mp4) · cover `micro-kit/covers/ep18.jpg`
+Day 6 · Fri, Jan 1 · 9:00 PM WAT · 58 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/ce8f1983-4112-447f-ae77-28e9cf04e3e8.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/486e0bb9-a05c-461f-b1d3-73a2993035dc.jpg)
 
 Ethan has listened for six weeks. They call his lawyer, and strict Mrs. Hayes finally chooses a side.
 
@@ -817,7 +817,7 @@ Episode 19 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 19: One Step
-Day 7 · Sat, Jan 2 · 5:00 PM WAT · 73 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/e2f9fdf5-0f63-42d0-aadd-e9ec94eb3aff.mp4) · cover `micro-kit/covers/ep19.jpg`
+Day 7 · Sat, Jan 2 · 5:00 PM WAT · 73 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/e2f9fdf5-0f63-42d0-aadd-e9ec94eb3aff.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/18809395-cb31-4bfc-bb74-06f89ea9d4e4.jpg)
 
 The plan: catch them on tape. In therapy, Grace asks for one step. Just one.
 
@@ -861,7 +861,7 @@ Episode 20 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 20: Why Did You Stay?
-Day 7 · Sat, Jan 2 · 7:00 PM WAT · 75 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3b97549d-6611-4cdc-98df-7adc0e122549.mp4) · cover `micro-kit/covers/ep20.jpg`
+Day 7 · Sat, Jan 2 · 7:00 PM WAT · 75 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3b97549d-6611-4cdc-98df-7adc0e122549.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/6950ae6d-5518-4456-ad35-e97e3162dcdc.jpg)
 
 He asks why she stayed when everyone left. Her answer about her father breaks him. Then Vanessa walks in.
 
@@ -905,7 +905,7 @@ Episode 21 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 21: Would You Still Marry Me?
-Day 7 · Sat, Jan 2 · 9:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/434b2887-0e32-465e-914a-1c715523b330.mp4) · cover `micro-kit/covers/ep21.jpg`
+Day 7 · Sat, Jan 2 · 9:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/434b2887-0e32-465e-914a-1c715523b330.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/40545fec-b842-4475-af5f-dc3f7793c0b8.jpg)
 
 Vanessa mocks them. Ethan asks if she'd still marry him, and her look says he's already gone.
 
@@ -949,7 +949,7 @@ Episode 22 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 22: May I Check Your Bag?
-Day 8 · Sun, Jan 3 · 5:00 PM WAT · 63 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/162ca178-0246-4747-99f1-d4dfcf3eb387.mp4) · cover `micro-kit/covers/ep22.jpg`
+Day 8 · Sun, Jan 3 · 5:00 PM WAT · 63 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/162ca178-0246-4747-99f1-d4dfcf3eb387.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/51256e9d-e2d2-4096-ba5a-5306bc78d46d.jpg)
 
 Vanessa calls the police on Grace: "Her brother's sick. Medicine is expensive. I think she got desperate."
 
@@ -993,7 +993,7 @@ Episode 23 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 23: The Bracelet
-Day 8 · Sun, Jan 3 · 7:00 PM WAT · 66 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/5e723980-9043-4826-a243-654fc41db377.mp4) · cover `micro-kit/covers/ep23.jpg`
+Day 8 · Sun, Jan 3 · 7:00 PM WAT · 66 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/5e723980-9043-4826-a243-654fc41db377.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d6777f2b-7b2f-4823-9194-d858b2587bc8.jpg)
 
 A diamond bracelet in Grace's bag. She's framed and fired, and Ethan's protest is dismissed as confusion.
 
@@ -1037,7 +1037,7 @@ Episode 24 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 24: Rock Bottom
-Day 8 · Sun, Jan 3 · 9:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/a2363c35-e8c4-4e62-a653-94b94b0ad3a4.mp4) · cover `micro-kit/covers/ep24.jpg`
+Day 8 · Sun, Jan 3 · 9:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/a2363c35-e8c4-4e62-a653-94b94b0ad3a4.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/eabf946c-6857-4904-8e83-0494ed647401.jpg)
 
 No agency in Nashville will hire Grace. Then her little brother can't breathe.
 
@@ -1081,7 +1081,7 @@ Episode 25 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 25: The Proof
-Day 9 · Mon, Jan 4 · 5:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/83d0584e-8f8e-42a4-b2b4-2924c9f1422e.mp4) · cover `micro-kit/covers/ep25.jpg`
+Day 9 · Mon, Jan 4 · 5:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/83d0584e-8f8e-42a4-b2b4-2924c9f1422e.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1c67f7e3-0ddf-46bb-b477-dea6f1db92d4.jpg)
 
 Grace saves her brother in the ER, and Mrs. Hayes arrives with something she secretly picked up.
 
@@ -1125,7 +1125,7 @@ Episode 26 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 26: Under the Tongue
-Day 9 · Mon, Jan 4 · 7:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/47dd0399-91cb-4dab-b1ab-d59be4dd7e37.mp4) · cover `micro-kit/covers/ep26.jpg`
+Day 9 · Mon, Jan 4 · 7:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/47dd0399-91cb-4dab-b1ab-d59be4dd7e37.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/9b3dd945-a060-4f15-943c-c135744eb6cb.jpg)
 
 Alone with them and the pills, Ethan pretends to take his medicine. His transfer is set for Thursday at 7 a.m.
 
@@ -1169,7 +1169,7 @@ Episode 27 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 27: The Recording
-Day 9 · Mon, Jan 4 · 9:00 PM WAT · 61 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/90039001-16d5-4df1-8c66-2bc5ae4963de.mp4) · cover `micro-kit/covers/ep27.jpg`
+Day 9 · Mon, Jan 4 · 9:00 PM WAT · 61 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/90039001-16d5-4df1-8c66-2bc5ae4963de.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/df014fb4-1295-487e-8f0e-3e397472e618.jpg)
 
 The lawyer plays the recording: the bracelet, the police, the poison. All planned.
 
@@ -1213,7 +1213,7 @@ Episode 28 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 28: Race Against the Van
-Day 10 · Tue, Jan 5 · 5:00 PM WAT · 57 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1f251771-7dab-4263-8fda-ab372030b1d1.mp4) · cover `micro-kit/covers/ep28.jpg`
+Day 10 · Tue, Jan 5 · 5:00 PM WAT · 57 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1f251771-7dab-4263-8fda-ab372030b1d1.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f5672a4d-75ed-4269-9010-c5f0521b9965.jpg)
 
 The judge can't sign before 6 a.m. The van leaves at 7. Every minute counts.
 
@@ -1257,7 +1257,7 @@ Episode 29 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 29: He Stood Up
-Day 10 · Tue, Jan 5 · 7:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/570786d5-65ce-4daa-aa21-10cde5dd2691.mp4) · cover `micro-kit/covers/ep29.jpg`
+Day 10 · Tue, Jan 5 · 7:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/570786d5-65ce-4daa-aa21-10cde5dd2691.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1a68b91c-6d36-4bcf-bd05-801959110014.jpg)
 
 Grace bursts in. Vanessa sneers, "He can't even stand up!" Then Ethan stands.
 
@@ -1301,7 +1301,7 @@ Episode 30 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 30: I Owe You an Apology
-Day 10 · Tue, Jan 5 · 9:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b694f0d7-6048-4fb9-92a4-71af6f50cc5d.mp4) · cover `micro-kit/covers/ep30.jpg`
+Day 10 · Tue, Jan 5 · 9:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b694f0d7-6048-4fb9-92a4-71af6f50cc5d.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8a95ec12-68fa-4be4-b01d-ee3908c37b42.jpg)
 
 The protective order is served, and the bracelet recording goes to the police.
 
@@ -1345,7 +1345,7 @@ Episode 31 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 31: Twelve Steps
-Day 11 · Wed, Jan 6 · 5:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3a2358f4-d544-4d09-b8bb-d6b75f5c4b7e.mp4) · cover `micro-kit/covers/ep31.jpg`
+Day 11 · Wed, Jan 6 · 5:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3a2358f4-d544-4d09-b8bb-d6b75f5c4b7e.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/db9c5602-424f-48ae-be74-ba3e9381afa3.jpg)
 
 In rehab he walks 12 steps without noticing, and reveals he heard her confession that night.
 
@@ -1389,7 +1389,7 @@ Episode 32 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 32: Except You
-Day 11 · Wed, Jan 6 · 7:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/24952723-48d0-4529-b3d2-248272c340d5.mp4) · cover `micro-kit/covers/ep32.jpg`
+Day 11 · Wed, Jan 6 · 7:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/24952723-48d0-4529-b3d2-248272c340d5.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/44abbb5b-add1-4322-a145-1c3c336bd35f.jpg)
 
 She won't be the other woman, so he ends the engagement officially, then walks into the tower.
 
@@ -1433,7 +1433,7 @@ Episode 33 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 33: My Chair
-Day 11 · Wed, Jan 6 · 9:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d3c0baea-d107-4e5d-b585-299edb1572b6.mp4) · cover `micro-kit/covers/ep33.jpg`
+Day 11 · Wed, Jan 6 · 9:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d3c0baea-d107-4e5d-b585-299edb1572b6.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/70133175-78c8-496a-b89f-66da0a507cfa.jpg)
 
 The boardroom. "I believe you're in my chair." Then he plays the recording.
 
@@ -1477,7 +1477,7 @@ Episode 34 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 34: Under Arrest
-Day 12 · Thu, Jan 7 · 5:00 PM WAT · 78 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/0d817b6f-dee2-4798-8d8c-0a6a77ddfdf9.mp4) · cover `micro-kit/covers/ep34.jpg`
+Day 12 · Thu, Jan 7 · 5:00 PM WAT · 78 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/0d817b6f-dee2-4798-8d8c-0a6a77ddfdf9.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/a21c7f00-9759-4835-b3f2-f7a6680fe073.jpg)
 
 The vote, then the arrests. "She loved me when I didn't have one."
 
@@ -1521,7 +1521,7 @@ Episode 35 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 35: You Knew?
-Day 12 · Thu, Jan 7 · 7:00 PM WAT · 80 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3fadbe58-e0de-458a-a6b8-7d3bb5d2d9d2.mp4) · cover `micro-kit/covers/ep35.jpg`
+Day 12 · Thu, Jan 7 · 7:00 PM WAT · 80 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3fadbe58-e0de-458a-a6b8-7d3bb5d2d9d2.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/cc123c08-c8ca-4065-9ce5-ea0f77ecfa45.jpg)
 
 Grace passes her license, and someone quietly paid her brother's hospital bills.
 
@@ -1565,7 +1565,7 @@ Episode 36 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 36: Marry Her
-Day 12 · Thu, Jan 7 · 9:00 PM WAT · 79 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/0dc55c06-7c0e-4f34-9528-eff54f5465db.mp4) · cover `micro-kit/covers/ep36.jpg`
+Day 12 · Thu, Jan 7 · 9:00 PM WAT · 79 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/0dc55c06-7c0e-4f34-9528-eff54f5465db.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/fa11f299-17b6-4e69-8b87-cca7b89f3f06.jpg)
 
 His late mother's note and ring: "Marry her." Then the proposal.
 
@@ -1609,7 +1609,7 @@ Episode 37 drops next. Follow Kharune Studios so you don't miss it 🔥
 ```
 
 ### Episode 37: The Maid Who Stayed
-Day 13 · Fri, Jan 8 · 5:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/55742ba4-ef71-45b0-83a5-8c58d7c1555f.mp4) · cover `micro-kit/covers/ep37.jpg`
+Day 13 · Fri, Jan 8 · 5:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/55742ba4-ef71-45b0-83a5-8c58d7c1555f.mp4) · [cover](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8b993373-bdd5-4fa7-b69e-3926883eb54d.jpg)
 
 The wedding, and the last words of the story.
 
