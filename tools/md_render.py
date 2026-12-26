@@ -83,7 +83,7 @@ dt.append(f"drawtext=fontfile={CIN}:textfile={tf('title','THE MAID WHO STAYED')}
 dt.append(f"drawtext=fontfile={CIN}:textfile={tf('epn',f'EPISODE {N}')}:fontsize=82:fontcolor=0xF2D88F:x=(w-tw)/2:y=370:alpha='{alpha(t0,t0+3.2)}':shadowcolor=black@0.8:shadowx=3:shadowy=3")
 endtxt='THE END' if LAST else 'TO BE CONTINUED...'
 ce=1.8;cs=TOT-ce
-dt.append(f"drawtext=fontfile={CIN}:textfile={tf('end',endtxt)}:fontsize=72:fontcolor=0xF2D88F:x=(w-tw)/2:y=400:alpha='{alpha(cs,TOT+1,0.3,0.01)}':shadowcolor=black@0.9:shadowx=3:shadowy=3")
+if not LAST:dt.append(f"drawtext=fontfile={CIN}:textfile={tf('end',endtxt)}:fontsize=72:fontcolor=0xF2D88F:x=(w-tw)/2:y=400:alpha='{alpha(cs,TOT+1,0.3,0.01)}':shadowcolor=black@0.9:shadowx=3:shadowy=3")
 # filter graph
 fc=[];ins=[]
 for i,(kind,a,b) in enumerate(segs):
