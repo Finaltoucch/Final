@@ -1,0 +1,405 @@
+[
+ {
+  "start": 0.0,
+  "end": 59.407,
+  "cut": "shot",
+  "n": 1,
+  "last_line": "You Grace Miller?"
+ },
+ {
+  "start": 59.407,
+  "end": 120.615,
+  "cut": "shot",
+  "n": 2,
+  "last_line": "Who's Miss Pierce?",
+  "recap": [
+   51.36,
+   59.407
+  ]
+ },
+ {
+  "start": 120.615,
+  "end": 180.282,
+  "cut": "shot",
+  "n": 3,
+  "last_line": "every single morning",
+  "recap": [
+   113.21,
+   120.56
+  ]
+ },
+ {
+  "start": 180.282,
+  "end": 249.907,
+  "cut": "shot",
+  "n": 4,
+  "last_line": "Did I ask for your opinion?",
+  "recap": [
+   166.61,
+   175.76
+  ]
+ },
+ {
+  "start": 249.907,
+  "end": 310.907,
+  "cut": "card",
+  "n": 5,
+  "last_line": "With respect, sir, I need this job more than I need my pride.",
+  "recap": [
+   243.15,
+   249.907
+  ]
+ },
+ {
+  "start": 310.907,
+  "end": 366.907,
+  "cut": "card",
+  "n": 6,
+  "last_line": "Six months.",
+  "recap": [
+   304.48,
+   310.89
+  ]
+ },
+ {
+  "start": 366.907,
+  "end": 414.574,
+  "cut": "card",
+  "n": 7,
+  "last_line": "didn't see anything ma 'am I your little brother the inhaler $340 isn't it I hear everything in this house one word to Ethan and you'll never work in Nashville again understood good girl",
+  "recap": [
+   354.23,
+   361.22
+  ]
+ },
+ {
+  "start": 414.574,
+  "end": 462.116,
+  "cut": "card",
+  "n": 8,
+  "last_line": "forget your blood pressure meds old man thanks Brad I",
+  "recap": [
+   405.424,
+   414.574
+  ]
+ },
+ {
+  "start": 462.116,
+  "end": 523.157,
+  "cut": "card",
+  "n": 9,
+  "last_line": "Then the maid just saved his life.",
+  "recap": [
+   447.15,
+   452.18
+  ]
+ },
+ {
+  "start": 523.157,
+  "end": 584.199,
+  "cut": "shot",
+  "n": 10,
+  "last_line": "But it will be months, maybe longer.",
+  "recap": [
+   516.7,
+   523.157
+  ]
+ },
+ {
+  "start": 584.199,
+  "end": 643.407,
+  "cut": "shot",
+  "n": 11,
+  "last_line": "I picked up.",
+  "recap": [
+   578.11,
+   584.199
+  ]
+ },
+ {
+  "start": 643.407,
+  "end": 692.581,
+  "cut": "card",
+  "n": 12,
+  "last_line": "cozy I'll",
+  "recap": [
+   636.74,
+   643.31
+  ]
+ },
+ {
+  "start": 692.581,
+  "end": 753.623,
+  "cut": "shot",
+  "n": 13,
+  "last_line": "What is all this?",
+  "recap": [
+   676.11,
+   681.92
+  ]
+ },
+ {
+  "start": 753.623,
+  "end": 808.873,
+  "cut": "card",
+  "n": 14,
+  "last_line": "You fight!",
+  "recap": [
+   745.05,
+   753.623
+  ]
+ },
+ {
+  "start": 808.873,
+  "end": 868.914,
+  "cut": "card",
+  "n": 15,
+  "last_line": "Baby, I didn't ask about him.",
+  "recap": [
+   797.01,
+   804.24
+  ]
+ },
+ {
+  "start": 868.914,
+  "end": 924.414,
+  "cut": "shot",
+  "n": 16,
+  "last_line": "400 grand by the end of the month, where he breaks my legs.",
+  "recap": [
+   857.02,
+   865.39
+  ]
+ },
+ {
+  "start": 924.414,
+  "end": 980.435,
+  "cut": "shot",
+  "n": 17,
+  "last_line": "My brain isn't.",
+  "recap": [
+   918.99,
+   924.414
+  ]
+ },
+ {
+  "start": 980.435,
+  "end": 1031.31,
+  "cut": "card",
+  "n": 18,
+  "last_line": "that was his mother Margaret mrs.",
+  "recap": [
+   972.97,
+   980.435
+  ]
+ },
+ {
+  "start": 1031.31,
+  "end": 1099.06,
+  "cut": "card",
+  "n": 19,
+  "last_line": "don't make a big deal out of it",
+  "recap": [
+   1016.45,
+   1021.92
+  ]
+ },
+ {
+  "start": 1099.06,
+  "end": 1164.52,
+  "cut": "shot",
+  "n": 20,
+  "last_line": "Go",
+  "recap": [
+   1086.67,
+   1095.82
+  ]
+ },
+ {
+  "start": 1164.52,
+  "end": 1223.77,
+  "cut": "shot",
+  "n": 21,
+  "last_line": "Gracie, are you sad?",
+  "recap": [
+   1153.78,
+   1162.93
+  ]
+ },
+ {
+  "start": 1223.77,
+  "end": 1277.74,
+  "cut": "shot",
+  "n": 22,
+  "last_line": "Ma 'am, may I check your bag?",
+  "recap": [
+   1214.62,
+   1223.77
+  ]
+ },
+ {
+  "start": 1277.74,
+  "end": 1337.16,
+  "cut": "card",
+  "n": 23,
+  "last_line": "Wow!",
+  "recap": [
+   1270.76,
+   1277.74
+  ]
+ },
+ {
+  "start": 1337.16,
+  "end": 1400.03,
+  "cut": "shot",
+  "n": 24,
+  "last_line": "Where is your inhaler?",
+  "recap": [
+   1329.81,
+   1337.16
+  ]
+ },
+ {
+  "start": 1400.03,
+  "end": 1460.61,
+  "cut": "shot",
+  "n": 25,
+  "last_line": "Your mother told me where to find you.",
+  "recap": [
+   1388.82,
+   1396.55
+  ]
+ },
+ {
+  "start": 1460.61,
+  "end": 1523.2,
+  "cut": "shot",
+  "n": 26,
+  "last_line": "By Monday, Atlas wires the money.",
+  "recap": [
+   1448.9,
+   1456.17
+  ]
+ },
+ {
+  "start": 1523.2,
+  "end": 1576.7,
+  "cut": "shot",
+  "n": 27,
+  "last_line": "If he'd taken the whole bottle at the party like I planned, we wouldn't need any of this.",
+  "recap": [
+   1515.69,
+   1523.2
+  ]
+ },
+ {
+  "start": 1576.7,
+  "end": 1626.2,
+  "cut": "card",
+  "n": 28,
+  "last_line": "Harold's 10 minutes out.",
+  "recap": [
+   1569.11,
+   1576.7
+  ]
+ },
+ {
+  "start": 1626.2,
+  "end": 1689.41,
+  "cut": "shot",
+  "n": 29,
+  "last_line": "my name is Ethan Caldwell and I am NOT going anywhere",
+  "recap": [
+   1617.72,
+   1623.79
+  ]
+ },
+ {
+  "start": 1689.41,
+  "end": 1754.05,
+  "cut": "card",
+  "n": 30,
+  "last_line": "I owe you an apology.",
+  "recap": [
+   1683.67,
+   1689.34
+  ]
+ },
+ {
+  "start": 1754.05,
+  "end": 1813.43,
+  "cut": "shot",
+  "n": 31,
+  "last_line": "Did you mean it?",
+  "recap": [
+   1715.63,
+   1724.78
+  ]
+ },
+ {
+  "start": 1813.43,
+  "end": 1874.82,
+  "cut": "card",
+  "n": 32,
+  "last_line": "Except you.",
+  "recap": [
+   1806.43,
+   1812.22
+  ]
+ },
+ {
+  "start": 1874.82,
+  "end": 1923.45,
+  "cut": "shot",
+  "n": 33,
+  "last_line": "She's gone by the weekend, and nobody's left to tell the judge he's improving.",
+  "recap": [
+   1867.57,
+   1874.82
+  ]
+ },
+ {
+  "start": 1923.45,
+  "end": 1992.41,
+  "cut": "card",
+  "n": 34,
+  "last_line": "Ethan please I loved you no you loved my life she loved me when I didn't have one",
+  "recap": [
+   1914.07,
+   1923.45
+  ]
+ },
+ {
+  "start": 1992.41,
+  "end": 2062.46,
+  "cut": "card",
+  "n": 35,
+  "last_line": "Let somebody hold yours for once.",
+  "recap": [
+   1976.88,
+   1986.87
+  ]
+ },
+ {
+  "start": 2062.46,
+  "end": 2132.75,
+  "cut": "card",
+  "n": 36,
+  "last_line": "Yes, yes.",
+  "recap": [
+   2053.8,
+   2062.46
+  ]
+ },
+ {
+  "start": 2132.75,
+  "end": 2183.387,
+  "cut": "end",
+  "n": 37,
+  "last_line": "I gave it to the one man who knew what it cost.",
+  "recap": [
+   2119.34,
+   2125.17
+  ]
+ }
+]

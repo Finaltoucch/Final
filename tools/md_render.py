@@ -33,17 +33,31 @@ def fx(t):
   return t
 def ts(t):
   cs=int(round(t*100));return f"{cs//360000}:{cs//6000%60:02d}:{cs//100%60:02d}.{cs%100:02d}"
+CAPS=[(r'\bi\b','I'),(r"\bi'",  "I'"),(r'\bmr\.','Mr.'),(r'\bmrs\.','Mrs.'),(r'\bms\.','Ms.'),(r'\bdr\.','Dr.'),(r'\bthank thank\b','thank, thank,')]
+def tidy(t):
+  t=fx(t)
+  for p,v in CAPS:t=re.sub(p,v,t)
+  return t[:1].upper()+t[1:]
 ev=[];off=0.0
 for kind,a,b in segs:
   ws=[w for w in W if w[1]>=a-0.05 and w[2]<=b+0.05]
-  chunk=[]
-  def flush():
-    if chunk:ev.append((chunk[0][1]-a+off,min(chunk[-1][2]-a+off+0.25,b-a+off),fx(' '.join(w[0] for w in chunk))))
+  # sentences: split at end punctuation or a pause
+  sents=[];cur=[]
   for i,w in enumerate(ws):
-    if chunk and (len(' '.join(x[0] for x in chunk+[w]))>30 or w[1]-chunk[-1][2]>0.6):flush();chunk=[]
-    chunk.append(w)
-    if re.search(r'[.?!,]$',w[0]) and len(' '.join(x[0] for x in chunk))>14:flush();chunk=[]
-  flush();off+=b-a
+    cur.append(w);nx=ws[i+1] if i+1<len(ws) else None
+    if (re.search(r'[.?!—]["\']?$',w[0]) and not re.match(r'^(Mr|Mrs|Ms|Dr)\.$',w[0])) or not nx or nx[1]-w[2]>0.6:sents.append(cur);cur=[]
+  for s in sents:
+    txt=' '.join(w[0] for w in s);k=max(1,-(-len(txt)//32))
+    per=len(txt)/k;chunks=[[]];acc=0
+    for w in s:                        # balanced chunks, never a lone trailing word
+      if chunks[-1] and acc+len(w[0])>per*len(chunks)+4 and len(chunks)<k:chunks.append([])
+      chunks[-1].append(w);acc+=len(w[0])+1
+    if len(chunks)>1 and len(chunks[-1])==1:chunks[-2]+=chunks.pop()
+    for j,c in enumerate(chunks):
+      t=' '.join(w[0] for w in c);t=tidy(t) if j==0 else fx(t)
+      for p,v in CAPS:t=re.sub(p,v,t)
+      ev.append((c[0][1]-a+off,min(c[-1][2]-a+off+0.25,b-a+off),t))
+  off+=b-a
 ev=[(s,min(e,ev[i+1][0]) if i+1<len(ev) else e,t) for i,(s,e,t) in enumerate(ev)]
 ass=f"""[Script Info]
 ScriptType: v4.00+
@@ -69,7 +83,7 @@ dt.append(f"drawtext=fontfile={CIN}:textfile={tf('title','THE MAID WHO STAYED')}
 dt.append(f"drawtext=fontfile={CIN}:textfile={tf('epn',f'EPISODE {N}')}:fontsize=82:fontcolor=0xF2D88F:x=(w-tw)/2:y=370:alpha='{alpha(t0,t0+3.2)}':shadowcolor=black@0.8:shadowx=3:shadowy=3")
 endtxt='THE END' if LAST else 'TO BE CONTINUED...'
 ce=1.8;cs=TOT-ce
-dt.append(f"drawtext=fontfile={CIN}:textfile={tf('end',endtxt)}:fontsize=72:fontcolor=0xF2D88F:x=(w-tw)/2:y=(h-th)/2-120:alpha='{alpha(cs,TOT+1,0.3,0.01)}':shadowcolor=black@0.9:shadowx=3:shadowy=3")
+dt.append(f"drawtext=fontfile={CIN}:textfile={tf('end',endtxt)}:fontsize=72:fontcolor=0xF2D88F:x=(w-tw)/2:y=400:alpha='{alpha(cs,TOT+1,0.3,0.01)}':shadowcolor=black@0.9:shadowx=3:shadowy=3")
 # filter graph
 fc=[];ins=[]
 for i,(kind,a,b) in enumerate(segs):
