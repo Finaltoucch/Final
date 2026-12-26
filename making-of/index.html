@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Maid Who Stayed: making-of blueprint</title>
+<meta name="claude:search" content="A production blueprint and making-of video plan for an AI-generated 36-minute drama film. It lays out the chapter-by-chapter video script, the cast and location image galleries, the story beat sheet, the generation and camera rules, the sound design, the pipeline, the mistakes fixed with before-and-after frames, and the YouTube packaging. It reads like a film studio's production bible with a poster-style header.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c111d);--panel:light-dark(#f3f5f9,#151c2d);--ink:light-dark(#141821,#e9ecf3);--mute:light-dark(#4b5466,#a8b0c2);--line:light-dark(#dde2ea,#273149);--navy:#14213d;--red:light-dark(#b4102a,#ff5a6e);--gold:#d8b25a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Cinzel,Georgia,serif;line-height:1.08;margin:0 0 .4em}
+h2{font-size:clamp(26px,3.4vw,40px)}h3{font-size:20px;margin:1.4em 0 .4em}
+p{max-width:72ch}a{color:var(--red)}img{display:block;max-width:100%}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.kicker{color:var(--red);font-weight:700;margin:0 0 6px}
+.hero{background:var(--navy);color:#f4f1ea;padding:40px 0 48px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:36px;align-items:center}
+.hero h1{font-size:clamp(34px,4.6vw,54px);color:#fff}
+.hero p{color:#d7dbe6}.hero img{border-radius:6px;box-shadow:0 20px 50px #0008}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.figs div{border-top:2px solid var(--gold);padding-top:8px}
+.figs b{display:block;font:700 34px/1 Cinzel,serif;color:#fff}.figs span{color:#c9cfdc;font-size:14px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;padding:8px 20px;max-width:1240px;margin:0 auto}
+nav a{flex:none;padding:10px 12px;color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;border-radius:6px}
+nav a:hover,nav a:focus-visible{background:var(--panel);outline:2px solid var(--red)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.card{background:var(--panel);border-radius:8px;overflow:hidden}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card div{padding:8px 10px 10px;font-size:14px}.card b{display:block;font-size:15px}
+.note{color:var(--mute);font-size:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.chapter{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,300px);gap:18px;padding:18px 0;border-bottom:1px solid var(--line)}
+.chapter .t{font:700 22px Cinzel,serif;color:var(--red)}
+.chapter h3{margin:0 0 6px}.chapter .vo{margin:0;font-size:16px}
+.chapter .show{font-size:14px;color:var(--mute)}.chapter img{border-radius:6px;margin-bottom:6px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:700;background:var(--panel)}
+.beats{display:grid;gap:6px}
+.beat{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center}
+.beat .bar{background:var(--panel);border-radius:5px;position:relative;padding:8px 12px;font-size:15px}
+.beat .bar i{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--red) 18%,transparent);border-radius:5px}
+.beat .bar span{position:relative}.beat time{font-weight:700;color:var(--red)}
+.flow{display:flex;flex-wrap:wrap;gap:8px;counter-reset:s}
+.flow div{flex:1 1 150px;background:var(--panel);border-radius:8px;padding:12px;border-top:3px solid var(--navy);font-size:15px}
+.flow div::before{counter-increment:s;content:counter(s);display:block;font:700 22px Cinzel,serif;color:var(--red)}
+.ba{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ba figure{margin:0}.ba figcaption{font-size:14px;color:var(--mute);margin-top:4px}
+.ba img{border-radius:6px}
+ul.rules{padding-left:1.1em}ul.rules li{margin:.3em 0}
+button{font:600 15px "Source Sans 3",sans-serif;padding:11px 16px;min-height:44px;border-radius:6px;border:0;background:var(--red);color:#fff;cursor:pointer}
+button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.pack{background:var(--panel);border-radius:8px;padding:18px}
+.pack pre{white-space:pre-wrap;font:15px/1.5 "Source Sans 3",sans-serif;margin:8px 0 0}
+footer{background:var(--navy);color:#d7dbe6;padding:32px 0}
+@media(max-width:860px){.hero .wrap,.two{grid-template-columns:minmax(0,1fr)}.chapter{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;font-weight:700;white-space:normal}.stack td:empty{display:none}.ba{grid-template-columns:minmax(0,1fr)}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="hero">
+ <div class="wrap">
+  <div>
+   <p class="kicker" style="color:var(--gold)">Making-of blueprint · Kharune Studios</p>
+   <h1>How we made a 36-minute AI movie that reached 50,000 views</h1>
+   <p>Everything behind <i>The Maid Who Stayed</i>, arranged for a detailed YouTube making-of video: the script for that video, every character and location we generated, the storyline, the generation and camera rules, the sound, the pipeline, the mistakes we caught, and how we packaged it for YouTube.</p>
+   <div class="figs">
+    <div><b>50K</b><span>YouTube views</span></div>
+    <div><b>36:23</b><span>runtime, hook plus 9 parts</span></div>
+    <div><b>435</b><span>generated shots in the final cut</span></div>
+    <div><b>226</b><span>dialogue lines, word for word from the screenplay</span></div>
+    <div><b>23</b><span>character sheets</span></div>
+    <div><b>25</b><span>location designs</span></div>
+   </div>
+  </div>
+  <img src="img/thumb_final_text.jpg" alt="Final poster: Grace in her maid uniform, Ethan behind her, Vanessa in red on the other side of a lightning split, gold title The Maid Who Stayed">
+ </div>
+</header>
+
+<nav><div class="scroll">
+ <a href="#video">Making-of script</a><a href="#story">Story</a><a href="#cast">Cast</a><a href="#locations">Locations</a><a href="#rules">Generation rules</a><a href="#camera">Camera rules</a><a href="#pipeline">Pipeline</a><a href="#sound">Voices and music</a><a href="#mistakes">Mistakes fixed</a><a href="#launch">Hook, trailer and launch</a><a href="#broll">B-roll list</a>
+</div></nav>
+
+<main>
+<section id="video"><div class="wrap">
+ <p class="kicker">Part 1</p>
+ <h2>The making-of video, chapter by chapter</h2>
+ <p>About 15 minutes. Each chapter has a voiceover you can read as written, and what to show on screen. The timestamps double as YouTube chapters.</p>
+ <p><button id="copyScript">Copy the full voiceover script</button> <span id="copied" class="note" role="status"></span></p>
+ <div id="chapters"></div>
+ <h3>Packaging for the making-of video</h3>
+ <div class="pack">
+  <b>Title options</b>
+  <pre>How I Made a 36-Minute AI Movie That Got 50,000 Views (Full Breakdown)
+I Made a Full Drama Movie With AI — Here's Every Step
+No Camera, No Actors: How My AI Movie Hit 50K Views</pre>
+  <b style="display:block;margin-top:12px">Thumbnail idea</b>
+  <pre>Left: the final poster. Right: you pointing at it, surprised. Big text: "NO CAMERA. 50K VIEWS." Small arrow to the poster.</pre>
+ </div>
+</div></section>
+
+<section id="story"><div class="wrap">
+ <p class="kicker">Part 2</p>
+ <h2>The storyline and the formula behind it</h2>
+ <p>We studied a viral maid-and-CEO drama scene by scene, kept its proven formula, and wrote a fresh American story on top of it: a humble maid stays with a young CEO after a poisoned collapse leaves him in a wheelchair, while his fiancée and his own brother try to take everything.</p>
+ <div class="two">
+  <div>
+   <h3>The six roles every story needs</h3>
+   <table class="stack"><thead><tr><th>Role</th><th>In this movie</th></tr></thead><tbody id="roles"></tbody></table>
+  </div>
+  <div>
+   <h3>Rules that made it land</h3>
+   <ul class="rules" id="storyRules"></ul>
+  </div>
+ </div>
+ <h3>Beat sheet, timed to the final cut</h3>
+ <div class="beats" id="beats"></div>
+</div></section>
+
+<section id="cast"><div class="wrap">
+ <p class="kicker">Part 3</p>
+ <h2>The cast: 23 character sheets</h2>
+ <p>Every character was generated with Nano Banana Pro as an original face, with one sheet per costume so wardrobe stays locked scene to scene. Recurring characters were always edited from an approved still, never re-described from text.</p>
+ <div class="grid" id="castGrid"></div>
+ <h3>The "real face" references</h3>
+ <p>Faces drift over hundreds of generations. For the thumbnail and late shots we stopped using the original sheets and grabbed clean frames of each lead from the finished film itself.</p>
+ <div class="grid" id="refGrid"></div>
+</div></section>
+
+<section id="locations"><div class="wrap">
+ <p class="kicker">Part 4</p>
+ <h2>The world: 25 locations</h2>
+ <p>Each set was designed once, empty, then reused as the background reference for every shot in it, so the mansion, hospital and tower stay the same building all film long.</p>
+ <div class="grid" id="locGrid"></div>
+</div></section>
+
+<section id="rules"><div class="wrap">
+ <p class="kicker">Part 5</p>
+ <h2>Generation rules</h2>
+ <div class="two">
+  <div><h3>The standing rules</h3><ul class="rules" id="standing"></ul></div>
+  <div>
+   <h3>How every frame prompt is written</h3><ul class="rules" id="promptRules"></ul>
+   <h3>How every dialogue prompt is written</h3><ul class="rules" id="dlgRules"></ul>
+  </div>
+ </div>
+</div></section>
+
+<section id="camera"><div class="wrap">
+ <p class="kicker">Part 6</p>
+ <h2>Camera rules: shot recipes</h2>
+ <p>No real camera exists, so every angle is written into the prompt. These recipes are what made AI footage read like a film.</p>
+ <div class="grid" id="shotGrid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))"></div>
+</div></section>
+
+<section id="pipeline"><div class="wrap">
+ <p class="kicker">Part 7</p>
+ <h2>The pipeline, from script to finished film</h2>
+ <div class="flow" id="flow"></div>
+ <h3>Tools and models</h3>
+ <div class="scroll"><table><thead><tr><th class="name">Job</th><th>Tool</th><th>Notes</th></tr></thead><tbody id="models"></tbody></table></div>
+ <h3>Quality checks before anything was shown</h3>
+ <ul class="rules" id="qa"></ul>
+</div></section>
+
+<section id="sound"><div class="wrap">
+ <p class="kicker">Part 8</p>
+ <h2>Voices and music</h2>
+ <div class="two">
+  <div>
+   <h3>One locked voice per character</h3>
+   <table class="stack"><thead><tr><th>Character</th><th>Voice</th><th>Handling</th></tr></thead><tbody id="voices"></tbody></table>
+  </div>
+  <div>
+   <h3>An original score, no licensed music</h3>
+   <p>Every note was synthesized by our own script, so there is no copyright claim risk. Eight moods carry the whole film:</p>
+   <div class="beats" id="cues"></div>
+   <p class="note">Sound effects: risers, impacts, stingers, braams and a whoosh on every title card. The music ducks about 12 dB under dialogue, and the final mix is normalized to −14 LUFS for YouTube.</p>
+  </div>
+ </div>
+</div></section>
+
+<section id="mistakes"><div class="wrap">
+ <p class="kicker">Part 9</p>
+ <h2>Mistakes we caught and fixed</h2>
+ <p>Showing these is the most honest part of the making-of: viewers love seeing what went wrong.</p>
+ <div class="two">
+  <div><h3>People walking in from the sky</h3><div class="ba">
+   <figure><img src="img/fix_door_before.jpg" alt="Before: the cast enters through glass doors that open onto the skyline"><figcaption>Before: glass doors opening onto the skyline</figcaption></figure>
+   <figure><img src="img/fix_door_after.jpg" alt="After: the cast enters through wooden doors from an interior corridor"><figcaption>After: wooden doors from a corridor</figcaption></figure></div></div>
+  <div><h3>A hand that belonged to nobody</h3><div class="ba">
+   <figure><img src="img/fix_hand_before.jpg" alt="Before: a disembodied hand holds Ethan's arm"><figcaption>Before: a stray hand on Ethan's arm</figcaption></figure>
+   <figure><img src="img/fix_hand_after.jpg" alt="After: Ethan walks with no hand on his arm"><figcaption>After: frame edited, shot regenerated</figcaption></figure></div></div>
+ </div>
+ <h3>The full mistake log, in short</h3>
+ <div class="scroll"><table><thead><tr><th class="name">Problem</th><th>Fix</th><th>Rule it created</th></tr></thead><tbody id="mlog"></tbody></table></div>
+</div></section>
+
+<section id="launch"><div class="wrap">
+ <p class="kicker">Part 10</p>
+ <h2>Hook, trailer, thumbnail and launch</h2>
+ <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(220px,1fr))" id="hook"></div>
+ <h3>How the thumbnail evolved</h3>
+ <div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(260px,1fr))" id="thumbs"></div>
+ <h3>Launch strategy</h3>
+ <ul class="rules" id="launchList"></ul>
+</div></section>
+
+<section id="broll"><div class="wrap">
+ <p class="kicker">Part 11</p>
+ <h2>B-roll to record for the making-of</h2>
+ <p>Screen recordings and clips to capture before editing the making-of video.</p>
+ <ul class="rules" id="brollList"></ul>
+ <h3>Where everything lives</h3>
+ <p class="note">Repository <code>finaltoucch/final</code>: <code>the-maid-who-stayed-movie-screenplay.md</code> (script), <code>image-library.md</code> (every image and job ID), <code>part1–9-shotlist-and-jobs.md</code> (every shot), <code>STUDIO-PLAYBOOK.md</code> and <code>STORY-BLUEPRINT.md</code> (rules and formula), <code>lessons-learned.md</code> (mistakes), <code>voices-and-sound.md</code>, <code>youtube-upload-kit.md</code>, and <code>tools/</code> (build, score and trailer scripts).</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">The Maid Who Stayed · Kharune Studios · made with Higgsfield (Nano Banana Pro, Kling 3.0, Seedance 2.5, Voice Change), Claude Code, ffmpeg, Whisper and HyperFrames.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+
+const chapters=[
+ ["0:00","Cold open","This movie is 36 minutes long. It has 50,000 views on YouTube. And not a single second of it was filmed. No camera, no actors, no set. Every face, every room and every line of dialogue was generated. In this video I'll show you exactly how, step by step: the story, the characters, the rules, the mistakes, and the launch.","The hook: the toast, the fall, Grace calling the ambulance.","img/f_call.jpg"],
+ ["0:45","The idea: steal the formula, not the story","I didn't start with a blank page. I took a viral drama about a maid and a rich CEO and broke it down scene by scene: how it opens, when the crisis hits, when the villain shows up, how it ends. Then I kept that skeleton and wrote a completely new story on top of it, set in America, with a twist: the collapse isn't an accident. He was poisoned.","The six roles table and the beat sheet from Part 2.","img/f_gate.jpg"],
+ ["2:00","Writing the screenplay","The screenplay came first, and it's final before a single image is made. A 30-second hook, then nine parts. Every line is written out, because later the rule is: what the characters say on screen must match this script word for word. The structure is six roles: the humble hero, the kind powerful lead, the cruel rival in red, the hidden villain inside the family, the wise ally, and the family at home that raises the stakes.","Scroll the screenplay file; show the beat sheet bars.","img/f_ots_coffee.jpg"],
+ ["3:30","Casting people who don't exist","Every character is an original face. One early version of the family lawyer came out looking like a famous actor, so we threw it away and rebuilt him from scratch. Now every prompt says: must not resemble any real actor. Each character gets one sheet per costume, so Grace's uniform, her yellow sundress and her wedding dress always match. And each one gets a locked voice.","The cast gallery; Harold v2; the real-face reference frames.","img/char_27bbdbf4.jpg"],
+ ["5:00","Building the world","Next, 25 locations: the mansion gate, the kitchen, the storage room he gets moved into, the hospital, the boardroom. Each one is designed empty first, then used as the background reference for every shot in that room. That's how the house stays the same house for 36 minutes.","The locations gallery.","img/loc_56b61589.jpg"],
+ ["6:00","Shooting without a camera","Every shot starts as a still frame: who is in it, where they stand, what they wear, what they hold. I check that frame before animating it, because fixing a picture is cheap and fixing a video is not. Then Kling turns the frame into a clip with lip-synced dialogue. For the big action moments, the collapse and the gurney rush, I used Seedance 2.5, with a cheap draft first and the full-quality version only once it looked right.","Frame-then-clip comparison; the pipeline steps.","img/f_fall.jpg"],
+ ["7:30","The camera rules","These rules made it feel like a film. Every conversation is over the shoulder: the speaker sharp, the listener's back soft in the foreground. Nobody ever looks into the camera. People enter through real doors. A collapse is shown in slight slow motion with the glass shattering. Emergencies run at full speed. And every prompt names what must not appear: no duplicates, no logos, no extra hands.","The shot recipe cards from Part 6.","img/f_ots_vanessa.jpg"],
+ ["9:00","Voices and dialogue","Kling's built-in voices change from shot to shot, so every clip goes through Voice Change with that character's locked voice. Then every single take is transcribed and compared with the script. Voice change sometimes swaps small words: 'stroke' became 'strobe' once. When that happens, we keep the original take. Shouts and screams always keep the original, because voice change flattens them.","The voice table; a before/after transcript.","img/f_fight.jpg"],
+ ["10:15","The music: zero copyright risk","There is no licensed music anywhere in this film. The score is generated by a script: piano for hope, strings for sadness, heartbeat and drones for tension, fast strings and drums for panic. It ducks under every line of dialogue automatically and the whole mix is set to YouTube's loudness standard.","The eight score moods.","img/f_rain.jpg"],
+ ["11:15","The mistakes I almost shipped","Here's what went wrong. Guests at the party had the lead's face. A lawyer looked like a celebrity. A necklace showed up painted on someone's back. People walked into a boardroom through glass doors that opened onto the sky. And in one shot, a hand that belonged to nobody was holding his arm. Every one of these got caught and fixed, and every fix became a rule.","The before/after pairs and the mistake log.","img/fix_door_before.jpg"],
+ ["12:30","Editing 435 shots","Each part is assembled from an edit list: which clip, where to trim, how loud. A script builds the video, lays the score under it and checks the length frame by frame. Then the hook goes first: the real climax, not a trailer. The toast, the fall, the call for help, the ER. Then the title, and 'A few weeks earlier.'","Edit list file; timeline of the hook.","img/f_gurney.jpg"],
+ ["13:30","Thumbnail, title and launch","The thumbnail went through three versions: a cartoonish one, a realistic one, and the final one with faces taken from the film itself. The title promises the story in one line: everyone left him, only the maid stayed. My audience peaks in the evening, so the best slot is Friday afternoon, a few hours before that peak. Chapters in the description, and a pinned comment that asks viewers what they would have done.","Thumbnail evolution; the Studio analytics heatmap.","img/thumb_final_notext.jpg"],
+ ["14:30","Results and what's next","Fifty thousand views. And on my channel, 99.5 percent of watch time comes from people who aren't subscribed, so the story and the thumbnail did the work. The next movie is 50 minutes long and the emotional structure is even stronger. Subscribe so you see it first, and tell me in the comments: what story should I make next?","Final poster; the trailer.","img/f_proposal.jpg"]
+];
+$('chapters').innerHTML=chapters.map(c=>`<div class="chapter"><div class="t">${c[0]}</div><div><h3>${esc(c[1])}</h3><p class="vo">${esc(c[2])}</p></div><div class="show"><img src="${c[4]}" alt=""><b>Show:</b> ${esc(c[3])}</div></div>`).join('');
+$('copyScript').addEventListener('click',async()=>{const t=chapters.map(c=>`${c[0]} ${c[1]}\n${c[2]}\n[Show: ${c[3]}]`).join('\n\n');try{await navigator.clipboard.writeText(t);$('copied').textContent='Copied.'}catch(e){$('copied').textContent='Copy was blocked; select the text above instead.'}});
+
+const roles=[["Humble hero","Grace, the new maid: studies physical therapy at night, supports her mother and her brother Sam, whose inhaler costs $340"],["Kind powerful lead","Ethan Caldwell, 34, CEO of a freight company, kind to the staff"],["Cruel rival","Vanessa Pierce, his fiancée, always in red, bullies Grace and leaves when he can't walk"],["Hidden villain","Bradley, his brother: gambling debts, swaps Ethan's pills"],["Wise ally","Mrs. Hayes, the strict housekeeper turned friend, and Harold, the honest lawyer"],["Heart at home","Mama Ruth ('be careful with your heart') and Sam"]];
+$('roles').innerHTML=roles.map(r=>`<tr><td><b>${r[0]}</b></td><td>${esc(r[1])}</td></tr>`).join('');
+$('storyRules').innerHTML=li(["Open with the real climax, not a trailer, and reuse those shots in the film.","Plant every payoff early: her therapy studies at 5 minutes pay off as his rehab.","Keep money stakes concrete: a $340 inhaler, half pay.","Make the rival's cruelty public and petty, so her fall feels earned.","Give the hero one quotable speech: 'You're allowed to be angry… You fight!'","Hit rock bottom at about 55–60%: framed, fired, walking out in the rain.","The villain falls in public, in the boardroom, never offscreen.","Earn the romance slowly; no early kiss.","Short scenes of 10–40 seconds, time cards between jumps, no narrator.","End on a question to the viewer."]);
+const beats=[["0:00","Hook: toast, collapse, the call, the ER rush, title",2],["0:34","Arrival: prayer at the gate, humiliated by the rival",8],["3:00","Small kindnesses: the coffee, 'It's refreshing'",14],["4:00","Bullying: 'Clean it again. Harder.'",18],["6:30","The threat: the rival overhears the inhaler debt",22],["6:54","The engagement party: poisoned collapse; she calls anyway",29],["10:53","Everyone leaves: 'I didn't sign up to push a wheelchair'",37],["13:00","'You fight!' speech",42],["15:59","Falling: the poison discovered, the confession",52],["20:35","Framed: planted bracelet, fired in the rain",62],["25:38","The rescue: the recording, 'I'm not going anywhere'",73],["29:14","'I heard you': rehab and first steps",81],["30:50","The boardroom: he walks in; arrests",88],["33:27","Proposal, wedding, closing question cards",100]];
+$('beats').innerHTML=beats.map(b=>`<div class="beat"><time>${b[0]}</time><div class="bar"><i style="width:${b[2]}%"></i><span>${esc(b[1])}</span></div></div>`).join('');
+
+const assets=[{"kind": "char", "name": "GRACE_UNIFORM — maid uniform (main look)", "img": "img/char_27bbdbf4.jpg"}, {"kind": "char", "name": "GRACE_DRESS — yellow sundress (day 1)", "img": "img/char_152a6fd3.jpg"}, {"kind": "char", "name": "GRACE_PAJAMAS — night / ER", "img": "img/char_d78e965c.jpg"}, {"kind": "char", "name": "GRACE_BLUE — boardroom", "img": "img/char_1f059989.jpg"}, {"kind": "char", "name": "GRACE_GREEN — proposal dinner", "img": "img/char_8acbb01c.jpg"}, {"kind": "char", "name": "GRACE_BRIDE — wedding", "img": "img/char_29fb2456.jpg"}, {"kind": "char", "name": "ETHAN_SUIT — navy suit (main look)", "img": "img/char_63eb90a2.jpg"}, {"kind": "char", "name": "ETHAN_TUX — party + wedding", "img": "img/char_b680952e.jpg"}, {"kind": "char", "name": "ETHAN_HOSPITAL — patient gown", "img": "img/char_078f29c9.jpg"}, {"kind": "char", "name": "ETHAN_WHEELCHAIR — T-shirt", "img": "img/char_ada7e801.jpg"}, {"kind": "char", "name": "VANESSA_GOWN — red party gown", "img": "img/char_6977815a.jpg"}, {"kind": "char", "name": "VANESSA_ROBE — silk robe", "img": "img/char_8cf325d1.jpg"}, {"kind": "char", "name": "BRADLEY", "img": "img/char_8f021d31.jpg"}, {"kind": "char", "name": "MRS_HAYES", "img": "img/char_a06cf4f3.jpg"}, {"kind": "char", "name": "HAROLD (v2, original face: heavy-set, grey mustache, tortoiseshell glasses, navy pinstripe + burgundy bow tie)", "img": "img/char_7d7b513f.jpg"}, {"kind": "char", "name": "MAMA_RUTH", "img": "img/char_78b978ae.jpg"}, {"kind": "char", "name": "SAM", "img": "img/char_7f4a3e65.jpg"}, {"kind": "char", "name": "DENISE", "img": "img/char_01a5dd9b.jpg"}, {"kind": "char", "name": "DR_PATEL", "img": "img/char_69a576f5.jpg"}, {"kind": "char", "name": "GUARD", "img": "img/char_0f150821.jpg"}, {"kind": "char", "name": "OFFICER_REYES", "img": "img/char_ac5e0c43.jpg"}, {"kind": "char", "name": "DETECTIVE (v2, original face)", "img": "img/char_9d7a04cc.jpg"}, {"kind": "char", "name": "BOARD_CHAIR", "img": "img/char_7cee2784.jpg"}, {"kind": "loc", "name": "GATE", "img": "img/loc_9fe5ac10.jpg"}, {"kind": "loc", "name": "DRIVEWAY", "img": "img/loc_7dd3b00d.jpg"}, {"kind": "loc", "name": "LIVING_ROOM (staircase, piano)", "img": "img/loc_56b61589.jpg"}, {"kind": "loc", "name": "FOYER", "img": "img/loc_8527312d.jpg"}, {"kind": "loc", "name": "HALLWAY", "img": "img/loc_87e665f3.jpg"}, {"kind": "loc", "name": "PANTRY (medicine cabinet)", "img": "img/loc_333c21b0.jpg"}, {"kind": "loc", "name": "KITCHEN", "img": "img/loc_33b494b1.jpg"}, {"kind": "loc", "name": "DINING", "img": "img/loc_94ec26ed.jpg"}, {"kind": "loc", "name": "MASTER_BEDROOM", "img": "img/loc_b5f8e290.jpg"}, {"kind": "loc", "name": "GUEST_ROOM (storage room)", "img": "img/loc_c753fb3d.jpg"}, {"kind": "loc", "name": "STUDY", "img": "img/loc_ef3a4860.jpg"}, {"kind": "loc", "name": "LAUNDRY", "img": "img/loc_ffad441f.jpg"}, {"kind": "loc", "name": "POOL + POOL HOUSE (night)", "img": "img/loc_df2f0520.jpg"}, {"kind": "loc", "name": "GARDEN_PARTY (night)", "img": "img/loc_7be55d14.jpg"}, {"kind": "loc", "name": "PORCH (candles)", "img": "img/loc_d5ec9247.jpg"}, {"kind": "loc", "name": "HOSPITAL_CORRIDOR", "img": "img/loc_c786f50d.jpg"}, {"kind": "loc", "name": "ER", "img": "img/loc_f326efcf.jpg"}, {"kind": "loc", "name": "HOSPITAL_ROOM", "img": "img/loc_46491f74.jpg"}, {"kind": "loc", "name": "WAITING_ROOM", "img": "img/loc_a8a54c4a.jpg"}, {"kind": "loc", "name": "APARTMENT", "img": "img/loc_547cc763.jpg"}, {"kind": "loc", "name": "LOBBY (Caldwell Freight)", "img": "img/loc_aee1309a.jpg"}, {"kind": "loc", "name": "BOARDROOM", "img": "img/loc_1c0c5f16.jpg"}, {"kind": "loc", "name": "REHAB_GYM", "img": "img/loc_9ed50070.jpg"}, {"kind": "loc", "name": "REHAB_GARDEN", "img": "img/loc_a2f7124a.jpg"}, {"kind": "loc", "name": "CAR (Denise's Honda, inside)", "img": "img/loc_1327d542.jpg"}];
+const castNote={"BRADLEY":"Retired: this first Bradley looked too much like Ethan. The film uses a blond Bradley (see the real-face references below).","HAROLD (v2, original face: heavy-set, grey mustache, tortoiseshell glasses, navy pinstripe + burgundy bow tie)":"Version 2: the first Harold resembled a famous actor and was rebuilt."};
+const nice=n=>n.replace(/_/g,' ').replace(/\s+—\s+/,': ').toLowerCase().replace(/(^|[\s(])\w/g,m=>m.toUpperCase());
+const card=(a,title,sub)=>`<div class="card"><img src="${a}" alt="${esc(title)}" loading="lazy"><div><b>${esc(title)}</b>${sub?esc(sub):''}</div></div>`;
+$('castGrid').innerHTML=assets.filter(a=>a.kind=='char').map(a=>card(a.img,nice(a.name.split(' (')[0]),castNote[a.name]||'')).join('');
+$('refGrid').innerHTML=[["img/ref_grace.jpg","Grace","from Part 3"],["img/ref_ethan.jpg","Ethan","from Part 3"],["img/ref_vanessa.jpg","Vanessa","from Part 5"],["img/ref_bradley.jpg","Bradley (blond)","from Part 3"]].map(r=>card(r[0],r[1],r[2])).join('');
+$('locGrid').innerHTML=assets.filter(a=>a.kind=='loc').map(a=>card(a.img,nice(a.name),'')).join('');
+
+$('standing').innerHTML=li(["No licensed music, songs or ambience. Only our own generated score.","Original faces only: no character may resemble a real actor or celebrity.","Two-person dialogue is over the shoulder, in both directions.","Nobody looks into the camera.","Natural human voices, never narrator presets; shouts keep the raw take.","Every spoken line matches the screenplay word for word.","Strict continuity: wardrobe, props, hair, seating, day or night, wheelchair or standing.","No jewelry visible from behind on over-the-shoulder backs.","No lookalikes: each lead has a unique look; no extra shares a lead's face.","The hook is the real story, reused in the film, not a patched trailer.","No 'PART' cards or black gaps in the final cut.","People enter through real doors, never glass doors onto the sky.","Check everything before anyone sees it."]);
+$('promptRules').innerHTML=li(["Describe every person fully: ethnicity, age, hair colour and style, beard, wardrobe.","State the physical state (standing, wheelchair, bed) and carry props shot to shot.","Spell out what must not appear: duplicates, logos, smoke, extra hands, empty wheelchairs.","Name exact hair shades and the shades to avoid.","Describe a prop's shape, not the object it was made from.","Feed the latest approved frame as the reference so faces and clothes don't drift."]);
+$('dlgRules').innerHTML=li(["Write lines plainly: no '...' pauses and no CAPS inside a line.","Spell out fragile contractions ('I have filed').","Fill the clip with silent action, or the model ad-libs extra words.","Add: only the person facing the camera speaks; each word is said exactly once."]);
+
+const shots=[["img/f_ots_coffee.jpg","Over-the-shoulder dialogue","Speaker sharp in medium close-up, three-quarter to the listener; listener's back of head and shoulder soft in the foreground. The reverse is generated from the matching frame."],["img/f_ots_vanessa.jpg","Eyeline, never the lens","Every line has a listener in frame; faces turn three-quarter, never frontal, so they don't drift into the camera."],["img/f_toast.jpg","Big event, built up","Warning signs before the crisis: the forced smile, the stammered toast."],["img/f_fall.jpg","The collapse","Wide shot, the body falls in slight slow motion with real weight, then a glass-shatter insert. Generated with Seedance 2.5."],["img/f_call.jpg","The call for help","The hero kneels beside him, phone to ear, reading out the address and the time; he stays in frame."],["img/f_gurney.jpg","Emergency at full speed","Side tracking shot at running pace, patient clearly on the gurney, doctor in profile."],["img/f_rain.jpg","Rock bottom","A lone wide shot in the rain with a cardboard box: the image viewers remember."],["img/f_anywhere.jpg","Emotional peak","Describe the emotion to the last frame: 'terrified, never smiling, to the very last frame.'"],["img/f_arrest.jpg","Group scenes","A seating chart in every prompt; list who acts and who does not."],["img/f_proposal.jpg","The payoff","Warm candlelight, over the shoulder from Grace, his face fully readable."]];
+$('shotGrid').innerHTML=shots.map(s=>card(s[0],s[1],' '+s[2])).join('');
+
+$('flow').innerHTML=["Screenplay locked, every line final","Character sheets and locations generated and checked","Start frame for every shot, checked for faces, props, doors and hands","Frame animated into a clip (Kling 3.0; Seedance 2.5 for action)","Voice Change with the character's locked voice","Every take transcribed and diffed against the script","Edit list: clip, trims, gain, captions","Build script assembles the part and lays the original score","Contact sheet and full transcript of the part","All parts joined, hook first, then YouTube packaging"].map(s=>`<div>${esc(s)}</div>`).join('');
+$('models').innerHTML=[["Character sheets, locations, frames, thumbnails","Nano Banana Pro (Higgsfield)","Image edits fix single details without regenerating"],["Dialogue shots","Kling 3.0 Pro","Good lip sync; ad-libs if the clip is longer than the line"],["Action shots: fall, ground scene, gurney","Seedance 2.5","Draft at 480p first, then finalize once at full price"],["Character voices","Higgsfield Voice Change","Run in batches of about 9; transcribe every result"],["Transcription and checks","Whisper","Medium model for checking, base for timestamps"],["Editing, score and mix","Our own scripts with ffmpeg","Frame-exact assembly, −14 LUFS"],["Trailer","HyperFrames","Animated title cards, bars and poster reveal"],["Planning and pipeline","Claude Code","Wrote prompts, built and checked every part"]].map(r=>`<tr><td class="name"><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+$('qa').innerHTML=li(["Every frame, before animating: identity, skin tone, hair, eyes, wardrobe, props, jewelry on backs, celebrity likeness, lookalikes in crowds, doors and windows, stray hands.","Every clip: frames at the start, middle and end; scene-cut detection; the last second of emotional shots.","Every line: raw and voice-changed takes transcribed and compared with the screenplay.","Every part: a contact sheet and a full transcript of the final mix.","The full film: blank-screen scan, no PART cards, hook order, every part boundary."]);
+
+$('voices').innerHTML=[["Grace","Naomi","Voice change; raw take when a word garbles"],["Ethan","Benji","Raw take for shouts"],["Vanessa","Celine","Voice change"],["Bradley","Reid","Voice change"],["Mrs. Hayes","Helena","Voice change"],["Mama Ruth","Opal","Voice change"],["Dr. Patel","Elena","Voice change"],["Harold","Cloned from his own on-camera take","Natural, not a narrator preset"]].map(v=>`<tr><td><b>${v[0]}</b></td><td>${esc(v[1])}</td><td>${esc(v[2])}</td></tr>`).join('');
+$('cues').innerHTML=[["Hope","soft piano arpeggios: arrivals"],["Elegant","piano waltz: the mansion, the party"],["Tender","piano and strings: Grace and Ethan"],["Suspense","plucked strings and drone: scheming"],["Tension","heartbeat and dissonance: discoveries"],["Dark","braams and heartbeat: threats, betrayal"],["Panic","fast strings and drums: collapse, ER"],["Sad","slow strings: hospital, grief"]].map((c,i)=>`<div class="beat"><time>${c[0]}</time><div class="bar"><i style="width:${30+i*9}%"></i><span>${esc(c[1])}</span></div></div>`).join('');
+
+$('mlog').innerHTML=[["Party guests had the lead's face","Re-shot in Seedance: 'he is the only man with dark hair and a beard'","Zoom into every crowd frame for lookalikes"],["The lawyer resembled a famous actor","New original face, all his shots remade","Describe ordinary features; 'must not resemble any real actor'"],["Necklace painted on a character's back","Image edit to remove it","No jewelry visible from behind"],["People entered through glass onto the sky","New frames with wooden doors and a corridor","Entrances through real doors in walls"],["A disembodied hand on Ethan's arm","Frame edited, shot regenerated","Check every hand in every frame"],["'Stroke' heard as 'strobe' after voice change","Kept the raw take","Transcribe every voice-changed take"],["Dramatic '...' in a line made the model repeat words","Lines written plainly","No '...' or CAPS inside dialogue"],["The model ad-libbed 'Hey' or 'You know' before lines","Trimmed the clip start","Read word timestamps of every take"],["A doctor talked straight into the lens","Re-shot as a side tracking shot in profile","Nobody looks into the camera"],["Empty wheelchair while he sat in another","Reframed","No spare wheelchairs; no empty beds in the same scene"],["Bradley looked like Ethan","Bradley recast as blond","Each lead gets a unique silhouette"],["A coffee cup reappeared after it shattered","Removed from later shots","Track props across the whole scene"]].map(r=>`<tr><td class="name"><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td></tr>`).join('');
+
+$('hook').innerHTML=[["img/f_toast.jpg","1. The toast"],["img/f_fall.jpg","2. The fall, slight slow motion"],["img/f_call.jpg","3. Grace calls the ambulance"],["img/f_gurney.jpg","4. The ER rush, then the title"]].map(h=>card(h[0],h[1],'')).join('');
+$('thumbs').innerHTML=[["img/thumb_v1_cartoon.jpg","Version 1","Strong idea, but the faces looked cartoonish"],["img/thumb_final_text.jpg","Final, with title","Real faces from the film, gold title, lightning split"],["img/thumb_final_notext.jpg","Final, no text (used)","The owner's choice for YouTube"]].map(t=>card(t[0],t[1],' '+t[2])).join('');
+$('launchList').innerHTML=li(["Title: 'Everyone Left the Paralyzed CEO… Only the Maid Stayed | Full Movie' — a contrast plus a promised payoff.","Chapters in the description, one per part, starting at 0:00.","Original-score film, so no copyright claims; the synthetic-content box set to Yes as YouTube requires.","Best upload slot for this channel: Friday about 3–4 PM (GMT+1), before the audience's 6–10 PM peak.","Pinned comment written as the creator, ending with a question to drive replies.","English captions uploaded, names corrected against the screenplay.","A 60-second trailer for Shorts and promotion, ending on the poster.","Result: 38,000 views in two weeks, now 50,000. On this channel, 99.5% of watch time comes from non-subscribers."]);
+
+$('brollList').innerHTML=li(["Screen recording: scrolling the screenplay, highlighting the six roles.","Screen recording: generating a character sheet in Higgsfield, then the finished cast grid.","A side-by-side: start frame next to the animated clip.","A voice change before and after on the same line.","The mistake pairs above, shown full screen with a 'record scratch' moment.","Timelapse of a part being built: the edit list, then the finished part playing.","The original score playing alone, then under dialogue.","YouTube Studio: the analytics heatmap and the 50K views counter.","The three thumbnail versions, revealed one after another.","End card: the trailer, then the poster."]);
+}
+</script>
+</body>
+</html>
