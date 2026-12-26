@@ -1,313 +1,1653 @@
-# The Maid Who Stayed: micro-drama series (Facebook Reels)
+# The Maid Who Stayed: micro-drama content sheet
 
-37 vertical episodes (1080×1920), cut from the full movie. Every episode after the first opens with a "PREVIOUSLY…" recap of the last cliffhanger, plays about 1 minute of story, and ends on "TO BE CONTINUED…" ("THE END" on Episode 37). Subtitles are burned in.
+37 vertical episodes (1080×1920, about 1 minute each), cut from the full movie. Every episode after the first opens with a "PREVIOUSLY…" recap and ends on "TO BE CONTINUED…" (Episode 37 ends on the film's own "THE END"). Subtitles are burned in, and every video carries the @kharunestudios watermark under the subtitles.
 
-## How the episodes were made
-- Built with `tools/md_analyze.py` (shots, title cards, faces), `tools/md_plan.py` (cliffhanger cut points; plan in `tools/md_episodes.json`) and `tools/md_render.py` (face-tracked vertical crop, recap, titles, burned subtitles aligned to the screenplay in `tools/md_words.json`, original sting from `tools/score.py`).
+Open the visual kit (video previews, covers and copy buttons) from `micro-kit/index.html`.
+
+## How it was made
+- `tools/md_analyze.py` finds shots, title cards and faces; `tools/md_plan.py` picks cliffhanger cut points (`tools/md_episodes.json`); `tools/md_render.py` renders the face-tracked vertical crop, recap, titles, time cards shown full-width on black, subtitles aligned to the screenplay (`tools/md_words.json`), the @kharunestudios watermark and the original sting from `tools/score.py`.
+- Covers: one scene per episode generated from the locked character images (references in `making-of/assets.json`), then lettered by `tools/md_cover_compose.py` (series title, gold episode number, episode name, @kharunestudios). Files: `micro-kit/covers/epNN.jpg`.
+- This sheet and the kit page are built by `tools/md_kit_build.py` from `tools/md_kit_titles.py`.
 
 ## Posting plan
-- **Cadence:** post 2–3 episodes a day at the same times, in order, so followers can binge. Pin Episode 1 to your page.
-- **Best times:** your audience is most active 6–10 PM (GMT+1). Post around 5 PM, 7 PM and 9 PM.
-- **Playlist:** add every episode to a Facebook Reels series or playlist called "The Maid Who Stayed".
-- **Comment trick:** after posting each new episode, comment "Episode N+1 is up 👉" with the link on the previous episode.
-- **Hashtags (same on every episode):** #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-- **Synthetic content:** if Facebook asks whether the video is AI-generated, answer honestly (it is). No #AIMovie hashtag.
+- **3 episodes a day, in order,** at 5:00, 7:00 and 9:00 PM WAT (GMT+1), starting Sunday, December 27, 2026: 13 days in all.
+- **Same episode on all three platforms in the same slot:** YouTube Shorts, TikTok and Facebook Reels.
+- **Series playlists:** a YouTube playlist, a TikTok playlist and a Facebook Reels series, each called "The Maid Who Stayed".
+- **Cover:** upload the episode's cover on TikTok and Facebook; on YouTube Shorts pick the cover frame in the app.
+- **Pinned comment** on every post; when the next episode is up, reply to it with "Episode N is up 👉".
+- **AI label on:** TikTok "AI-generated content", Facebook "AI info", YouTube "Altered or synthetic content" = Yes. No #AIMovie hashtag.
 
-## Captions (copy and paste)
+## Hashtags
+- YouTube Shorts: #Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+- TikTok: #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+- Facebook Reels: #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 
-**Episode 1** (59 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/ba17d050-cb9b-4ec3-a2f5-9603ce00ce39.mp4)
-```
-The Maid Who Stayed — Episode 1 💔
-"You Grace Miller?"
-Episode 2 next 👉
+## Episodes
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 2** (69 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b66886f9-3fd0-4f1b-95aa-09dead6fb1eb.mp4)
-```
-The Maid Who Stayed — Episode 2 💔
-"Who's Miss Pierce?"
-Episode 3 next 👉
+### Episode 1: The Collapse
+Day 1 · Sun, Dec 27 · 5:00 PM WAT · 59 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/846cd94c-a650-48b0-89de-ba1b73b74b27.mp4) · cover `micro-kit/covers/ep01.jpg`
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 3** (67 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/be59ebee-1767-4841-ae6b-08f5acedf341.mp4)
-```
-The Maid Who Stayed — Episode 3 💔
-"every single morning"
-Episode 4 next 👉
+A CEO collapses mid-toast and only the maid calls for help. Then we rewind to her first day at the mansion gate, where his fiancée nearly runs her over.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+**YouTube Shorts title**
 ```
-**Episode 4** (79 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/535f9eee-a44a-4d82-bab5-4c7f1bbae05d.mp4)
+The Collapse | The Maid Who Stayed Ep 1/37 #Shorts
 ```
-The Maid Who Stayed — Episode 4 💔
-"Did I ask for your opinion?"
-Episode 5 next 👉
+**YouTube description**
+```
+He collapsed at his own party… and only the maid called for help.
+A CEO collapses mid-toast and only the maid calls for help. Then we rewind to her first day at the mansion gate, where his fiancée nearly runs her over.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 5** (68 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d9e7efe9-9563-48a1-82c3-155518d44ebe.mp4)
-```
-The Maid Who Stayed — Episode 5 💔
-"With respect, sir, I need this job more than I need my pride."
-Episode 6 next 👉
+Would you have called 911 if his fiancée told you not to? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 6** (62 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/03387ea0-54ec-4da0-8136-2746e8cd6133.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 6 💔
-What happens next? 👀
-Episode 7 next 👉
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 1, the collapse, kharune studios
+```
+**TikTok caption**
+```
+Ep 1/37 💔 He collapsed at his own party… and only the maid called for help. Would you have called 911 if his fiancée told you not to? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 1 of 37 💔
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 7** (55 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/52ddbc82-607a-4642-a51d-cb78d08ce85b.mp4)
-```
-The Maid Who Stayed — Episode 7 💔
-"didn't see anything ma 'am I your little brother the inhaler $340 isn't it I hear everything in this house one word to Ethan and you'll never work in Nashville again understood good girl"
-Episode 8 next 👉
+A CEO collapses mid-toast and only the maid calls for help. Then we rewind to her first day at the mansion gate, where his fiancée nearly runs her over.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 8** (57 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8648ed4c-970c-428d-94d2-c321bb1023a9.mp4)
-```
-The Maid Who Stayed — Episode 8 💔
-"forget your blood pressure meds old man thanks Brad I"
-Episode 9 next 👉
+Would you have called 911 if his fiancée told you not to? 👇
+Episode 2 drops next 👉 follow so you don't miss it.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
-**Episode 9** (66 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/e0172e40-574c-4bab-b02b-0d1d582502af.mp4)
+**Pinned comment**
 ```
-The Maid Who Stayed — Episode 9 💔
+Would you have called 911 if his fiancée told you not to? 👇
+Episode 2 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 2: Rule Number Three
+Day 1 · Sun, Dec 27 · 7:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/2167007b-410a-417c-9c5e-42ad421ec88f.mp4) · cover `micro-kit/covers/ep02.jpg`
+
+Grace meets the guard and strict Mrs. Hayes, who gives her three rules. The last one: never, ever argue with Ms. Pierce.
+
+**YouTube Shorts title**
+```
+Rule Number Three | The Maid Who Stayed Ep 2/37 #Shorts
+```
+**YouTube description**
+```
+Three rules. The third one is a warning.
+Grace meets the guard and strict Mrs. Hayes, who gives her three rules. The last one: never, ever argue with Ms. Pierce.
+
+Who do you think Ms. Pierce is? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 2, rule number three, kharune studios
+```
+**TikTok caption**
+```
+Ep 2/37 💔 Three rules. The third one is a warning. Who do you think Ms. Pierce is? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 2 of 37 💔
+
+Grace meets the guard and strict Mrs. Hayes, who gives her three rules. The last one: never, ever argue with Ms. Pierce.
+
+Who do you think Ms. Pierce is? 👇
+Episode 3 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who do you think Ms. Pierce is? 👇
+Episode 3 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 3: The Kind Boss
+Day 1 · Sun, Dec 27 · 9:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/74baf0dc-66cd-434b-8e45-64d080b55698.mp4) · cover `micro-kit/covers/ep03.jpg`
+
+Grace meets the kind CEO, Ethan Caldwell, and notices something nobody else in the house ever did.
+
+**YouTube Shorts title**
+```
+The Kind Boss | The Maid Who Stayed Ep 3/37 #Shorts
+```
+**YouTube description**
+```
+The boss is kind… but she noticed what nobody else did.
+Grace meets the kind CEO, Ethan Caldwell, and notices something nobody else in the house ever did.
+
+What do you think she noticed? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 3, the kind boss, kharune studios
+```
+**TikTok caption**
+```
+Ep 3/37 💔 The boss is kind… but she noticed what nobody else did. What do you think she noticed? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 3 of 37 💔
+
+Grace meets the kind CEO, Ethan Caldwell, and notices something nobody else in the house ever did.
+
+What do you think she noticed? 👇
+Episode 4 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+What do you think she noticed? 👇
+Episode 4 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 4: It's Refreshing
+Day 2 · Mon, Dec 28 · 5:00 PM WAT · 79 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f306c7b9-a4f0-42d6-8502-e797fd0357f7.mp4) · cover `micro-kit/covers/ep04.jpg`
+
+Grace fixes Ethan's coffee and he loves her honesty. Then she overhears his brother's strange phone call, and the fiancée comes back to bully her.
+
+**YouTube Shorts title**
+```
+It's Refreshing | The Maid Who Stayed Ep 4/37 #Shorts
+```
+**YouTube description**
+```
+He liked her honesty. His fiancée didn't.
+Grace fixes Ethan's coffee and he loves her honesty. Then she overhears his brother's strange phone call, and the fiancée comes back to bully her.
+
+What was his brother talking about on that call? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 4, it's refreshing, kharune studios
+```
+**TikTok caption**
+```
+Ep 4/37 💔 He liked her honesty. His fiancée didn't. What was his brother talking about on that call? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 4 of 37 💔
+
+Grace fixes Ethan's coffee and he loves her honesty. Then she overhears his brother's strange phone call, and the fiancée comes back to bully her.
+
+What was his brother talking about on that call? 👇
+Episode 5 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+What was his brother talking about on that call? 👇
+Episode 5 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 5: Clean It Again
+Day 2 · Mon, Dec 28 · 7:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/534c5f0d-17c7-4535-a926-3de5f36b4bc7.mp4) · cover `micro-kit/covers/ep05.jpg`
+
+Vanessa humiliates Grace over a spotless table. Ethan sees it, but Grace refuses to complain: "I need this job more than I need my pride."
+
+**YouTube Shorts title**
+```
+Clean It Again | The Maid Who Stayed Ep 5/37 #Shorts
+```
+**YouTube description**
+```
+"Clean it again. Harder."
+Vanessa humiliates Grace over a spotless table. Ethan sees it, but Grace refuses to complain: "I need this job more than I need my pride."
+
+Would you swallow your pride for your family? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 5, clean it again, kharune studios
+```
+**TikTok caption**
+```
+Ep 5/37 💔 "Clean it again. Harder." Would you swallow your pride for your family? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 5 of 37 💔
+
+Vanessa humiliates Grace over a spotless table. Ethan sees it, but Grace refuses to complain: "I need this job more than I need my pride."
+
+Would you swallow your pride for your family? 👇
+Episode 6 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Would you swallow your pride for your family? 👇
+Episode 6 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 6: Her Secret Dream
+Day 2 · Mon, Dec 28 · 9:00 PM WAT · 62 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3cecd089-b719-4adb-8fb1-b4bcbf14f8b5.mp4) · cover `micro-kit/covers/ep06.jpg`
+
+Ethan finds Grace studying physical therapy at night, because her father had a stroke. At home, her little brother's inhaler now costs $340.
+
+**YouTube Shorts title**
+```
+Her Secret Dream | The Maid Who Stayed Ep 6/37 #Shorts
+```
+**YouTube description**
+```
+Her secret dream… and a $340 problem.
+Ethan finds Grace studying physical therapy at night, because her father had a stroke. At home, her little brother's inhaler now costs $340.
+
+Have you ever worked two jobs for your family? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 6, her secret dream, kharune studios
+```
+**TikTok caption**
+```
+Ep 6/37 💔 Her secret dream… and a $340 problem. Have you ever worked two jobs for your family? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 6 of 37 💔
+
+Ethan finds Grace studying physical therapy at night, because her father had a stroke. At home, her little brother's inhaler now costs $340.
+
+Have you ever worked two jobs for your family? 👇
+Episode 7 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Have you ever worked two jobs for your family? 👇
+Episode 7 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 7: Good Girl
+Day 3 · Tue, Dec 29 · 5:00 PM WAT · 55 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/05d36d88-982e-4041-9c4d-951c127ca2b3.mp4) · cover `micro-kit/covers/ep07.jpg`
+
+Vanessa overhears Grace's money trouble and threatens her: one word to Ethan and she'll never work in Nashville again.
+
+**YouTube Shorts title**
+```
+Good Girl | The Maid Who Stayed Ep 7/37 #Shorts
+```
+**YouTube description**
+```
+"One word to Ethan… Good girl."
+Vanessa overhears Grace's money trouble and threatens her: one word to Ethan and she'll never work in Nashville again.
+
+Should Grace tell Ethan? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 7, good girl, kharune studios
+```
+**TikTok caption**
+```
+Ep 7/37 💔 "One word to Ethan… Good girl." Should Grace tell Ethan? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 7 of 37 💔
+
+Vanessa overhears Grace's money trouble and threatens her: one word to Ethan and she'll never work in Nashville again.
+
+Should Grace tell Ethan? 👇
+Episode 8 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Should Grace tell Ethan? 👇
+Episode 8 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 8: The Toast
+Day 3 · Tue, Dec 29 · 7:00 PM WAT · 57 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/06f8c984-2c36-4419-a7db-e35ba4688b21.mp4) · cover `micro-kit/covers/ep08.jpg`
+
+The engagement party. His brother raises a glass: "Don't forget your blood pressure meds, old man."
+
+**YouTube Shorts title**
+```
+The Toast | The Maid Who Stayed Ep 8/37 #Shorts
+```
+**YouTube description**
+```
+Why did his brother mention the pills?
+The engagement party. His brother raises a glass: "Don't forget your blood pressure meds, old man."
+
+Do you trust Bradley? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 8, the toast, kharune studios
+```
+**TikTok caption**
+```
+Ep 8/37 💔 Why did his brother mention the pills? Do you trust Bradley? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 8 of 37 💔
+
+The engagement party. His brother raises a glass: "Don't forget your blood pressure meds, old man."
+
+Do you trust Bradley? 👇
+Episode 9 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Do you trust Bradley? 👇
+Episode 9 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 9: Don't Call 911
+Day 3 · Tue, Dec 29 · 9:00 PM WAT · 66 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/66521e8a-f87f-4484-b899-26d249ce82a6.mp4) · cover `micro-kit/covers/ep09.jpg`
+
+Ethan collapses. Vanessa says don't call 911 because the press is there. Grace calls anyway, and the doctor says the maid saved his life.
+
+**YouTube Shorts title**
+```
+Don't Call 911 | The Maid Who Stayed Ep 9/37 #Shorts
+```
+**YouTube description**
+```
 "Then the maid just saved his life."
-Episode 10 next 👉
+Ethan collapses. Vanessa says don't call 911 because the press is there. Grace calls anyway, and the doctor says the maid saved his life.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 10** (67 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/04631ac9-67e9-48fc-8eb5-332583c1225f.mp4)
-```
-The Maid Who Stayed — Episode 10 💔
-"But it will be months, maybe longer."
-Episode 11 next 👉
+What would you have done in Grace's place? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 11** (65 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/9681bcc8-4be2-4c88-b98d-885e5f13f35c.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 11 💔
-"I picked up."
-Episode 12 next 👉
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 9, don't call 911, kharune studios
+```
+**TikTok caption**
+```
+Ep 9/37 💔 "Then the maid just saved his life." What would you have done in Grace's place? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 9 of 37 💔
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 12** (56 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/93674e87-ec8d-4c38-b655-ff3c0ece337f.mp4)
-```
-The Maid Who Stayed — Episode 12 💔
-What happens next? 👀
-Episode 13 next 👉
+Ethan collapses. Vanessa says don't call 911 because the press is there. Grace calls anyway, and the doctor says the maid saved his life.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 13** (67 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/53d16284-74d7-448c-8a0b-a8f4f1816a22.mp4)
-```
-The Maid Who Stayed — Episode 13 💔
-"What is all this?"
-Episode 14 next 👉
+What would you have done in Grace's place? 👇
+Episode 10 drops next 👉 follow so you don't miss it.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
-**Episode 14** (64 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/6db014e3-e6ef-440d-9363-6a7fa45f45e1.mp4)
+**Pinned comment**
 ```
-The Maid Who Stayed — Episode 14 💔
-What happens next? 👀
-Episode 15 next 👉
+What would you have done in Grace's place? 👇
+Episode 10 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 15** (67 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/19d1ae0e-621b-4c97-86c2-c534253c6383.mp4)
-```
-The Maid Who Stayed — Episode 15 💔
-"Baby, I didn't ask about him."
-Episode 16 next 👉
+### Episode 10: Will I Walk Again?
+Day 4 · Wed, Dec 30 · 5:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c49abeff-d2c3-425b-ab40-f479cf69622c.mp4) · cover `micro-kit/covers/ep10.jpg`
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 16** (64 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/7e5426c7-a31c-4e8d-83e4-8bc2c47cc5a7.mp4)
-```
-The Maid Who Stayed — Episode 16 💔
-"400 grand by the end of the month, where he breaks my legs."
-Episode 17 next 👉
+Ethan wakes up: a stroke at 34. He can't move his legs, and the doctor can't promise he'll walk again.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+**YouTube Shorts title**
 ```
-**Episode 17** (61 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/ec50da2e-a3de-49a0-a326-804a34edd73e.mp4)
+Will I Walk Again? | The Maid Who Stayed Ep 10/37 #Shorts
 ```
-The Maid Who Stayed — Episode 17 💔
-"My brain isn't."
-Episode 18 next 👉
+**YouTube description**
+```
+"Doctor, tell me the truth. Will I walk again?"
+Ethan wakes up: a stroke at 34. He can't move his legs, and the doctor can't promise he'll walk again.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 18** (58 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c74cbbdf-15ab-4d54-8c2e-f621dcb44af7.mp4)
-```
-The Maid Who Stayed — Episode 18 💔
-"that was his mother Margaret mrs."
-Episode 19 next 👉
+How would you handle news like that? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 19** (73 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f75a156a-230d-42d2-9acb-b9c897755c21.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 19 💔
-"don't make a big deal out of it"
-Episode 20 next 👉
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 10, will i walk again?, kharune studios
+```
+**TikTok caption**
+```
+Ep 10/37 💔 "Doctor, tell me the truth. Will I walk again?" How would you handle news like that? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 10 of 37 💔
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 20** (75 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/f6a856bd-24f4-4adf-a0a7-f4f868297b2e.mp4)
-```
-The Maid Who Stayed — Episode 20 💔
-What happens next? 👀
-Episode 21 next 👉
+Ethan wakes up: a stroke at 34. He can't move his legs, and the doctor can't promise he'll walk again.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 21** (68 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/decb6b0c-f163-42d9-a5c1-05d28cff0909.mp4)
-```
-The Maid Who Stayed — Episode 21 💔
-"Gracie, are you sad?"
-Episode 22 next 👉
+How would you handle news like that? 👇
+Episode 11 drops next 👉 follow so you don't miss it.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
-**Episode 22** (63 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/6da97a09-e4ff-42b7-8303-8cfe317b53ac.mp4)
+**Pinned comment**
 ```
-The Maid Who Stayed — Episode 22 💔
-"Ma 'am, may I check your bag?"
-Episode 23 next 👉
+How would you handle news like that? 👇
+Episode 11 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 23** (66 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/6f267e4c-f011-47b5-a28c-92b9451d0d4d.mp4)
-```
-The Maid Who Stayed — Episode 23 💔
-What happens next? 👀
-Episode 24 next 👉
+### Episode 11: I Picked Up
+Day 4 · Wed, Dec 30 · 7:00 PM WAT · 65 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/dfbb824c-c47c-4e65-b74f-13275708a969.mp4) · cover `micro-kit/covers/ep11.jpg`
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+His fiancée: "I didn't sign up to push a wheelchair." Everyone stops answering his calls, except Grace.
+
+**YouTube Shorts title**
 ```
-**Episode 24** (70 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/22b36284-93d0-4049-b9eb-a1769935ab73.mp4)
+I Picked Up | The Maid Who Stayed Ep 11/37 #Shorts
 ```
-The Maid Who Stayed — Episode 24 💔
+**YouTube description**
+```
+"Now nobody picks up." "I picked up."
+His fiancée: "I didn't sign up to push a wheelchair." Everyone stops answering his calls, except Grace.
+
+Is Vanessa heartless, or just honest? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 11, i picked up, kharune studios
+```
+**TikTok caption**
+```
+Ep 11/37 💔 "Now nobody picks up." "I picked up." Is Vanessa heartless, or just honest? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 11 of 37 💔
+
+His fiancée: "I didn't sign up to push a wheelchair." Everyone stops answering his calls, except Grace.
+
+Is Vanessa heartless, or just honest? 👇
+Episode 12 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Is Vanessa heartless, or just honest? 👇
+Episode 12 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 12: The Storage Room
+Day 4 · Wed, Dec 30 · 9:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/60869866-8d54-43b1-ad0c-d69c29c856fd.mp4) · cover `micro-kit/covers/ep12.jpg`
+
+Ethan comes home from hospital to find he's been moved into the old storage room. Grace turns it into a home in one hour.
+
+**YouTube Shorts title**
+```
+The Storage Room | The Maid Who Stayed Ep 12/37 #Shorts
+```
+**YouTube description**
+```
+They moved the CEO into a storage room.
+Ethan comes home from hospital to find he's been moved into the old storage room. Grace turns it into a home in one hour.
+
+Who do you think made that decision? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 12, the storage room, kharune studios
+```
+**TikTok caption**
+```
+Ep 12/37 💔 They moved the CEO into a storage room. Who do you think made that decision? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 12 of 37 💔
+
+Ethan comes home from hospital to find he's been moved into the old storage room. Grace turns it into a home in one hour.
+
+Who do you think made that decision? 👇
+Episode 13 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who do you think made that decision? 👇
+Episode 13 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 13: I'm Running This House
+Day 5 · Thu, Dec 31 · 5:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/789a6aba-b7f8-49e3-8ad4-ba5dd2522a6c.mp4) · cover `micro-kit/covers/ep13.jpg`
+
+His brother becomes acting CEO with a $90 million sale. Vanessa fires the nurse and cuts Grace's pay in half.
+
+**YouTube Shorts title**
+```
+I'm Running This House | The Maid Who Stayed Ep 13/37 #Shorts
+```
+**YouTube description**
+```
+"I'm running this house now."
+His brother becomes acting CEO with a $90 million sale. Vanessa fires the nurse and cuts Grace's pay in half.
+
+What would you do if your pay was cut in half? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 13, i'm running this house, kharune studios
+```
+**TikTok caption**
+```
+Ep 13/37 💔 "I'm running this house now." What would you do if your pay was cut in half? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 13 of 37 💔
+
+His brother becomes acting CEO with a $90 million sale. Vanessa fires the nurse and cuts Grace's pay in half.
+
+What would you do if your pay was cut in half? 👇
+Episode 14 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+What would you do if your pay was cut in half? 👇
+Episode 14 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 14: You Fight!
+Day 5 · Thu, Dec 31 · 7:00 PM WAT · 64 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b1b34243-634c-4b59-9f7e-1c6df8c65a87.mp4) · cover `micro-kit/covers/ep14.jpg`
+
+Grace starts his therapy herself. He explodes at her, and she refuses to leave: "You're allowed to cry. You're not allowed to quit."
+
+**YouTube Shorts title**
+```
+You Fight! | The Maid Who Stayed Ep 14/37 #Shorts
+```
+**YouTube description**
+```
+"You're allowed to be angry. You fight!"
+Grace starts his therapy herself. He explodes at her, and she refuses to leave: "You're allowed to cry. You're not allowed to quit."
+
+Who was a Grace for you when you needed it? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 14, you fight!, kharune studios
+```
+**TikTok caption**
+```
+Ep 14/37 💔 "You're allowed to be angry. You fight!" Who was a Grace for you when you needed it? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 14 of 37 💔
+
+Grace starts his therapy herself. He explodes at her, and she refuses to leave: "You're allowed to cry. You're not allowed to quit."
+
+Who was a Grace for you when you needed it? 👇
+Episode 15 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who was a Grace for you when you needed it? 👇
+Episode 15 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 15: Be Careful With Your Heart
+Day 5 · Thu, Dec 31 · 9:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/cc64bae6-1d33-485a-a2f9-55eda836161b.mp4) · cover `micro-kit/covers/ep15.jpg`
+
+Grace's mother warns her: be careful with your heart. What if he wants more than help?
+
+**YouTube Shorts title**
+```
+Be Careful With Your Heart | The Maid Who Stayed Ep 15/37 #Shorts
+```
+**YouTube description**
+```
+"Grace Ann Miller. Be careful with your heart."
+Grace's mother warns her: be careful with your heart. What if he wants more than help?
+
+Is Grace falling for him? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 15, be careful with your heart, kharune studios
+```
+**TikTok caption**
+```
+Ep 15/37 💔 "Grace Ann Miller. Be careful with your heart." Is Grace falling for him? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 15 of 37 💔
+
+Grace's mother warns her: be careful with your heart. What if he wants more than help?
+
+Is Grace falling for him? 👇
+Episode 16 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Is Grace falling for him? 👇
+Episode 16 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 16: The Pills
+Day 6 · Fri, Jan 1 · 5:00 PM WAT · 64 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/9430abb0-bc7a-4f0c-8709-48886694c894.mp4) · cover `micro-kit/covers/ep16.jpg`
+
+Grace discovers his pills would raise his blood pressure: someone tried to kill him. And she confesses she's falling in love.
+
+**YouTube Shorts title**
+```
+The Pills | The Maid Who Stayed Ep 16/37 #Shorts
+```
+**YouTube description**
+```
+"Somebody in this house tried to kill you."
+Grace discovers his pills would raise his blood pressure: someone tried to kill him. And she confesses she's falling in love.
+
+Who do you think swapped the pills? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 16, the pills, kharune studios
+```
+**TikTok caption**
+```
+Ep 16/37 💔 "Somebody in this house tried to kill you." Who do you think swapped the pills? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 16 of 37 💔
+
+Grace discovers his pills would raise his blood pressure: someone tried to kill him. And she confesses she's falling in love.
+
+Who do you think swapped the pills? 👇
+Episode 17 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who do you think swapped the pills? 👇
+Episode 17 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 17: He Heard Everything
+Day 6 · Fri, Jan 1 · 7:00 PM WAT · 61 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/8229afc1-e015-4429-a8da-ac6060d97a45.mp4) · cover `micro-kit/covers/ep17.jpg`
+
+Vanessa and Bradley plan to declare him incompetent, sell for $90 million and send him to Memphis. But Ethan understood every word.
+
+**YouTube Shorts title**
+```
+He Heard Everything | The Maid Who Stayed Ep 17/37 #Shorts
+```
+**YouTube description**
+```
+"My mouth is slow. My brain isn't."
+Vanessa and Bradley plan to declare him incompetent, sell for $90 million and send him to Memphis. But Ethan understood every word.
+
+Did you see this twist coming? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 17, he heard everything, kharune studios
+```
+**TikTok caption**
+```
+Ep 17/37 💔 "My mouth is slow. My brain isn't." Did you see this twist coming? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 17 of 37 💔
+
+Vanessa and Bradley plan to declare him incompetent, sell for $90 million and send him to Memphis. But Ethan understood every word.
+
+Did you see this twist coming? 👇
+Episode 18 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Did you see this twist coming? 👇
+Episode 18 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 18: I'll Stand Watch
+Day 6 · Fri, Jan 1 · 9:00 PM WAT · 58 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/ce8f1983-4112-447f-ae77-28e9cf04e3e8.mp4) · cover `micro-kit/covers/ep18.jpg`
+
+Ethan has listened for six weeks. They call his lawyer, and strict Mrs. Hayes finally chooses a side.
+
+**YouTube Shorts title**
+```
+I'll Stand Watch | The Maid Who Stayed Ep 18/37 #Shorts
+```
+**YouTube description**
+```
+"Go make your call. I'll stand watch."
+Ethan has listened for six weeks. They call his lawyer, and strict Mrs. Hayes finally chooses a side.
+
+Do you trust Mrs. Hayes now? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 18, i'll stand watch, kharune studios
+```
+**TikTok caption**
+```
+Ep 18/37 💔 "Go make your call. I'll stand watch." Do you trust Mrs. Hayes now? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 18 of 37 💔
+
+Ethan has listened for six weeks. They call his lawyer, and strict Mrs. Hayes finally chooses a side.
+
+Do you trust Mrs. Hayes now? 👇
+Episode 19 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Do you trust Mrs. Hayes now? 👇
+Episode 19 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 19: One Step
+Day 7 · Sat, Jan 2 · 5:00 PM WAT · 73 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/e2f9fdf5-0f63-42d0-aadd-e9ec94eb3aff.mp4) · cover `micro-kit/covers/ep19.jpg`
+
+The plan: catch them on tape. In therapy, Grace asks for one step. Just one.
+
+**YouTube Shorts title**
+```
+One Step | The Maid Who Stayed Ep 19/37 #Shorts
+```
+**YouTube description**
+```
+"One step. That's all I'm asking."
+The plan: catch them on tape. In therapy, Grace asks for one step. Just one.
+
+Will he take that step? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 19, one step, kharune studios
+```
+**TikTok caption**
+```
+Ep 19/37 💔 "One step. That's all I'm asking." Will he take that step? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 19 of 37 💔
+
+The plan: catch them on tape. In therapy, Grace asks for one step. Just one.
+
+Will he take that step? 👇
+Episode 20 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Will he take that step? 👇
+Episode 20 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 20: Why Did You Stay?
+Day 7 · Sat, Jan 2 · 7:00 PM WAT · 75 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3b97549d-6611-4cdc-98df-7adc0e122549.mp4) · cover `micro-kit/covers/ep20.jpg`
+
+He asks why she stayed when everyone left. Her answer about her father breaks him. Then Vanessa walks in.
+
+**YouTube Shorts title**
+```
+Why Did You Stay? | The Maid Who Stayed Ep 20/37 #Shorts
+```
+**YouTube description**
+```
+"Well. Isn't this sweet."
+He asks why she stayed when everyone left. Her answer about her father breaks him. Then Vanessa walks in.
+
+What do you think Vanessa will do now? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 20, why did you stay?, kharune studios
+```
+**TikTok caption**
+```
+Ep 20/37 💔 "Well. Isn't this sweet." What do you think Vanessa will do now? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 20 of 37 💔
+
+He asks why she stayed when everyone left. Her answer about her father breaks him. Then Vanessa walks in.
+
+What do you think Vanessa will do now? 👇
+Episode 21 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+What do you think Vanessa will do now? 👇
+Episode 21 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 21: Would You Still Marry Me?
+Day 7 · Sat, Jan 2 · 9:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/434b2887-0e32-465e-914a-1c715523b330.mp4) · cover `micro-kit/covers/ep21.jpg`
+
+Vanessa mocks them. Ethan asks if she'd still marry him, and her look says he's already gone.
+
+**YouTube Shorts title**
+```
+Would You Still Marry Me? | The Maid Who Stayed Ep 21/37 #Shorts
+```
+**YouTube description**
+```
+"The only person who still sees me is the one I never noticed."
+Vanessa mocks them. Ethan asks if she'd still marry him, and her look says he's already gone.
+
+Should he still marry her? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 21, would you still marry me?, kharune studios
+```
+**TikTok caption**
+```
+Ep 21/37 💔 "The only person who still sees me is the one I never noticed." Should he still marry her? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 21 of 37 💔
+
+Vanessa mocks them. Ethan asks if she'd still marry him, and her look says he's already gone.
+
+Should he still marry her? 👇
+Episode 22 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Should he still marry her? 👇
+Episode 22 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 22: May I Check Your Bag?
+Day 8 · Sun, Jan 3 · 5:00 PM WAT · 63 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/162ca178-0246-4747-99f1-d4dfcf3eb387.mp4) · cover `micro-kit/covers/ep22.jpg`
+
+Vanessa calls the police on Grace: "Her brother's sick. Medicine is expensive. I think she got desperate."
+
+**YouTube Shorts title**
+```
+May I Check Your Bag? | The Maid Who Stayed Ep 22/37 #Shorts
+```
+**YouTube description**
+```
+"Ma'am, may I check your bag?"
+Vanessa calls the police on Grace: "Her brother's sick. Medicine is expensive. I think she got desperate."
+
+What do you think is in the bag? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 22, may i check your bag?, kharune studios
+```
+**TikTok caption**
+```
+Ep 22/37 💔 "Ma'am, may I check your bag?" What do you think is in the bag? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 22 of 37 💔
+
+Vanessa calls the police on Grace: "Her brother's sick. Medicine is expensive. I think she got desperate."
+
+What do you think is in the bag? 👇
+Episode 23 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+What do you think is in the bag? 👇
+Episode 23 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 23: The Bracelet
+Day 8 · Sun, Jan 3 · 7:00 PM WAT · 66 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/5e723980-9043-4826-a243-654fc41db377.mp4) · cover `micro-kit/covers/ep23.jpg`
+
+A diamond bracelet in Grace's bag. She's framed and fired, and Ethan's protest is dismissed as confusion.
+
+**YouTube Shorts title**
+```
+The Bracelet | The Maid Who Stayed Ep 23/37 #Shorts
+```
+**YouTube description**
+```
+"I know… exactly… what's real!"
+A diamond bracelet in Grace's bag. She's framed and fired, and Ethan's protest is dismissed as confusion.
+
+Who planted the bracelet? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 23, the bracelet, kharune studios
+```
+**TikTok caption**
+```
+Ep 23/37 💔 "I know… exactly… what's real!" Who planted the bracelet? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 23 of 37 💔
+
+A diamond bracelet in Grace's bag. She's framed and fired, and Ethan's protest is dismissed as confusion.
+
+Who planted the bracelet? 👇
+Episode 24 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who planted the bracelet? 👇
+Episode 24 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 24: Rock Bottom
+Day 8 · Sun, Jan 3 · 9:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/a2363c35-e8c4-4e62-a653-94b94b0ad3a4.mp4) · cover `micro-kit/covers/ep24.jpg`
+
+No agency in Nashville will hire Grace. Then her little brother can't breathe.
+
+**YouTube Shorts title**
+```
+Rock Bottom | The Maid Who Stayed Ep 24/37 #Shorts
+```
+**YouTube description**
+```
 "Where is your inhaler?"
-Episode 25 next 👉
+No agency in Nashville will hire Grace. Then her little brother can't breathe.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 25** (68 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/76e47d35-52f5-417c-b521-b07365ac75fe.mp4)
-```
-The Maid Who Stayed — Episode 25 💔
-"Your mother told me where to find you."
-Episode 26 next 👉
+Have you ever hit rock bottom like this? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 26** (70 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/eff532af-0041-4ad4-bd00-4853e8060e7e.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 26 💔
-"By Monday, Atlas wires the money."
-Episode 27 next 👉
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 24, rock bottom, kharune studios
+```
+**TikTok caption**
+```
+Ep 24/37 💔 "Where is your inhaler?" Have you ever hit rock bottom like this? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 24 of 37 💔
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 27** (61 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/c08307fc-f665-48b8-b52e-1e79c731e8f8.mp4)
-```
-The Maid Who Stayed — Episode 27 💔
-"If he'd taken the whole bottle at the party like I planned, we wouldn't need any of this."
-Episode 28 next 👉
+No agency in Nashville will hire Grace. Then her little brother can't breathe.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 28** (57 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/61be9ee3-c3d7-4962-892a-e994c310f66d.mp4)
-```
-The Maid Who Stayed — Episode 28 💔
-"Harold's 10 minutes out."
-Episode 29 next 👉
+Have you ever hit rock bottom like this? 👇
+Episode 25 drops next 👉 follow so you don't miss it.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
-**Episode 29** (69 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/974f6e92-da5f-4bc2-999d-0f52860d9dc1.mp4)
+**Pinned comment**
 ```
-The Maid Who Stayed — Episode 29 💔
-"my name is Ethan Caldwell and I am NOT going anywhere"
-Episode 30 next 👉
+Have you ever hit rock bottom like this? 👇
+Episode 25 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+### Episode 25: The Proof
+Day 9 · Mon, Jan 4 · 5:00 PM WAT · 68 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/83d0584e-8f8e-42a4-b2b4-2924c9f1422e.mp4) · cover `micro-kit/covers/ep25.jpg`
+
+Grace saves her brother in the ER, and Mrs. Hayes arrives with something she secretly picked up.
+
+**YouTube Shorts title**
 ```
-**Episode 30** (70 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/506b2cb1-5921-47dd-bf3b-d5255d4c0a90.mp4)
+The Proof | The Maid Who Stayed Ep 25/37 #Shorts
 ```
-The Maid Who Stayed — Episode 30 💔
+**YouTube description**
+```
+"I picked it up when nobody was looking."
+Grace saves her brother in the ER, and Mrs. Hayes arrives with something she secretly picked up.
+
+What do you think Mrs. Hayes found? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 25, the proof, kharune studios
+```
+**TikTok caption**
+```
+Ep 25/37 💔 "I picked it up when nobody was looking." What do you think Mrs. Hayes found? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 25 of 37 💔
+
+Grace saves her brother in the ER, and Mrs. Hayes arrives with something she secretly picked up.
+
+What do you think Mrs. Hayes found? 👇
+Episode 26 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+What do you think Mrs. Hayes found? 👇
+Episode 26 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 26: Under the Tongue
+Day 9 · Mon, Jan 4 · 7:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/47dd0399-91cb-4dab-b1ab-d59be4dd7e37.mp4) · cover `micro-kit/covers/ep26.jpg`
+
+Alone with them and the pills, Ethan pretends to take his medicine. His transfer is set for Thursday at 7 a.m.
+
+**YouTube Shorts title**
+```
+Under the Tongue | The Maid Who Stayed Ep 26/37 #Shorts
+```
+**YouTube description**
+```
+"Hold the pills under the tongue. Count to ten."
+Alone with them and the pills, Ethan pretends to take his medicine. His transfer is set for Thursday at 7 a.m.
+
+Will they get him out in time? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 26, under the tongue, kharune studios
+```
+**TikTok caption**
+```
+Ep 26/37 💔 "Hold the pills under the tongue. Count to ten." Will they get him out in time? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 26 of 37 💔
+
+Alone with them and the pills, Ethan pretends to take his medicine. His transfer is set for Thursday at 7 a.m.
+
+Will they get him out in time? 👇
+Episode 27 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Will they get him out in time? 👇
+Episode 27 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 27: The Recording
+Day 9 · Mon, Jan 4 · 9:00 PM WAT · 61 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/90039001-16d5-4df1-8c66-2bc5ae4963de.mp4) · cover `micro-kit/covers/ep27.jpg`
+
+The lawyer plays the recording: the bracelet, the police, the poison. All planned.
+
+**YouTube Shorts title**
+```
+The Recording | The Maid Who Stayed Ep 27/37 #Shorts
+```
+**YouTube description**
+```
+"If he'd taken the whole bottle like I planned…"
+The lawyer plays the recording: the bracelet, the police, the poison. All planned.
+
+Did you expect the brother? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 27, the recording, kharune studios
+```
+**TikTok caption**
+```
+Ep 27/37 💔 "If he'd taken the whole bottle like I planned…" Did you expect the brother? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 27 of 37 💔
+
+The lawyer plays the recording: the bracelet, the police, the poison. All planned.
+
+Did you expect the brother? 👇
+Episode 28 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Did you expect the brother? 👇
+Episode 28 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 28: Race Against the Van
+Day 10 · Tue, Jan 5 · 5:00 PM WAT · 57 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1f251771-7dab-4263-8fda-ab372030b1d1.mp4) · cover `micro-kit/covers/ep28.jpg`
+
+The judge can't sign before 6 a.m. The van leaves at 7. Every minute counts.
+
+**YouTube Shorts title**
+```
+Race Against the Van | The Maid Who Stayed Ep 28/37 #Shorts
+```
+**YouTube description**
+```
+"That van isn't waiting 10 minutes."
+The judge can't sign before 6 a.m. The van leaves at 7. Every minute counts.
+
+Will they make it? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 28, race against the van, kharune studios
+```
+**TikTok caption**
+```
+Ep 28/37 💔 "That van isn't waiting 10 minutes." Will they make it? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 28 of 37 💔
+
+The judge can't sign before 6 a.m. The van leaves at 7. Every minute counts.
+
+Will they make it? 👇
+Episode 29 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Will they make it? 👇
+Episode 29 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 29: He Stood Up
+Day 10 · Tue, Jan 5 · 7:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/570786d5-65ce-4daa-aa21-10cde5dd2691.mp4) · cover `micro-kit/covers/ep29.jpg`
+
+Grace bursts in. Vanessa sneers, "He can't even stand up!" Then Ethan stands.
+
+**YouTube Shorts title**
+```
+He Stood Up | The Maid Who Stayed Ep 29/37 #Shorts
+```
+**YouTube description**
+```
+"My name is Ethan Caldwell. And I am not going anywhere."
+Grace bursts in. Vanessa sneers, "He can't even stand up!" Then Ethan stands.
+
+Did this scene give you chills? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 29, he stood up, kharune studios
+```
+**TikTok caption**
+```
+Ep 29/37 💔 "My name is Ethan Caldwell. And I am not going anywhere." Did this scene give you chills? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 29 of 37 💔
+
+Grace bursts in. Vanessa sneers, "He can't even stand up!" Then Ethan stands.
+
+Did this scene give you chills? 👇
+Episode 30 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Did this scene give you chills? 👇
+Episode 30 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 30: I Owe You an Apology
+Day 10 · Tue, Jan 5 · 9:00 PM WAT · 70 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b694f0d7-6048-4fb9-92a4-71af6f50cc5d.mp4) · cover `micro-kit/covers/ep30.jpg`
+
+The protective order is served, and the bracelet recording goes to the police.
+
+**YouTube Shorts title**
+```
+I Owe You an Apology | The Maid Who Stayed Ep 30/37 #Shorts
+```
+**YouTube description**
+```
 "I owe you an apology."
-Episode 31 next 👉
+The protective order is served, and the bracelet recording goes to the police.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+Who owes Grace the biggest apology? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 31** (69 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/1220b05e-261e-4d30-83c1-c74079427c0d.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 31 💔
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 30, i owe you an apology, kharune studios
+```
+**TikTok caption**
+```
+Ep 30/37 💔 "I owe you an apology." Who owes Grace the biggest apology? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 30 of 37 💔
+
+The protective order is served, and the bracelet recording goes to the police.
+
+Who owes Grace the biggest apology? 👇
+Episode 31 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who owes Grace the biggest apology? 👇
+Episode 31 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 31: Twelve Steps
+Day 11 · Wed, Jan 6 · 5:00 PM WAT · 69 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3a2358f4-d544-4d09-b8bb-d6b75f5c4b7e.mp4) · cover `micro-kit/covers/ep31.jpg`
+
+In rehab he walks 12 steps without noticing, and reveals he heard her confession that night.
+
+**YouTube Shorts title**
+```
+Twelve Steps | The Maid Who Stayed Ep 31/37 #Shorts
+```
+**YouTube description**
+```
 "Did you mean it?"
-Episode 32 next 👉
+In rehab he walks 12 steps without noticing, and reveals he heard her confession that night.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 32** (67 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/588f0b32-a838-465b-9e02-ca40e6ca6695.mp4)
-```
-The Maid Who Stayed — Episode 32 💔
-What happens next? 👀
-Episode 33 next 👉
+Did she mean it? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 33** (56 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/78681761-defb-4c24-914b-e4cc3c883572.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 33 💔
-"She's gone by the weekend, and nobody's left to tell the judge he's improving."
-Episode 34 next 👉
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 31, twelve steps, kharune studios
+```
+**TikTok caption**
+```
+Ep 31/37 💔 "Did you mean it?" Did she mean it? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 31 of 37 💔
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 34** (78 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3a5c3618-90b9-4aa6-9dee-fd8c9a6bee07.mp4)
-```
-The Maid Who Stayed — Episode 34 💔
-"Ethan please I loved you no you loved my life she loved me when I didn't have one"
-Episode 35 next 👉
+In rehab he walks 12 steps without noticing, and reveals he heard her confession that night.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+Did she mean it? 👇
+Episode 32 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
-**Episode 35** (80 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/b62ee37e-afd7-43ee-86b8-c4cae6e25e31.mp4)
+**Pinned comment**
 ```
-The Maid Who Stayed — Episode 35 💔
+Did she mean it? 👇
+Episode 32 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 32: Except You
+Day 11 · Wed, Jan 6 · 7:00 PM WAT · 67 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/24952723-48d0-4529-b3d2-248272c340d5.mp4) · cover `micro-kit/covers/ep32.jpg`
+
+She won't be the other woman, so he ends the engagement officially, then walks into the tower.
+
+**YouTube Shorts title**
+```
+Except You | The Maid Who Stayed Ep 32/37 #Shorts
+```
+**YouTube description**
+```
+"I already lost everything I was afraid to lose. Except you."
+She won't be the other woman, so he ends the engagement officially, then walks into the tower.
+
+Best line of the series so far? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 32, except you, kharune studios
+```
+**TikTok caption**
+```
+Ep 32/37 💔 "I already lost everything I was afraid to lose. Except you." Best line of the series so far? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 32 of 37 💔
+
+She won't be the other woman, so he ends the engagement officially, then walks into the tower.
+
+Best line of the series so far? 👇
+Episode 33 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Best line of the series so far? 👇
+Episode 33 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 33: My Chair
+Day 11 · Wed, Jan 6 · 9:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/d3c0baea-d107-4e5d-b585-299edb1572b6.mp4) · cover `micro-kit/covers/ep33.jpg`
+
+The boardroom. "I believe you're in my chair." Then he plays the recording.
+
+**YouTube Shorts title**
+```
+My Chair | The Maid Who Stayed Ep 33/37 #Shorts
+```
+**YouTube description**
+```
+"I believe you're in my chair."
+The boardroom. "I believe you're in my chair." Then he plays the recording.
+
+Bradley's face… 😳 What would you say to him? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 33, my chair, kharune studios
+```
+**TikTok caption**
+```
+Ep 33/37 💔 "I believe you're in my chair." Bradley's face… 😳 What would you say to him? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 33 of 37 💔
+
+The boardroom. "I believe you're in my chair." Then he plays the recording.
+
+Bradley's face… 😳 What would you say to him? 👇
+Episode 34 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Bradley's face… 😳 What would you say to him? 👇
+Episode 34 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 34: Under Arrest
+Day 12 · Thu, Jan 7 · 5:00 PM WAT · 78 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/0d817b6f-dee2-4798-8d8c-0a6a77ddfdf9.mp4) · cover `micro-kit/covers/ep34.jpg`
+
+The vote, then the arrests. "She loved me when I didn't have one."
+
+**YouTube Shorts title**
+```
+Under Arrest | The Maid Who Stayed Ep 34/37 #Shorts
+```
+**YouTube description**
+```
+"You loved my life. She loved me."
+The vote, then the arrests. "She loved me when I didn't have one."
+
+Did they get what they deserved? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 34, under arrest, kharune studios
+```
+**TikTok caption**
+```
+Ep 34/37 💔 "You loved my life. She loved me." Did they get what they deserved? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 34 of 37 💔
+
+The vote, then the arrests. "She loved me when I didn't have one."
+
+Did they get what they deserved? 👇
+Episode 35 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Did they get what they deserved? 👇
+Episode 35 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 35: You Knew?
+Day 12 · Thu, Jan 7 · 7:00 PM WAT · 80 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/3fadbe58-e0de-458a-a6b8-7d3bb5d2d9d2.mp4) · cover `micro-kit/covers/ep35.jpg`
+
+Grace passes her license, and someone quietly paid her brother's hospital bills.
+
+**YouTube Shorts title**
+```
+You Knew? | The Maid Who Stayed Ep 35/37 #Shorts
+```
+**YouTube description**
+```
 "Let somebody hold yours for once."
-Episode 36 next 👉
+Grace passes her license, and someone quietly paid her brother's hospital bills.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
-```
-**Episode 36** (79 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/65daf6ca-42bc-41a9-be0d-c869305d9f74.mp4)
-```
-The Maid Who Stayed — Episode 36 💔
-What happens next? 👀
-Episode 37 next 👉
+Who do you think paid the bill? 👇
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 ```
-**Episode 37** (56 s) · [download](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/fb8de7e5-8fa4-4823-9a1d-5846a4684b0a.mp4)
+**YouTube tags**
 ```
-The Maid Who Stayed — Episode 37 💔
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 35, you knew?, kharune studios
+```
+**TikTok caption**
+```
+Ep 35/37 💔 "Let somebody hold yours for once." Who do you think paid the bill? #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 35 of 37 💔
+
+Grace passes her license, and someone quietly paid her brother's hospital bills.
+
+Who do you think paid the bill? 👇
+Episode 36 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who do you think paid the bill? 👇
+Episode 36 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 36: Marry Her
+Day 12 · Thu, Jan 7 · 9:00 PM WAT · 79 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/0dc55c06-7c0e-4f34-9528-eff54f5465db.mp4) · cover `micro-kit/covers/ep36.jpg`
+
+His late mother's note and ring: "Marry her." Then the proposal.
+
+**YouTube Shorts title**
+```
+Marry Her | The Maid Who Stayed Ep 36/37 #Shorts
+```
+**YouTube description**
+```
+"Grace Miller, will you stay for good?"
+His late mother's note and ring: "Marry her." Then the proposal.
+
+Did you cry? Be honest 😭
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 36, marry her, kharune studios
+```
+**TikTok caption**
+```
+Ep 36/37 💔 "Grace Miller, will you stay for good?" Did you cry? Be honest 😭 #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 36 of 37 💔
+
+His late mother's note and ring: "Marry her." Then the proposal.
+
+Did you cry? Be honest 😭
+Episode 37 drops next 👉 follow so you don't miss it.
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Did you cry? Be honest 😭 👇
+Episode 37 drops next. Follow Kharune Studios so you don't miss it 🔥
+```
+
+### Episode 37: The Maid Who Stayed
+Day 13 · Fri, Jan 8 · 5:00 PM WAT · 56 s · [video](https://d2ol7oe51mr4n9.cloudfront.net/user_38yEef9WJwcxPX1OrTnJynSTZhY/55742ba4-ef71-45b0-83a5-8c58d7c1555f.mp4) · cover `micro-kit/covers/ep37.jpg`
+
+The wedding, and the last words of the story.
+
+**YouTube Shorts title**
+```
+The Maid Who Stayed | The Maid Who Stayed Ep 37/37 #Shorts
+```
+**YouTube description**
+```
 "I gave it to the one man who knew what it cost."
-The end. Who stayed for you? Tell me in the comments 💛
+The wedding, and the last words of the story.
 
-#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #CEO #Reels #Drama
+Who stayed for you? Tag them 💛
+Watch every episode in order in the playlist "The Maid Who Stayed". New episodes every day at 5, 7 and 9 PM.
+
+#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
+```
+**YouTube tags**
+```
+the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode 37, the maid who stayed, kharune studios
+```
+**TikTok caption**
+```
+Ep 37/37 💔 "I gave it to the one man who knew what it cost." Who stayed for you? Tag them 💛 #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+```
+**Facebook Reels caption**
+```
+The Maid Who Stayed · Episode 37 of 37 💔
+
+The wedding, and the last words of the story.
+
+Who stayed for you? Tag them 💛
+That's the final episode. Thank you for watching all 37 💛
+
+#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**Pinned comment**
+```
+Who stayed for you? Tag them 💛
+Thank you for watching all 37 episodes. Follow Kharune Studios for the next series 🔥
 ```

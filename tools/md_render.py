@@ -7,7 +7,16 @@ os.makedirs(OUT,exist_ok=True)
 E=json.load(open(EPS));ep=E[N-1];LAST=N==len(E)
 sh=json.load(open(f'{D}/shots.json'));cuts=sh['cuts']+[sh['duration']];faces=json.load(open(f'{D}/faces.json'))
 W=json.load(open(f'{D}/words.json'))
+# glue transcript fragments ("ma" + "'am", "in" + "-nailer", "a" + ".m.") into one word; drop stray dashes
+_m=[]
+for w in W:
+  if w[0]=='-':continue
+  if _m and w[0][:1] in "'-." and len(w[0])>1 and _m[-1][0][-1:].isalnum():_m[-1]=[_m[-1][0]+w[0],_m[-1][1],w[2]]+list(_m[-1][3:])
+  else:_m.append(list(w))
+W=_m
 CW,SW=608,1920
+import os
+CARDS=json.load(open(f'{D}/cards_ext.json')) if os.path.exists(f'{D}/cards_ext.json') else []
 def xfor(fx):return 656 if fx is None else int(max(0,min(SW-CW,fx-CW/2)))
 def crop_expr(a,b):
   # piecewise crop x in segment time for source span [a,b]
@@ -27,7 +36,7 @@ if 'recap' in ep:segs.append(('recap',ep['recap'][0],ep['recap'][1]))
 segs.append(('story',ep['start'],ep['end']))
 TOT=sum(b-a for _,a,b in segs);RL=segs[0][2]-segs[0][1] if segs[0][0]=='recap' else 0.0
 # subtitles (ASS), re-timed into episode time
-FIX=[(r'Belmede|Bellmeade|Bel Meade','Belle Meade'),(r'Isomonic|Ischemonic','Ischemic'),(r'\bPiers\b','Pierce'),(r'in-nailer|inhailer','inhaler'),(r'started at 942','started at 9:42'),(r'Cauldwell|Coldwell','Caldwell'),(r'Grace and Miller','Grace Ann Miller'),(r'\bPlaya\b','Play it')]
+FIX=[(r"(\w) ([-'.]\w)",r'\1\2'),(r'— - ','— '),(r'Belmede|Bellmeade|Bel Meade','Belle Meade'),(r'Isomonic|Ischemonic','Ischemic'),(r'\bPiers\b','Pierce'),(r'in-nailer|inhailer','inhaler'),(r'started at 942','started at 9:42'),(r'Cauldwell|Coldwell','Caldwell'),(r'Grace and Miller','Grace Ann Miller'),(r'\bPlaya\b','Play it')]
 def fx(t):
   for p,v in FIX:t=re.sub(p,v,t)
   return t
@@ -72,10 +81,12 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """+''.join(f"Dialogue: 0,{ts(s)},{ts(e)},Sub,,0,0,0,,{t}\n" for s,e,t in ev if e-s>0.15)
 open(f'{OUT}/ep{N:02d}.ass','w').write(ass)
 # text cards
-def tf(name,s):p=f'{OUT}/{name}.txt';open(p,'w').write(s);return p
+def tf(name,s):p=f'{OUT}/ep{N:02d}_{name}.txt';open(p,'w').write(s);return p
 CIN='/root/.fonts/Cinzel_700Bold.ttf'
 def alpha(a,b,fi=0.35,fo=0.35):return f"if(lt(t,{a}),0,if(lt(t,{a+fi}),(t-{a})/{fi},if(lt(t,{b-fo}),1,if(lt(t,{b}),({b}-t)/{fo},0))))"
 dt=[]
+# channel watermark, like the Kharune Studios shorts: white handle centred under the subtitles
+WM="drawtext=fontfile=/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf:text='@kharunestudios':fontsize=54:fontcolor=white@0.85:x=(w-tw)/2:y=1435:shadowcolor=black@0.55:shadowx=2:shadowy=2"
 if RL:
   dt.append(f"drawtext=fontfile={CIN}:textfile={tf('prev','PREVIOUSLY...')}:fontsize=64:fontcolor=0xF2D88F:x=(w-tw)/2:y=330:alpha='{alpha(0.1,RL-0.05)}':shadowcolor=black@0.7:shadowx=3:shadowy=3")
 t0=RL+0.2
@@ -89,12 +100,23 @@ fc=[];ins=[]
 for i,(kind,a,b) in enumerate(segs):
   ins+=['-ss',f'{a:.3f}','-t',f'{b-a:.3f}','-i',SRC]
   grade=',eq=saturation=0.55:brightness=-0.03,vignette=PI/4' if kind=='recap' else ''
-  fc.append(f"[{i}:v]crop={CW}:1080:x='{crop_expr(a,b)}':y=0,scale=1080:1920:flags=lanczos,setsar=1,fps=24{grade},format=yuv420p[v{i}];[{i}:a]aresample=48000,afade=t=in:d=0.12,afade=t=out:st={b-a-0.25:.3f}:d=0.25[a{i}]")
+  # the film's time cards are text on black and wider than the vertical crop: show each as large as its text allows, centred on black
+  ks=[(max(ca,a)-a,min(cb,b)-a,lo,hi) for ca,cb,lo,hi in CARDS if ca<b and cb>a and hi>lo]
+  base=f"crop={CW}:1080:x='{crop_expr(a,b)}':y=0,scale=1080:1920:flags=lanczos,setsar=1,fps=24{grade},format=yuv420p"
+  if not ks:fc.append(f"[{i}:v]{base}[v{i}]")
+  else:
+    fc.append(f"[{i}:v]split={len(ks)+1}"+''.join(f'[s{i}_{k}]' for k in range(len(ks)+1)))
+    fc.append(f"[s{i}_0]{base}[n{i}_0]")
+    for k,(ta,tb,lo,hi) in enumerate(ks,1):
+      cw=int(min(SW,max(CW,hi-lo+160)))//2*2;cx=int(max(0,min(SW-cw,(lo+hi)/2-cw/2)))
+      fc.append(f"[s{i}_{k}]trim=start={ta:.3f}:end={tb:.3f},crop={cw}:1080:{cx}:0,scale=1080:-2:flags=lanczos,pad=1080:1920:(ow-iw)/2:(oh-ih)/2:black,setsar=1,fps=24{grade},format=yuv420p[k{i}_{k}]")
+      fc.append(f"[n{i}_{k-1}][k{i}_{k}]overlay=eof_action=pass:repeatlast=0[{'v'+str(i) if k==len(ks) else f'n{i}_{k}'}]")
+  fc.append(f"[{i}:a]aresample=48000,afade=t=in:d=0.12,afade=t=out:st={b-a-0.25:.3f}:d=0.25[a{i}]")
 n=len(segs)
 fc.append(''.join(f'[v{i}][a{i}]' for i in range(n))+f'concat=n={n}:v=1:a=1[vc][ac]')
 dark=f"eq=brightness='if(gte(t,{cs}),-0.18*min(1,(t-{cs})/0.4),0)':eval=frame"
 assp=f'{OUT}/ep{N:02d}.ass'.replace(':','\\:')
-fc.append(f"[vc]{dark},"+','.join(dt)+f",subtitles='{assp}':fontsdir=/root/.fonts[vo]")
+fc.append(f"[vc]{dark},"+','.join(dt)+f",subtitles='{assp}':fontsdir=/root/.fonts,"+WM+"[vo]")
 # sting: one impact at the end card, from our own synth
 src=open(SCORE).read();head,rest=src.split('# ---- cues ----');head=head.replace("TL=json.load(open(sys.argv[1]));CU=json.load(open(sys.argv[2]))","")
 G={};exec(head,G)
