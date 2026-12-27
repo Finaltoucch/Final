@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>The Maid Who Stayed Content Kit</title>
-<meta name="claude:search" content="A posting kit for a 37-episode vertical micro-drama series. Each episode has a video preview, a download link and copy-ready captions for YouTube Shorts, TikTok and Facebook Reels, plus a pinned comment and a posting slot. Dark black and neon-lime branded layout with a schedule grid of episode covers, like a social media content calendar.">
+<meta name="claude:search" content="A posting kit for a 37-episode vertical micro-drama series. Each episode has a video preview, a download link and copy-ready captions for YouTube Shorts, TikTok, Facebook Reels and X, plus a pinned comment and a posting slot. Dark black and neon-lime branded layout with a schedule grid of episode covers, like a social media content calendar.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Manrope:wght@400;600;800&display=swap">
 <style>
 :root{--bg:#0b0b0a;--panel:#151513;--line:#2b2b27;--fg:#f1f1ea;--muted:#a3a39a;--lime:#E0FB23;--ink:#0b0b0a;
@@ -26,6 +26,7 @@ nav a:hover,nav a:focus-visible{border-color:var(--lime);color:var(--lime);outli
 .how ul{margin:6px 0 0;padding-left:18px}
 .how li{margin:3px 0}
 .tagsets{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:0 0 26px}
+.xh{font:400 24px/1.1 "Archivo Black",sans-serif;margin:8px 0 6px}.xn{margin:0 0 12px;opacity:.75}
 .tagsets .block{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin:0}
 .sched{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-bottom:30px}
 .sched a{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;text-decoration:none;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:6px}
@@ -72,16 +73,19 @@ nav a:hover,nav a:focus-visible{border-color:var(--lime);color:var(--lime);outli
   <div class="how">
     <b>How to use this kit</b>
     <ul>
-      <li><b>Post in order, 3 episodes a day</b> at 5:00, 7:00 and 9:00 PM (WAT, GMT+1), your audience's evening peak. The same episode goes on YouTube Shorts, TikTok and Facebook Reels in the same slot.</li>
+      <li><b>Post in order, 3 episodes a day</b> at 5:00, 7:00 and 9:00 PM (WAT, GMT+1), your audience's evening peak. The same episode goes on YouTube Shorts, TikTok, Facebook Reels and X in the same slot. On X, upload the video file to the post (don't just paste a link) so it autoplays in the feed.</li>
       <li><b>Download:</b> "Download video" and "Download cover" open the full 1080×1920 file in a new tab. On a phone, press and hold the video and choose Save. On a computer, right-click it and choose Save as. The preview here is a small copy.</li>
       <li><b>Put every episode in a series:</b> a YouTube playlist, a TikTok playlist and a Facebook Reels series, each called "The Maid Who Stayed", so viewers can binge in order.</li>
       <li><b>Pin the pinned comment</b> on every platform, and when the next episode is up, reply to it with "Episode N is up 👉".</li>
-      <li><b>Turn on the AI label everywhere:</b> TikTok "AI-generated content", Facebook "AI info", YouTube "Altered or synthetic content". Unlabeled AI videos get their reach cut.</li>
+      <li><b>Turn on the AI label everywhere:</b> TikTok "AI-generated content", Facebook "AI info", YouTube "Altered or synthetic content", and X's "Made with AI" label where it's offered. Unlabeled AI videos get their reach cut.</li>
       <li><b>Cover:</b> every episode has its own 1080×1920 cover with the episode number. Upload it as the cover on TikTok ("Edit cover", then "Upload"), Facebook Reels ("Edit cover", then "Upload image") and YouTube Shorts (pick the cover frame in the app). It keeps your profile grid in order: Episode 1, 2, 3…</li>
       <li><b>Watermark:</b> every video carries the @kharunestudios handle under the subtitles, like your other shorts.</li>
     </ul>
   </div>
   <div class="tagsets" id="tagsets"></div>
+  <h2 class="xh">X posts to build anticipation</h2>
+  <p class="xn">Post these before the movie and the making-of video go up. Attach the trailer or a cover, and add the date and YouTube link once you have them.</p>
+  <div class="tagsets" id="xposts"></div>
   <div class="sched" id="sched"></div>
   <div id="kit"></div>
 </div>
@@ -96,13 +100,15 @@ const dayOf=i=>Math.floor(i/PER),dateOf=i=>fmt(START+dayOf(i)*864e5),slotOf=i=>S
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const block=(name,text,n)=>`<div class="block"><h4><span>${name}${n?` <span class="count">· ${[...text].length}/${n}</span>`:""}</span><button class="copy" type="button" data-copy="${esc(text)}">Copy</button></h4><p class="text">${esc(text)}</p></div>`;
 const pin=p=>p.n<N?`${p.q} 👇\nEpisode ${p.n+1} drops next. Follow Kharune Studios so you don't miss it 🔥`:`${p.q}\nThank you for watching all ${N} episodes. Follow Kharune Studios for the next series 🔥`;
-const names={yt:"YouTube Shorts",tt:"TikTok",fb:"Facebook Reels"};
-const plat={yt:p=>block("Title",p.yt,100)+block("Description",p.ytd,5000)+block("Tags (paste in the Tags box under Show more)",p.tags,500),tt:p=>block("Caption",p.tt,2200),fb:p=>block("Caption",p.fb)};
-document.getElementById("sub").textContent=`${N} episodes, about 1 minute each · ${fmt(START)} to ${fmt(START+(DAYS-1)*864e5)} · 3 a day at 5, 7 and 9 PM WAT on YouTube Shorts, TikTok and Facebook Reels`;
+const names={yt:"YouTube Shorts",tt:"TikTok",fb:"Facebook Reels",x:"X"};
+const plat={yt:p=>block("Title",p.yt,100)+block("Description",p.ytd,5000)+block("Tags (paste in the Tags box under Show more)",p.tags,500),tt:p=>block("Caption",p.tt,2200),fb:p=>block("Caption",p.fb),x:p=>block("Post",p.x,280)};
+document.getElementById("sub").textContent=`${N} episodes, about 1 minute each · ${fmt(START)} to ${fmt(START+(DAYS-1)*864e5)} · 3 a day at 5, 7 and 9 PM WAT on YouTube Shorts, TikTok, Facebook Reels and X`;
+document.getElementById("xposts").innerHTML=[["Movie · main post", "He collapsed at his own engagement party.\nHis fiancée told everyone not to call 911.\nOnly the maid picked up the phone.\n\n\"The Maid Who Stayed\" 🎬 Full movie drops soon on YouTube.\n\nTurn on notifications 🔔\n\n#TheMaidWhoStayed #KharuneStudios"], ["Movie · question hook", "Would you risk your job to save a man who barely knew your name?\n\nGrace did. And it changed everything.\n\n\"The Maid Who Stayed\" is coming to YouTube 💔\n\n#TheMaidWhoStayed #KharuneStudios"], ["Movie · short and punchy", "A billionaire. A fiancée with a secret. A maid who refused to leave.\n\n\"The Maid Who Stayed\" 🎬 Coming soon to Kharune Studios on YouTube.\n\nWho do you think is lying? 👀\n\n#TheMaidWhoStayed"], ["Making-of · main post", "I made a full drama movie without a camera, a set or a single actor.\n\nEvery face, every scene and every note of music, made from my desk.\n\nSoon I'm showing you exactly how I made \"The Maid Who Stayed\" 🎬\n\n#KharuneStudios #TheMaidWhoStayed"], ["Making-of · curiosity hook", "People keep asking how I kept the same faces in every scene of \"The Maid Who Stayed\".\n\nI'm breaking down my whole process on YouTube: characters, scenes, voices, music, editing. Nothing held back.\n\nComing soon 🔔\n\n#KharuneStudios"], ["Making-of · before and after", "From a screenplay to a full movie, plus 37 episodes for Reels.\n\nAll made by one person.\n\nThe full behind-the-scenes on how I made \"The Maid Who Stayed\" is coming to YouTube 🎬👀\n\n#KharuneStudios #TheMaidWhoStayed"]].map(([a,b])=>block(a,b,280)).join("");
 document.getElementById("tagsets").innerHTML=
  block("Hashtags · YouTube Shorts","#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory")+
  block("Hashtags · TikTok","#TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo")+
- block("Hashtags · Facebook Reels","#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels");
+ block("Hashtags · Facebook Reels","#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels")+
+ block("Hashtags · X","#TheMaidWhoStayed #ShortDrama #MicroDrama");
 const post=(p,i)=>`<article class="post" id="ep-${p.n}">
  <div class="side"><div class="prev"><video src="videos/ep${String(p.n).padStart(2,"0")}.mp4" poster="thumbs/ep${String(p.n).padStart(2,"0")}.jpg" controls playsinline preload="none" aria-label="Episode ${p.n} preview"></video></div>
   <div class="dl"><a class="btn primary" href="${esc(p.url)}" target="_blank" rel="noopener">▶ Download video</a><a class="btn" href="${esc(p.cover)}" target="_blank" rel="noopener">Download cover</a></div></div>

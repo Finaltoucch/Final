@@ -11,15 +11,16 @@ Open the visual kit (video previews, covers and copy buttons) from `micro-kit/in
 
 ## Posting plan
 - **3 episodes a day, in order,** at 5:00, 7:00 and 9:00 PM WAT (GMT+1), starting Sunday, December 27, 2026: 13 days in all.
-- **Same episode on all three platforms in the same slot:** YouTube Shorts, TikTok and Facebook Reels.
+- **Same episode on all four platforms in the same slot:** YouTube Shorts, TikTok, Facebook Reels and X (upload the video to the post).
 - **Series playlists:** a YouTube playlist, a TikTok playlist and a Facebook Reels series, each called "The Maid Who Stayed".
 - **Cover:** upload the episode's cover on TikTok and Facebook; on YouTube Shorts pick the cover frame in the app.
 - **Pinned comment** on every post; when the next episode is up, reply to it with "Episode N is up 👉".
-- **AI label on:** TikTok "AI-generated content", Facebook "AI info", YouTube "Altered or synthetic content" = Yes. No #AIMovie hashtag.
+- **AI label on:** TikTok "AI-generated content", Facebook "AI info", YouTube "Altered or synthetic content" = Yes, X "Made with AI" if offered. No #AIMovie hashtag.
 
 ## Hashtags
 - YouTube Shorts: #Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory
 - TikTok: #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo
+- X: #TheMaidWhoStayed #ShortDrama #MicroDrama
 - Facebook Reels: #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 
 ## Episodes
@@ -61,6 +62,16 @@ Would you have called 911 if his fiancée told you not to? 👇
 Episode 2 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 1/37 💔
+
+He collapsed at his own party… and only the maid called for help.
+
+Would you have called 911 if his fiancée told you not to? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -106,6 +117,16 @@ Episode 3 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 2/37 💔
+
+Three rules. The third one is a warning.
+
+Who do you think Ms. Pierce is? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Who do you think Ms. Pierce is? 👇
@@ -149,6 +170,16 @@ What do you think she noticed? 👇
 Episode 4 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 3/37 💔
+
+The boss is kind… but she noticed what nobody else did.
+
+What do you think she noticed? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -194,6 +225,16 @@ Episode 5 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 4/37 💔
+
+He liked her honesty. His fiancée didn't.
+
+What was his brother talking about on that call? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 What was his brother talking about on that call? 👇
@@ -237,6 +278,16 @@ Would you swallow your pride for your family? 👇
 Episode 6 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 5/37 💔
+
+"Clean it again. Harder."
+
+Would you swallow your pride for your family? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -282,6 +333,16 @@ Episode 7 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 6/37 💔
+
+Her secret dream… and a $340 problem.
+
+Have you ever worked two jobs for your family? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Have you ever worked two jobs for your family? 👇
@@ -325,6 +386,16 @@ Should Grace tell Ethan? 👇
 Episode 8 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 7/37 💔
+
+"One word to Ethan… Good girl."
+
+Should Grace tell Ethan? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -370,6 +441,16 @@ Episode 9 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 8/37 💔
+
+Why did his brother mention the pills?
+
+Do you trust Bradley? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Do you trust Bradley? 👇
@@ -413,6 +494,16 @@ What would you have done in Grace's place? 👇
 Episode 10 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 9/37 💔
+
+"Then the maid just saved his life."
+
+What would you have done in Grace's place? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -458,6 +549,16 @@ Episode 11 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 10/37 💔
+
+"Doctor, tell me the truth. Will I walk again?"
+
+How would you handle news like that? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 How would you handle news like that? 👇
@@ -501,6 +602,16 @@ Is Vanessa heartless, or just honest? 👇
 Episode 12 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 11/37 💔
+
+"Now nobody picks up." "I picked up."
+
+Is Vanessa heartless, or just honest? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -546,6 +657,16 @@ Episode 13 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 12/37 💔
+
+They moved the CEO into a storage room.
+
+Who do you think made that decision? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Who do you think made that decision? 👇
@@ -589,6 +710,16 @@ What would you do if your pay was cut in half? 👇
 Episode 14 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 13/37 💔
+
+"I'm running this house now."
+
+What would you do if your pay was cut in half? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -634,6 +765,16 @@ Episode 15 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 14/37 💔
+
+"You're allowed to be angry. You fight!"
+
+Who was a Grace for you when you needed it? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Who was a Grace for you when you needed it? 👇
@@ -677,6 +818,16 @@ Is Grace falling for him? 👇
 Episode 16 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 15/37 💔
+
+"Grace Ann Miller. Be careful with your heart."
+
+Is Grace falling for him? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -722,6 +873,16 @@ Episode 17 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 16/37 💔
+
+"Somebody in this house tried to kill you."
+
+Who do you think swapped the pills? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Who do you think swapped the pills? 👇
@@ -765,6 +926,16 @@ Did you see this twist coming? 👇
 Episode 18 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 17/37 💔
+
+"My mouth is slow. My brain isn't."
+
+Did you see this twist coming? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -810,6 +981,16 @@ Episode 19 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 18/37 💔
+
+"Go make your call. I'll stand watch."
+
+Do you trust Mrs. Hayes now? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Do you trust Mrs. Hayes now? 👇
@@ -853,6 +1034,16 @@ Will he take that step? 👇
 Episode 20 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 19/37 💔
+
+"One step. That's all I'm asking."
+
+Will he take that step? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -898,6 +1089,16 @@ Episode 21 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 20/37 💔
+
+"Well. Isn't this sweet."
+
+What do you think Vanessa will do now? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 What do you think Vanessa will do now? 👇
@@ -941,6 +1142,16 @@ Should he still marry her? 👇
 Episode 22 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 21/37 💔
+
+"The only person who still sees me is the one I never noticed."
+
+Should he still marry her? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -986,6 +1197,16 @@ Episode 23 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 22/37 💔
+
+"Ma'am, may I check your bag?"
+
+What do you think is in the bag? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 What do you think is in the bag? 👇
@@ -1029,6 +1250,16 @@ Who planted the bracelet? 👇
 Episode 24 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 23/37 💔
+
+"I know… exactly… what's real!"
+
+Who planted the bracelet? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1074,6 +1305,16 @@ Episode 25 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 24/37 💔
+
+"Where is your inhaler?"
+
+Have you ever hit rock bottom like this? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Have you ever hit rock bottom like this? 👇
@@ -1117,6 +1358,16 @@ What do you think Mrs. Hayes found? 👇
 Episode 26 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 25/37 💔
+
+"I picked it up when nobody was looking."
+
+What do you think Mrs. Hayes found? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1162,6 +1413,16 @@ Episode 27 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 26/37 💔
+
+"Hold the pills under the tongue. Count to ten."
+
+Will they get him out in time? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Will they get him out in time? 👇
@@ -1205,6 +1466,16 @@ Did you expect the brother? 👇
 Episode 28 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 27/37 💔
+
+"If he'd taken the whole bottle like I planned…"
+
+Did you expect the brother? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1250,6 +1521,16 @@ Episode 29 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 28/37 💔
+
+"That van isn't waiting 10 minutes."
+
+Will they make it? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Will they make it? 👇
@@ -1293,6 +1574,16 @@ Did this scene give you chills? 👇
 Episode 30 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 29/37 💔
+
+"My name is Ethan Caldwell. And I am not going anywhere."
+
+Did this scene give you chills? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1338,6 +1629,16 @@ Episode 31 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 30/37 💔
+
+"I owe you an apology."
+
+Who owes Grace the biggest apology? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Who owes Grace the biggest apology? 👇
@@ -1381,6 +1682,16 @@ Did she mean it? 👇
 Episode 32 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 31/37 💔
+
+"Did you mean it?"
+
+Did she mean it? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1426,6 +1737,16 @@ Episode 33 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 32/37 💔
+
+"I already lost everything I was afraid to lose. Except you."
+
+Best line of the series so far? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Best line of the series so far? 👇
@@ -1469,6 +1790,16 @@ Bradley's face… 😳 What would you say to him? 👇
 Episode 34 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 33/37 💔
+
+"I believe you're in my chair."
+
+Bradley's face… 😳 What would you say to him? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1514,6 +1845,16 @@ Episode 35 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 34/37 💔
+
+"You loved my life. She loved me."
+
+Did they get what they deserved? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Did they get what they deserved? 👇
@@ -1557,6 +1898,16 @@ Who do you think paid the bill? 👇
 Episode 36 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 35/37 💔
+
+"Let somebody hold yours for once."
+
+Who do you think paid the bill? 👇
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```
@@ -1602,6 +1953,16 @@ Episode 37 drops next 👉 follow so you don't miss it.
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
 ```
+**X post**
+```
+The Maid Who Stayed · Ep 36/37 💔
+
+"Grace Miller, will you stay for good?"
+
+Did you cry? Be honest 😭
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
+```
 **Pinned comment**
 ```
 Did you cry? Be honest 😭 👇
@@ -1645,6 +2006,16 @@ Who stayed for you? Tag them 💛
 That's the final episode. Thank you for watching all 37 💛
 
 #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels
+```
+**X post**
+```
+The Maid Who Stayed · Ep 37/37 💔
+
+"I gave it to the one man who knew what it cost."
+
+Who stayed for you? Tag them 💛
+
+#TheMaidWhoStayed #ShortDrama #MicroDrama
 ```
 **Pinned comment**
 ```

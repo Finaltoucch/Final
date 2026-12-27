@@ -19,8 +19,11 @@ for e in E:
   ytd=f"{tease}\n{what}\n\n{q}{down}\nWatch every episode in order in the playlist \"The Maid Who Stayed\". New episodes every day at 5, 7 and 9 PM.\n\n#Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory"
   tt=f"Ep {n}/{N} 💔 {tease} {q} #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo"
   fb=f"The Maid Who Stayed · Episode {n} of {N} 💔\n\n{what}\n\n{q}{down}\n{nxt}\n\n#TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels"
+  xp=f"The Maid Who Stayed · Ep {n}/{N} 💔\n\n{tease}\n\n{q}{down}\n\n#TheMaidWhoStayed #ShortDrama #MicroDrama"
+  if len(xp)+4>280:xp=f"Ep {n}/{N} 💔 {tease}\n\n{q}{down}\n\n#TheMaidWhoStayed #ShortDrama"
+  assert len(xp)+4<=280,(n,len(xp))
   tags=f"the maid who stayed, short drama, micro drama, drama series, love story, ceo drama, maid story, episode {n}, {t.lower()}, kharune studios"
-  P.append(dict(n=n,title=t,what=what,tease=tease,q=q,dur=dur,url=S[n],cover=CV[n],yt=yt,ytd=ytd,tt=tt,fb=fb,tags=tags))
+  P.append(dict(n=n,title=t,what=what,tease=tease,q=q,dur=dur,url=S[n],cover=CV[n],yt=yt,ytd=ytd,tt=tt,fb=fb,x=xp,tags=tags))
 page=open('/home/user/Final/tools/md_kit_template.html').read().replace('/*DATA*/',json.dumps(P,ensure_ascii=False))
 open(sys.argv[3],'w').write(page);print('KIT',len(P))
 # the same copy as a markdown posting guide for the repo
@@ -34,14 +37,15 @@ if len(sys.argv)>4:
   "- This sheet and the kit page are built by `tools/md_kit_build.py` from `tools/md_kit_titles.py`.","",
   "## Posting plan",
   "- **3 episodes a day, in order,** at 5:00, 7:00 and 9:00 PM WAT (GMT+1), starting Sunday, December 27, 2026: 13 days in all.",
-  "- **Same episode on all three platforms in the same slot:** YouTube Shorts, TikTok and Facebook Reels.",
+  "- **Same episode on all four platforms in the same slot:** YouTube Shorts, TikTok, Facebook Reels and X (upload the video to the post).",
   "- **Series playlists:** a YouTube playlist, a TikTok playlist and a Facebook Reels series, each called \"The Maid Who Stayed\".",
   "- **Cover:** upload the episode's cover on TikTok and Facebook; on YouTube Shorts pick the cover frame in the app.",
   "- **Pinned comment** on every post; when the next episode is up, reply to it with \"Episode N is up 👉\".",
-  "- **AI label on:** TikTok \"AI-generated content\", Facebook \"AI info\", YouTube \"Altered or synthetic content\" = Yes. No #AIMovie hashtag.","",
+  "- **AI label on:** TikTok \"AI-generated content\", Facebook \"AI info\", YouTube \"Altered or synthetic content\" = Yes, X \"Made with AI\" if offered. No #AIMovie hashtag.","",
   "## Hashtags",
   "- YouTube Shorts: #Shorts #TheMaidWhoStayed #ShortDrama #MicroDrama #DramaSeries #LoveStory",
   "- TikTok: #TheMaidWhoStayed #shortdrama #microdrama #fyp #drama #lovestory #ceo",
+  "- X: #TheMaidWhoStayed #ShortDrama #MicroDrama",
   "- Facebook Reels: #TheMaidWhoStayed #MicroDrama #ShortDrama #DramaSeries #LoveStory #Reels","",
   "## Episodes"]
   import datetime
@@ -52,5 +56,5 @@ if len(sys.argv)>4:
     L+=["",f"### Episode {n}: {p['title']}",
     f"Day {i//3+1} · {day.strftime('%a, %b')} {day.day} · {slots[i%3]} WAT · {p['dur']} s · [video]({p['url']}) · [cover]({p['cover']})","",
     f"{p['what']}","","**YouTube Shorts title**","```",p['yt'],"```","**YouTube description**","```",p['ytd'],"```","**YouTube tags**","```",p['tags'],"```",
-    "**TikTok caption**","```",p['tt'],"```","**Facebook Reels caption**","```",p['fb'],"```","**Pinned comment**","```",pin,"```"]
+    "**TikTok caption**","```",p['tt'],"```","**Facebook Reels caption**","```",p['fb'],"```","**X post**","```",p['x'],"```","**Pinned comment**","```",pin,"```"]
   open(sys.argv[4],'w').write('\n'.join(L)+'\n');print('MD',sys.argv[4])
