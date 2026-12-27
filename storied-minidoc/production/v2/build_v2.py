@@ -24,14 +24,14 @@ EDL = [
     ('clips/c03.mp4',  11.6, 1.2, 0.0, 0.90, .55),  # seed into earth
     ('clips/c04.mp4',  17.0, 1.4, 0.0, 1.00, .50),  # office
     ('clips/c05.mp4',  21.2, 0.8, 0.3, 0.85, .50),  # wall dissolves into horizon
-    ('clips/c06.mp4',  27.0, 1.2, 0.0, 0.80, .66),  # horizon
-    ('clips/c12.mp4',  30.0, 1.0, 0.0, 0.90, .50),  # agbadza — joy
+    ('clips/c06.mp4',  27.0, 1.2, 0.0, 0.75, .66),  # horizon
+    ('clips/c08.mp4',  31.6, 1.2, 0.5, 1.00, .50),  # woman, hand on heart — truly well
     ('clips/c07.mp4',  34.6, 1.4, 0.0, 0.90, .50),  # thread — relationship
-    ('clips/c08.mp4',  40.2, 0.6, 0.5, 1.00, .50),  # body
-    ('clips/c13.mp4',  41.5, 0.5, 1.0, 1.00, .50),  # community
-    ('clips/c09.mp4',  42.7, 0.5, 0.5, 1.00, .50),  # land / river
+    ('../clips/s15.mp4', 40.2, 0.6, 1.0, 1.00, .42),  # body — massage
+    ('clips/c22.mp4',  41.5, 0.5, 7.0, 1.00, .50),  # community — elders + children
+    ('../clips/s08.mp4', 42.7, 0.5, 1.0, 1.00, .55),  # land — libation on red earth
     ('clips/c10.mp4',  43.9, 0.5, 0.5, 1.00, .50),  # ancestors
-    ('clips/c11.mp4',  45.7, 0.6, 0.3, 1.00, .50),  # spirit
+    ('clips/c09.mp4',  45.7, 0.6, 1.0, 1.00, .50),  # spirit — women in white in the river
     ('clips/c14.mp4',  48.5, 1.2, 0.0, 0.85, .50),  # web frays
     ('clips/c15.mp4',  52.6, 1.0, 0.0, 1.00, .50),  # healer
     ('clips/c16.mp4',  57.6, 0.8, 0.3, 1.00, .50),  # tea
@@ -44,7 +44,7 @@ EDL = [
     ('clips/c22.mp4',  68.3, 0.6, 0.0, 1.00, .50),  # around the fire
     ('clips/c23.mp4',  74.6, 1.0, 0.0, 0.87, .50),  # Ewe village (Kwaku audio)
     ('kw/kwaku_talk.mp4', 80.7, 0.6, 0.02, 1.00, .47),  # Kwaku, real interview
-    ('clips/c13.mp4',  86.9, 0.8, 3.0, 1.00, .50),  # not carried alone
+    ('rev:clips/c14.mp4', 86.9, 0.8, 0.0, 1.00, .50),  # not carried alone — threads mend (reversed)
     ('clips/c24.mp4',  90.9, 1.2, 0.0, 0.95, .50),  # sea meditation
     ('clips/c25.mp4',  97.2, 1.2, 0.0, 0.75, .50),  # open door
 ]
@@ -64,8 +64,9 @@ def segment(i):
         v = (f"scale=3840:2160,zoompan=z='1+0.06*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
              f":d=1:s=1920x1080:fps={FPS}")
     else:
+        rev = src.startswith('rev:'); src = src[4:] if rev else src
         inp = ['-ss', f'{ss:.3f}', '-i', src]
-        v = f"setpts=PTS/{sp},fps={FPS},scale=1920:1080:flags=lanczos"
+        v = ("reverse," if rev else "") + f"setpts=PTS/{sp},fps={FPS},scale=1920:1080:flags=lanczos"
         if sp < 0.97: v = f"setpts=PTS/{sp},minterpolate=fps={FPS}:mi_mode=mci:mc_mode=aobmc:vsbmc=1,scale=1920:1080:flags=lanczos"
     v += f",tpad=stop_mode=clone:stop_duration=4,trim=duration={D:.3f},setpts=PTS-STARTPTS,format=yuv420p"
     x = int(max(0, min(1920-608, 1920*cx-304)))
