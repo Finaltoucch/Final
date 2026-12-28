@@ -144,7 +144,6 @@ def overlays(fmt):
     lx = "w*0.06" if v else "w*0.08"; ly = "h*0.08" if v else "h*0.12"
     f.append(txt(LOWER[2], LOWER[0], LOWER[1], FONT_B, 34, CREAM, lx, ly, 0.4, box=True))
     f.append(txt(LOWER[3], LOWER[0]+0.2, LOWER[1], FONT_M, 26, OCHRE, lx, f"{ly}+56", 0.4, box=True))
-    f.append(txt("STORIED", END-1.6, END-0.1, FONT_B, 64 if v else 72, CREAM, "(w-text_w)/2", "(h-text_h)/2", 0.6))
     if not v:
         for t0, t1, s in CAPS:
             f.append(txt('\n'.join(textwrap.wrap(s, 26)), t0, t1+0.15, FONT_S, 50, CREAM, "(w-text_w)/2", "h*0.74", 0.12, 10))
@@ -161,7 +160,7 @@ def final(fmt, ch, score):
     out = f'out/NoWalls_v2_{"16x9" if fmt=="169" else "9x16"}.mp4'
     run(['ffmpeg','-y','-v','error','-i',ch,'-i','audio/narration_preview.wav','-i',score,
          '-filter_complex',vf+';'+af,'-map','[v]','-map','[a]','-t',str(END),
-         '-c:v','libx264','-crf','17','-preset','slow','-pix_fmt','yuv420p','-r',str(FPS),
+         '-c:v','libx264','-b:v','12M','-maxrate','16M','-bufsize','24M','-preset','slow','-pix_fmt','yuv420p','-r',str(FPS),
          '-c:a','aac','-b:a','256k','-ar','48000','-movflags','+faststart',out])
     return out
 
